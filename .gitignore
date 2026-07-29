@@ -48,3 +48,4 @@ esconfig.json
 
 dist/proton.js
 dist/proton-renderer.js
+esm/

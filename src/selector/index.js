@@ -2,7 +2,7 @@
 import {parseColor} from '../utils/color';
 import ownerDocument from '../document';
 
-const CSSselect = require('css-select');
+import CSSselect from 'css-select';
 
 function isTag(elem) {
   return elem.nodeType === 1 || ownerDocument.isSpriteNode(elem.nodeName);

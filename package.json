@@ -5,12 +5,37 @@
   "main": "dist/spritejs.js",
   "typings": "typings/spritejs.d.ts",
   "module": "dist/spritejs.esm.js",
+  "exports": {
+    ".": {
+      "types": "./typings/spritejs.d.ts",
+      "import": "./dist/spritejs.esm.js",
+      "require": "./dist/spritejs.js"
+    },
+    "./appliance-main": {
+      "types": "./typings/spritejs.d.ts",
+      "import": "./esm/runtime/appliance-main.js",
+      "require": "./lib/runtime/appliance-main.js"
+    },
+    "./appliance-full-worker": {
+      "types": "./typings/spritejs.d.ts",
+      "import": "./esm/runtime/appliance-full-worker.js",
+      "require": "./lib/runtime/appliance-full-worker.js"
+    },
+    "./appliance-sub-worker": {
+      "types": "./typings/spritejs.d.ts",
+      "import": "./esm/runtime/appliance-sub-worker.js",
+      "require": "./lib/runtime/appliance-sub-worker.js"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "test": "jest --coverage",
     "test:build": "jest --updateSnapshot --coverage",
     "test:coveralls": "jest --coverage --coverageReporters=text-lcov | coveralls",
     "start": "webpack-dev-server --env.server=examples --watch-poll",
     "compile": "rm -rf lib/* && babel src -d lib",
+    "compile:appliance": "rm -rf esm/* && babel src -d esm --no-babelrc --config-file ./.babelrc.appliance && node scripts/prepare-appliance-esm.js",
     "doc": "docsify serve ./docs",
     "documate:upload": "documate upload",
     "build": "rm -rf dist/* && webpack --env.mode=none & webpack --env.mode=none --env.esnext & webpack --env.mode=none --env.esnext --env.module & webpack --env.mode=production & webpack --env.mode=production --env.esnext",
