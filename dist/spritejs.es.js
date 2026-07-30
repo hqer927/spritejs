@@ -108,80 +108,82 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "ENV", function() { return _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["ENV"]; });
 
-/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(68);
+/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(63);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "requestAnimationFrame", function() { return _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__["requestAnimationFrame"]; });
 
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "cancelAnimationFrame", function() { return _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__["cancelAnimationFrame"]; });
 
-/* harmony import */ var _node_node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
+/* harmony import */ var _node_node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(65);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Node", function() { return _node_node__WEBPACK_IMPORTED_MODULE_2__["default"]; });
 
-/* harmony import */ var _node_cloud__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(217);
+/* harmony import */ var _node_cloud__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(212);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Cloud", function() { return _node_cloud__WEBPACK_IMPORTED_MODULE_3__["default"]; });
 
-/* harmony import */ var _node_block__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(219);
+/* harmony import */ var _node_block__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(214);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Block", function() { return _node_block__WEBPACK_IMPORTED_MODULE_4__["default"]; });
 
-/* harmony import */ var _node_sprite__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(224);
+/* harmony import */ var _node_sprite__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(219);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Sprite", function() { return _node_sprite__WEBPACK_IMPORTED_MODULE_5__["default"]; });
 
-/* harmony import */ var _node_path__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(226);
+/* harmony import */ var _node_path__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(221);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Path", function() { return _node_path__WEBPACK_IMPORTED_MODULE_6__["default"]; });
 
-/* harmony import */ var _node_rect__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(229);
+/* harmony import */ var _node_rect__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(224);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Rect", function() { return _node_rect__WEBPACK_IMPORTED_MODULE_7__["default"]; });
 
-/* harmony import */ var _node_triangle__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(231);
+/* harmony import */ var _node_triangle__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(226);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Triangle", function() { return _node_triangle__WEBPACK_IMPORTED_MODULE_8__["default"]; });
 
-/* harmony import */ var _node_parallel__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(236);
+/* harmony import */ var _node_parallel__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(231);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Parallel", function() { return _node_parallel__WEBPACK_IMPORTED_MODULE_9__["default"]; });
 
-/* harmony import */ var _node_regular__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(238);
+/* harmony import */ var _node_regular__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(233);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Regular", function() { return _node_regular__WEBPACK_IMPORTED_MODULE_10__["default"]; });
 
-/* harmony import */ var _node_star__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(240);
+/* harmony import */ var _node_star__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(235);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Star", function() { return _node_star__WEBPACK_IMPORTED_MODULE_11__["default"]; });
 
-/* harmony import */ var _node_ellipse__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(242);
+/* harmony import */ var _node_ellipse__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(237);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Ellipse", function() { return _node_ellipse__WEBPACK_IMPORTED_MODULE_12__["default"]; });
 
-/* harmony import */ var _node_arc__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(244);
+/* harmony import */ var _node_arc__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(239);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Arc", function() { return _node_arc__WEBPACK_IMPORTED_MODULE_13__["default"]; });
 
-/* harmony import */ var _node_ring__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(246);
+/* harmony import */ var _node_ring__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(241);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Ring", function() { return _node_ring__WEBPACK_IMPORTED_MODULE_14__["default"]; });
 
-/* harmony import */ var _node_polyline__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(232);
+/* harmony import */ var _node_polyline__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(227);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Polyline", function() { return _node_polyline__WEBPACK_IMPORTED_MODULE_15__["default"]; });
 
-/* harmony import */ var _node_label__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(248);
+/* harmony import */ var _node_label__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(243);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Label", function() { return _node_label__WEBPACK_IMPORTED_MODULE_16__["default"]; });
 
-/* harmony import */ var _node_group__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(250);
+/* harmony import */ var _node_group__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(245);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Group", function() { return _node_group__WEBPACK_IMPORTED_MODULE_17__["default"]; });
 
-/* harmony import */ var _node_layer__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(286);
+/* harmony import */ var _node_layer__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(281);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Layer", function() { return _node_layer__WEBPACK_IMPORTED_MODULE_18__["default"]; });
 
-/* harmony import */ var _node_spritesvg__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(287);
+/* harmony import */ var _node_spritesvg__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(282);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "SpriteSvg", function() { return _node_spritesvg__WEBPACK_IMPORTED_MODULE_19__["default"]; });
 
-/* harmony import */ var _node_layer_worker__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(289);
+/* harmony import */ var _node_layer_worker__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(284);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "LayerWorker", function() { return _node_layer_worker__WEBPACK_IMPORTED_MODULE_20__["default"]; });
 
-/* harmony import */ var _node_scene__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(290);
+/* harmony import */ var _node_scene__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(285);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Scene", function() { return _node_scene__WEBPACK_IMPORTED_MODULE_21__["default"]; });
 
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(213);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(221);
-/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Color", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_23__["Color"]; });
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(208);
+/* harmony import */ var _mask__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(287);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "MaskHandle", function() { return _mask__WEBPACK_IMPORTED_MODULE_23__["default"]; });
 
-/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_23__["Gradient"]; });
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(216);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Color", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_24__["Color"]; });
 
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(72);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_24__["Gradient"]; });
+
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 /**
   ENV: {
@@ -219,18 +221,16 @@ const createElement = _document__WEBPACK_IMPORTED_MODULE_22__["default"].createE
 const isSpriteNode = _document__WEBPACK_IMPORTED_MODULE_22__["default"].isSpriteNode;
 const registerNode = _document__WEBPACK_IMPORTED_MODULE_22__["default"].registerNode;
 const helpers = {
-  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_23__["parseColor"],
-  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_24__["sizeToPixel"],
-  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_24__["toArray"],
-  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_24__["toString"],
-  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_24__["toNumber"]
+  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_24__["parseColor"],
+  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["sizeToPixel"],
+  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toArray"],
+  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toString"],
+  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toNumber"]
 };
 let spriteVer;
-
 if (true) {
   spriteVer = "3.8.3"; // eslint-disable-line no-undef
 } else {}
-
 const version = spriteVer;
 
 
@@ -281,59 +281,77 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "EPSILON", function() { return EPSILON; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ARRAY_TYPE", function() { return ARRAY_TYPE; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RANDOM", function() { return RANDOM; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ANGLE_ORDER", function() { return ANGLE_ORDER; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "round", function() { return round; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "setMatrixArrayType", function() { return setMatrixArrayType; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "toRadian", function() { return toRadian; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "toDegree", function() { return toDegree; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "equals", function() { return equals; });
 /**
  * Common utilities
  * @module glMatrix
  */
+
 // Configuration Constants
 var EPSILON = 0.000001;
-var ARRAY_TYPE = typeof Float32Array !== 'undefined' ? Float32Array : Array;
+var ARRAY_TYPE = typeof Float32Array !== "undefined" ? Float32Array : Array;
 var RANDOM = Math.random;
+var ANGLE_ORDER = "zyx";
+
+/**
+ * Symmetric round
+ * see https://www.npmjs.com/package/round-half-up-symmetric#user-content-detailed-background
+ *
+ * @param {Number} a value to round
+ */
+function round(a) {
+  if (a >= 0) return Math.round(a);
+  return a % 0.5 === 0 ? Math.floor(a) : Math.round(a);
+}
+
 /**
  * Sets the type of array used when creating new vectors and matrices
  *
  * @param {Float32ArrayConstructor | ArrayConstructor} type Array type, such as Float32Array or Array
  */
-
 function setMatrixArrayType(type) {
   ARRAY_TYPE = type;
 }
 var degree = Math.PI / 180;
+var radian = 180 / Math.PI;
+
 /**
  * Convert Degree To Radian
  *
  * @param {Number} a Angle in Degrees
  */
-
 function toRadian(a) {
   return a * degree;
 }
+
+/**
+ * Convert Radian To Degree
+ *
+ * @param {Number} a Angle in Radians
+ */
+function toDegree(a) {
+  return a * radian;
+}
+
 /**
  * Tests whether or not the arguments have approximately the same value, within an absolute
  * or relative tolerance of glMatrix.EPSILON (an absolute tolerance is used for values less
  * than or equal to 1.0, and a relative tolerance is used for larger values)
  *
- * @param {Number} a The first number to test.
- * @param {Number} b The second number to test.
+ * @param {Number} a          The first number to test.
+ * @param {Number} b          The second number to test.
+ * @param {Number} tolerance  Absolute or relative tolerance (default glMatrix.EPSILON)
  * @returns {Boolean} True if the numbers are approximately equal, false otherwise.
  */
-
 function equals(a, b) {
-  return Math.abs(a - b) <= EPSILON * Math.max(1.0, Math.abs(a), Math.abs(b));
+  var tolerance = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : EPSILON;
+  return Math.abs(a - b) <= tolerance * Math.max(1, Math.abs(a), Math.abs(b));
 }
-if (!Math.hypot) Math.hypot = function () {
-  var y = 0,
-      i = arguments.length;
-
-  while (i--) {
-    y += arguments[i] * arguments[i];
-  }
-
-  return Math.sqrt(y);
-};
 
 /***/ }),
 /* 3 */
@@ -369,6 +387,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "sub", function() { return sub; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 2x2 Matrix
  * @module mat2
@@ -379,26 +398,23 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {mat2} a new 2x2 matrix
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[1] = 0;
     out[2] = 0;
   }
-
   out[0] = 1;
   out[3] = 1;
   return out;
 }
+
 /**
  * Creates a new mat2 initialized with values from an existing matrix
  *
  * @param {ReadonlyMat2} a matrix to clone
  * @returns {mat2} a new 2x2 matrix
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
   out[0] = a[0];
@@ -407,6 +423,7 @@ function clone(a) {
   out[3] = a[3];
   return out;
 }
+
 /**
  * Copy the values from one mat2 to another
  *
@@ -414,7 +431,6 @@ function clone(a) {
  * @param {ReadonlyMat2} a the source matrix
  * @returns {mat2} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -422,13 +438,13 @@ function copy(out, a) {
   out[3] = a[3];
   return out;
 }
+
 /**
  * Set a mat2 to the identity matrix
  *
  * @param {mat2} out the receiving matrix
  * @returns {mat2} out
  */
-
 function identity(out) {
   out[0] = 1;
   out[1] = 0;
@@ -436,6 +452,7 @@ function identity(out) {
   out[3] = 1;
   return out;
 }
+
 /**
  * Create a new mat2 with the given values
  *
@@ -445,7 +462,6 @@ function identity(out) {
  * @param {Number} m11 Component in column 1, row 1 position (index 3)
  * @returns {mat2} out A new 2x2 matrix
  */
-
 function fromValues(m00, m01, m10, m11) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
   out[0] = m00;
@@ -454,6 +470,7 @@ function fromValues(m00, m01, m10, m11) {
   out[3] = m11;
   return out;
 }
+
 /**
  * Set the components of a mat2 to the given values
  *
@@ -464,7 +481,6 @@ function fromValues(m00, m01, m10, m11) {
  * @param {Number} m11 Component in column 1, row 1 position (index 3)
  * @returns {mat2} out
  */
-
 function set(out, m00, m01, m10, m11) {
   out[0] = m00;
   out[1] = m01;
@@ -472,6 +488,7 @@ function set(out, m00, m01, m10, m11) {
   out[3] = m11;
   return out;
 }
+
 /**
  * Transpose the values of a mat2
  *
@@ -479,7 +496,6 @@ function set(out, m00, m01, m10, m11) {
  * @param {ReadonlyMat2} a the source matrix
  * @returns {mat2} out
  */
-
 function transpose(out, a) {
   // If we are transposing ourselves we can skip a few steps but have to cache
   // some values
@@ -493,29 +509,27 @@ function transpose(out, a) {
     out[2] = a[1];
     out[3] = a[3];
   }
-
   return out;
 }
+
 /**
  * Inverts a mat2
  *
  * @param {mat2} out the receiving matrix
  * @param {ReadonlyMat2} a the source matrix
- * @returns {mat2} out
+ * @returns {mat2 | null} out, or null if source matrix is not invertible
  */
-
 function invert(out, a) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3]; // Calculate the determinant
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
 
+  // Calculate the determinant
   var det = a0 * a3 - a2 * a1;
-
   if (!det) {
     return null;
   }
-
   det = 1.0 / det;
   out[0] = a3 * det;
   out[1] = -a1 * det;
@@ -523,6 +537,7 @@ function invert(out, a) {
   out[3] = a0 * det;
   return out;
 }
+
 /**
  * Calculates the adjugate of a mat2
  *
@@ -530,9 +545,8 @@ function invert(out, a) {
  * @param {ReadonlyMat2} a the source matrix
  * @returns {mat2} out
  */
-
 function adjoint(out, a) {
-  // Caching this value is nessecary if out == a
+  // Caching this value is necessary if out == a
   var a0 = a[0];
   out[0] = a[3];
   out[1] = -a[1];
@@ -540,16 +554,17 @@ function adjoint(out, a) {
   out[3] = a0;
   return out;
 }
+
 /**
  * Calculates the determinant of a mat2
  *
  * @param {ReadonlyMat2} a the source matrix
  * @returns {Number} determinant of a
  */
-
 function determinant(a) {
   return a[0] * a[3] - a[2] * a[1];
 }
+
 /**
  * Multiplies two mat2's
  *
@@ -558,22 +573,22 @@ function determinant(a) {
  * @param {ReadonlyMat2} b the second operand
  * @returns {mat2} out
  */
-
 function multiply(out, a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3];
   out[0] = a0 * b0 + a2 * b1;
   out[1] = a1 * b0 + a3 * b1;
   out[2] = a0 * b2 + a2 * b3;
   out[3] = a1 * b2 + a3 * b3;
   return out;
 }
+
 /**
  * Rotates a mat2 by the given angle
  *
@@ -582,12 +597,11 @@ function multiply(out, a, b) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat2} out
  */
-
 function rotate(out, a, rad) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var s = Math.sin(rad);
   var c = Math.cos(rad);
   out[0] = a0 * c + a2 * s;
@@ -596,6 +610,7 @@ function rotate(out, a, rad) {
   out[3] = a1 * -s + a3 * c;
   return out;
 }
+
 /**
  * Scales the mat2 by the dimensions in the given vec2
  *
@@ -604,20 +619,20 @@ function rotate(out, a, rad) {
  * @param {ReadonlyVec2} v the vec2 to scale the matrix by
  * @returns {mat2} out
  **/
-
 function scale(out, a, v) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var v0 = v[0],
-      v1 = v[1];
+    v1 = v[1];
   out[0] = a0 * v0;
   out[1] = a1 * v0;
   out[2] = a2 * v1;
   out[3] = a3 * v1;
   return out;
 }
+
 /**
  * Creates a matrix from a given angle
  * This is equivalent to (but much faster than):
@@ -629,7 +644,6 @@ function scale(out, a, v) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat2} out
  */
-
 function fromRotation(out, rad) {
   var s = Math.sin(rad);
   var c = Math.cos(rad);
@@ -639,6 +653,7 @@ function fromRotation(out, rad) {
   out[3] = c;
   return out;
 }
+
 /**
  * Creates a matrix from a vector scaling
  * This is equivalent to (but much faster than):
@@ -650,7 +665,6 @@ function fromRotation(out, rad) {
  * @param {ReadonlyVec2} v Scaling vector
  * @returns {mat2} out
  */
-
 function fromScaling(out, v) {
   out[0] = v[0];
   out[1] = 0;
@@ -658,26 +672,27 @@ function fromScaling(out, v) {
   out[3] = v[1];
   return out;
 }
+
 /**
  * Returns a string representation of a mat2
  *
  * @param {ReadonlyMat2} a matrix to represent as a string
  * @returns {String} string representation of the matrix
  */
-
 function str(a) {
   return "mat2(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ")";
 }
+
 /**
  * Returns Frobenius norm of a mat2
  *
  * @param {ReadonlyMat2} a the matrix to calculate Frobenius norm of
  * @returns {Number} Frobenius norm
  */
-
 function frob(a) {
-  return Math.hypot(a[0], a[1], a[2], a[3]);
+  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2] + a[3] * a[3]);
 }
+
 /**
  * Returns L, D and U matrices (Lower triangular, Diagonal and Upper triangular) by factorizing the input matrix
  * @param {ReadonlyMat2} L the lower triangular matrix
@@ -693,6 +708,7 @@ function LDU(L, D, U, a) {
   U[3] = a[3] - L[2] * U[1];
   return [L, D, U];
 }
+
 /**
  * Adds two mat2's
  *
@@ -701,7 +717,6 @@ function LDU(L, D, U, a) {
  * @param {ReadonlyMat2} b the second operand
  * @returns {mat2} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -709,6 +724,7 @@ function add(out, a, b) {
   out[3] = a[3] + b[3];
   return out;
 }
+
 /**
  * Subtracts matrix b from matrix a
  *
@@ -717,7 +733,6 @@ function add(out, a, b) {
  * @param {ReadonlyMat2} b the second operand
  * @returns {mat2} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
@@ -725,6 +740,7 @@ function subtract(out, a, b) {
   out[3] = a[3] - b[3];
   return out;
 }
+
 /**
  * Returns whether or not the matrices have exactly the same elements in the same position (when compared with ===)
  *
@@ -732,10 +748,10 @@ function subtract(out, a, b) {
  * @param {ReadonlyMat2} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3];
 }
+
 /**
  * Returns whether or not the matrices have approximately the same elements in the same position.
  *
@@ -743,18 +759,18 @@ function exactEquals(a, b) {
  * @param {ReadonlyMat2} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3));
 }
+
 /**
  * Multiply each element of the matrix by a scalar.
  *
@@ -763,7 +779,6 @@ function equals(a, b) {
  * @param {Number} b amount to scale the matrix's elements by
  * @returns {mat2} out
  */
-
 function multiplyScalar(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -771,6 +786,7 @@ function multiplyScalar(out, a, b) {
   out[3] = a[3] * b;
   return out;
 }
+
 /**
  * Adds two mat2's after multiplying each element of the second operand by a scalar value.
  *
@@ -780,7 +796,6 @@ function multiplyScalar(out, a, b) {
  * @param {Number} scale the amount to scale b's elements by before adding
  * @returns {mat2} out
  */
-
 function multiplyScalarAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
@@ -788,17 +803,17 @@ function multiplyScalarAndAdd(out, a, b, scale) {
   out[3] = a[3] + b[3] * scale;
   return out;
 }
+
 /**
  * Alias for {@link mat2.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link mat2.subtract}
  * @function
  */
-
 var sub = subtract;
 
 /***/ }),
@@ -834,6 +849,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "sub", function() { return sub; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 2x3 Matrix
  * @module mat2d
@@ -858,28 +874,25 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {mat2d} a new 2x3 matrix
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](6);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[1] = 0;
     out[2] = 0;
     out[4] = 0;
     out[5] = 0;
   }
-
   out[0] = 1;
   out[3] = 1;
   return out;
 }
+
 /**
  * Creates a new mat2d initialized with values from an existing matrix
  *
  * @param {ReadonlyMat2d} a matrix to clone
  * @returns {mat2d} a new 2x3 matrix
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](6);
   out[0] = a[0];
@@ -890,6 +903,7 @@ function clone(a) {
   out[5] = a[5];
   return out;
 }
+
 /**
  * Copy the values from one mat2d to another
  *
@@ -897,7 +911,6 @@ function clone(a) {
  * @param {ReadonlyMat2d} a the source matrix
  * @returns {mat2d} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -907,13 +920,13 @@ function copy(out, a) {
   out[5] = a[5];
   return out;
 }
+
 /**
  * Set a mat2d to the identity matrix
  *
  * @param {mat2d} out the receiving matrix
  * @returns {mat2d} out
  */
-
 function identity(out) {
   out[0] = 1;
   out[1] = 0;
@@ -923,6 +936,7 @@ function identity(out) {
   out[5] = 0;
   return out;
 }
+
 /**
  * Create a new mat2d with the given values
  *
@@ -934,7 +948,6 @@ function identity(out) {
  * @param {Number} ty Component TY (index 5)
  * @returns {mat2d} A new mat2d
  */
-
 function fromValues(a, b, c, d, tx, ty) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](6);
   out[0] = a;
@@ -945,6 +958,7 @@ function fromValues(a, b, c, d, tx, ty) {
   out[5] = ty;
   return out;
 }
+
 /**
  * Set the components of a mat2d to the given values
  *
@@ -957,7 +971,6 @@ function fromValues(a, b, c, d, tx, ty) {
  * @param {Number} ty Component TY (index 5)
  * @returns {mat2d} out
  */
-
 function set(out, a, b, c, d, tx, ty) {
   out[0] = a;
   out[1] = b;
@@ -967,27 +980,25 @@ function set(out, a, b, c, d, tx, ty) {
   out[5] = ty;
   return out;
 }
+
 /**
  * Inverts a mat2d
  *
  * @param {mat2d} out the receiving matrix
  * @param {ReadonlyMat2d} a the source matrix
- * @returns {mat2d} out
+ * @returns {mat2d | null} out, or null if source matrix is not invertible
  */
-
 function invert(out, a) {
   var aa = a[0],
-      ab = a[1],
-      ac = a[2],
-      ad = a[3];
+    ab = a[1],
+    ac = a[2],
+    ad = a[3];
   var atx = a[4],
-      aty = a[5];
+    aty = a[5];
   var det = aa * ad - ab * ac;
-
   if (!det) {
     return null;
   }
-
   det = 1.0 / det;
   out[0] = ad * det;
   out[1] = -ab * det;
@@ -997,16 +1008,17 @@ function invert(out, a) {
   out[5] = (ab * atx - aa * aty) * det;
   return out;
 }
+
 /**
  * Calculates the determinant of a mat2d
  *
  * @param {ReadonlyMat2d} a the source matrix
  * @returns {Number} determinant of a
  */
-
 function determinant(a) {
   return a[0] * a[3] - a[1] * a[2];
 }
+
 /**
  * Multiplies two mat2d's
  *
@@ -1015,20 +1027,19 @@ function determinant(a) {
  * @param {ReadonlyMat2d} b the second operand
  * @returns {mat2d} out
  */
-
 function multiply(out, a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3],
-      b4 = b[4],
-      b5 = b[5];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3],
+    b4 = b[4],
+    b5 = b[5];
   out[0] = a0 * b0 + a2 * b1;
   out[1] = a1 * b0 + a3 * b1;
   out[2] = a0 * b2 + a2 * b3;
@@ -1037,6 +1048,7 @@ function multiply(out, a, b) {
   out[5] = a1 * b4 + a3 * b5 + a5;
   return out;
 }
+
 /**
  * Rotates a mat2d by the given angle
  *
@@ -1045,14 +1057,13 @@ function multiply(out, a, b) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat2d} out
  */
-
 function rotate(out, a, rad) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5];
   var s = Math.sin(rad);
   var c = Math.cos(rad);
   out[0] = a0 * c + a2 * s;
@@ -1063,6 +1074,7 @@ function rotate(out, a, rad) {
   out[5] = a5;
   return out;
 }
+
 /**
  * Scales the mat2d by the dimensions in the given vec2
  *
@@ -1071,16 +1083,15 @@ function rotate(out, a, rad) {
  * @param {ReadonlyVec2} v the vec2 to scale the matrix by
  * @returns {mat2d} out
  **/
-
 function scale(out, a, v) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5];
   var v0 = v[0],
-      v1 = v[1];
+    v1 = v[1];
   out[0] = a0 * v0;
   out[1] = a1 * v0;
   out[2] = a2 * v1;
@@ -1089,6 +1100,7 @@ function scale(out, a, v) {
   out[5] = a5;
   return out;
 }
+
 /**
  * Translates the mat2d by the dimensions in the given vec2
  *
@@ -1097,16 +1109,15 @@ function scale(out, a, v) {
  * @param {ReadonlyVec2} v the vec2 to translate the matrix by
  * @returns {mat2d} out
  **/
-
 function translate(out, a, v) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5];
   var v0 = v[0],
-      v1 = v[1];
+    v1 = v[1];
   out[0] = a0;
   out[1] = a1;
   out[2] = a2;
@@ -1115,6 +1126,7 @@ function translate(out, a, v) {
   out[5] = a1 * v0 + a3 * v1 + a5;
   return out;
 }
+
 /**
  * Creates a matrix from a given angle
  * This is equivalent to (but much faster than):
@@ -1126,10 +1138,9 @@ function translate(out, a, v) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat2d} out
  */
-
 function fromRotation(out, rad) {
   var s = Math.sin(rad),
-      c = Math.cos(rad);
+    c = Math.cos(rad);
   out[0] = c;
   out[1] = s;
   out[2] = -s;
@@ -1138,6 +1149,7 @@ function fromRotation(out, rad) {
   out[5] = 0;
   return out;
 }
+
 /**
  * Creates a matrix from a vector scaling
  * This is equivalent to (but much faster than):
@@ -1149,7 +1161,6 @@ function fromRotation(out, rad) {
  * @param {ReadonlyVec2} v Scaling vector
  * @returns {mat2d} out
  */
-
 function fromScaling(out, v) {
   out[0] = v[0];
   out[1] = 0;
@@ -1159,6 +1170,7 @@ function fromScaling(out, v) {
   out[5] = 0;
   return out;
 }
+
 /**
  * Creates a matrix from a vector translation
  * This is equivalent to (but much faster than):
@@ -1170,7 +1182,6 @@ function fromScaling(out, v) {
  * @param {ReadonlyVec2} v Translation vector
  * @returns {mat2d} out
  */
-
 function fromTranslation(out, v) {
   out[0] = 1;
   out[1] = 0;
@@ -1180,26 +1191,27 @@ function fromTranslation(out, v) {
   out[5] = v[1];
   return out;
 }
+
 /**
  * Returns a string representation of a mat2d
  *
  * @param {ReadonlyMat2d} a matrix to represent as a string
  * @returns {String} string representation of the matrix
  */
-
 function str(a) {
   return "mat2d(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ", " + a[4] + ", " + a[5] + ")";
 }
+
 /**
  * Returns Frobenius norm of a mat2d
  *
  * @param {ReadonlyMat2d} a the matrix to calculate Frobenius norm of
  * @returns {Number} Frobenius norm
  */
-
 function frob(a) {
-  return Math.hypot(a[0], a[1], a[2], a[3], a[4], a[5], 1);
+  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2] + a[3] * a[3] + a[4] * a[4] + a[5] * a[5] + 1);
 }
+
 /**
  * Adds two mat2d's
  *
@@ -1208,7 +1220,6 @@ function frob(a) {
  * @param {ReadonlyMat2d} b the second operand
  * @returns {mat2d} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -1218,6 +1229,7 @@ function add(out, a, b) {
   out[5] = a[5] + b[5];
   return out;
 }
+
 /**
  * Subtracts matrix b from matrix a
  *
@@ -1226,7 +1238,6 @@ function add(out, a, b) {
  * @param {ReadonlyMat2d} b the second operand
  * @returns {mat2d} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
@@ -1236,6 +1247,7 @@ function subtract(out, a, b) {
   out[5] = a[5] - b[5];
   return out;
 }
+
 /**
  * Multiply each element of the matrix by a scalar.
  *
@@ -1244,7 +1256,6 @@ function subtract(out, a, b) {
  * @param {Number} b amount to scale the matrix's elements by
  * @returns {mat2d} out
  */
-
 function multiplyScalar(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -1254,6 +1265,7 @@ function multiplyScalar(out, a, b) {
   out[5] = a[5] * b;
   return out;
 }
+
 /**
  * Adds two mat2d's after multiplying each element of the second operand by a scalar value.
  *
@@ -1263,7 +1275,6 @@ function multiplyScalar(out, a, b) {
  * @param {Number} scale the amount to scale b's elements by before adding
  * @returns {mat2d} out
  */
-
 function multiplyScalarAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
@@ -1273,6 +1284,7 @@ function multiplyScalarAndAdd(out, a, b, scale) {
   out[5] = a[5] + b[5] * scale;
   return out;
 }
+
 /**
  * Returns whether or not the matrices have exactly the same elements in the same position (when compared with ===)
  *
@@ -1280,10 +1292,10 @@ function multiplyScalarAndAdd(out, a, b, scale) {
  * @param {ReadonlyMat2d} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3] && a[4] === b[4] && a[5] === b[5];
 }
+
 /**
  * Returns whether or not the matrices have approximately the same elements in the same position.
  *
@@ -1291,33 +1303,32 @@ function exactEquals(a, b) {
  * @param {ReadonlyMat2d} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3],
-      b4 = b[4],
-      b5 = b[5];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3],
+    b4 = b[4],
+    b5 = b[5];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3)) && Math.abs(a4 - b4) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a4), Math.abs(b4)) && Math.abs(a5 - b5) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a5), Math.abs(b5));
 }
+
 /**
  * Alias for {@link mat2d.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link mat2d.subtract}
  * @function
  */
-
 var sub = subtract;
 
 /***/ }),
@@ -1360,6 +1371,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "sub", function() { return sub; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 3x3 Matrix
  * @module mat3
@@ -1370,10 +1382,8 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {mat3} a new 3x3 matrix
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](9);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[1] = 0;
     out[2] = 0;
@@ -1382,12 +1392,12 @@ function create() {
     out[6] = 0;
     out[7] = 0;
   }
-
   out[0] = 1;
   out[4] = 1;
   out[8] = 1;
   return out;
 }
+
 /**
  * Copies the upper-left 3x3 values into the given mat3.
  *
@@ -1395,7 +1405,6 @@ function create() {
  * @param {ReadonlyMat4} a   the source 4x4 matrix
  * @returns {mat3} out
  */
-
 function fromMat4(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -1408,13 +1417,13 @@ function fromMat4(out, a) {
   out[8] = a[10];
   return out;
 }
+
 /**
  * Creates a new mat3 initialized with values from an existing matrix
  *
  * @param {ReadonlyMat3} a matrix to clone
  * @returns {mat3} a new 3x3 matrix
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](9);
   out[0] = a[0];
@@ -1428,6 +1437,7 @@ function clone(a) {
   out[8] = a[8];
   return out;
 }
+
 /**
  * Copy the values from one mat3 to another
  *
@@ -1435,7 +1445,6 @@ function clone(a) {
  * @param {ReadonlyMat3} a the source matrix
  * @returns {mat3} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -1448,6 +1457,7 @@ function copy(out, a) {
   out[8] = a[8];
   return out;
 }
+
 /**
  * Create a new mat3 with the given values
  *
@@ -1462,7 +1472,6 @@ function copy(out, a) {
  * @param {Number} m22 Component in column 2, row 2 position (index 8)
  * @returns {mat3} A new mat3
  */
-
 function fromValues(m00, m01, m02, m10, m11, m12, m20, m21, m22) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](9);
   out[0] = m00;
@@ -1476,6 +1485,7 @@ function fromValues(m00, m01, m02, m10, m11, m12, m20, m21, m22) {
   out[8] = m22;
   return out;
 }
+
 /**
  * Set the components of a mat3 to the given values
  *
@@ -1491,7 +1501,6 @@ function fromValues(m00, m01, m02, m10, m11, m12, m20, m21, m22) {
  * @param {Number} m22 Component in column 2, row 2 position (index 8)
  * @returns {mat3} out
  */
-
 function set(out, m00, m01, m02, m10, m11, m12, m20, m21, m22) {
   out[0] = m00;
   out[1] = m01;
@@ -1504,13 +1513,13 @@ function set(out, m00, m01, m02, m10, m11, m12, m20, m21, m22) {
   out[8] = m22;
   return out;
 }
+
 /**
  * Set a mat3 to the identity matrix
  *
  * @param {mat3} out the receiving matrix
  * @returns {mat3} out
  */
-
 function identity(out) {
   out[0] = 1;
   out[1] = 0;
@@ -1523,6 +1532,7 @@ function identity(out) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Transpose the values of a mat3
  *
@@ -1530,13 +1540,12 @@ function identity(out) {
  * @param {ReadonlyMat3} a the source matrix
  * @returns {mat3} out
  */
-
 function transpose(out, a) {
   // If we are transposing ourselves we can skip a few steps but have to cache some values
   if (out === a) {
     var a01 = a[1],
-        a02 = a[2],
-        a12 = a[5];
+      a02 = a[2],
+      a12 = a[5];
     out[1] = a[3];
     out[2] = a[6];
     out[3] = a01;
@@ -1554,37 +1563,35 @@ function transpose(out, a) {
     out[7] = a[5];
     out[8] = a[8];
   }
-
   return out;
 }
+
 /**
  * Inverts a mat3
  *
  * @param {mat3} out the receiving matrix
  * @param {ReadonlyMat3} a the source matrix
- * @returns {mat3} out
+ * @returns {mat3 | null} out, or null if source matrix is not invertible
  */
-
 function invert(out, a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2];
+    a01 = a[1],
+    a02 = a[2];
   var a10 = a[3],
-      a11 = a[4],
-      a12 = a[5];
+    a11 = a[4],
+    a12 = a[5];
   var a20 = a[6],
-      a21 = a[7],
-      a22 = a[8];
+    a21 = a[7],
+    a22 = a[8];
   var b01 = a22 * a11 - a12 * a21;
   var b11 = -a22 * a10 + a12 * a20;
-  var b21 = a21 * a10 - a11 * a20; // Calculate the determinant
+  var b21 = a21 * a10 - a11 * a20;
 
+  // Calculate the determinant
   var det = a00 * b01 + a01 * b11 + a02 * b21;
-
   if (!det) {
     return null;
   }
-
   det = 1.0 / det;
   out[0] = b01 * det;
   out[1] = (-a22 * a01 + a02 * a21) * det;
@@ -1597,6 +1604,7 @@ function invert(out, a) {
   out[8] = (a11 * a00 - a01 * a10) * det;
   return out;
 }
+
 /**
  * Calculates the adjugate of a mat3
  *
@@ -1604,17 +1612,16 @@ function invert(out, a) {
  * @param {ReadonlyMat3} a the source matrix
  * @returns {mat3} out
  */
-
 function adjoint(out, a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2];
+    a01 = a[1],
+    a02 = a[2];
   var a10 = a[3],
-      a11 = a[4],
-      a12 = a[5];
+    a11 = a[4],
+    a12 = a[5];
   var a20 = a[6],
-      a21 = a[7],
-      a22 = a[8];
+    a21 = a[7],
+    a22 = a[8];
   out[0] = a11 * a22 - a12 * a21;
   out[1] = a02 * a21 - a01 * a22;
   out[2] = a01 * a12 - a02 * a11;
@@ -1626,25 +1633,26 @@ function adjoint(out, a) {
   out[8] = a00 * a11 - a01 * a10;
   return out;
 }
+
 /**
  * Calculates the determinant of a mat3
  *
  * @param {ReadonlyMat3} a the source matrix
  * @returns {Number} determinant of a
  */
-
 function determinant(a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2];
+    a01 = a[1],
+    a02 = a[2];
   var a10 = a[3],
-      a11 = a[4],
-      a12 = a[5];
+    a11 = a[4],
+    a12 = a[5];
   var a20 = a[6],
-      a21 = a[7],
-      a22 = a[8];
+    a21 = a[7],
+    a22 = a[8];
   return a00 * (a22 * a11 - a12 * a21) + a01 * (-a22 * a10 + a12 * a20) + a02 * (a21 * a10 - a11 * a20);
 }
+
 /**
  * Multiplies two mat3's
  *
@@ -1653,26 +1661,25 @@ function determinant(a) {
  * @param {ReadonlyMat3} b the second operand
  * @returns {mat3} out
  */
-
 function multiply(out, a, b) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2];
+    a01 = a[1],
+    a02 = a[2];
   var a10 = a[3],
-      a11 = a[4],
-      a12 = a[5];
+    a11 = a[4],
+    a12 = a[5];
   var a20 = a[6],
-      a21 = a[7],
-      a22 = a[8];
+    a21 = a[7],
+    a22 = a[8];
   var b00 = b[0],
-      b01 = b[1],
-      b02 = b[2];
+    b01 = b[1],
+    b02 = b[2];
   var b10 = b[3],
-      b11 = b[4],
-      b12 = b[5];
+    b11 = b[4],
+    b12 = b[5];
   var b20 = b[6],
-      b21 = b[7],
-      b22 = b[8];
+    b21 = b[7],
+    b22 = b[8];
   out[0] = b00 * a00 + b01 * a10 + b02 * a20;
   out[1] = b00 * a01 + b01 * a11 + b02 * a21;
   out[2] = b00 * a02 + b01 * a12 + b02 * a22;
@@ -1684,6 +1691,7 @@ function multiply(out, a, b) {
   out[8] = b20 * a02 + b21 * a12 + b22 * a22;
   return out;
 }
+
 /**
  * Translate a mat3 by the given vector
  *
@@ -1692,19 +1700,18 @@ function multiply(out, a, b) {
  * @param {ReadonlyVec2} v vector to translate by
  * @returns {mat3} out
  */
-
 function translate(out, a, v) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a10 = a[3],
-      a11 = a[4],
-      a12 = a[5],
-      a20 = a[6],
-      a21 = a[7],
-      a22 = a[8],
-      x = v[0],
-      y = v[1];
+    a01 = a[1],
+    a02 = a[2],
+    a10 = a[3],
+    a11 = a[4],
+    a12 = a[5],
+    a20 = a[6],
+    a21 = a[7],
+    a22 = a[8],
+    x = v[0],
+    y = v[1];
   out[0] = a00;
   out[1] = a01;
   out[2] = a02;
@@ -1716,6 +1723,7 @@ function translate(out, a, v) {
   out[8] = x * a02 + y * a12 + a22;
   return out;
 }
+
 /**
  * Rotates a mat3 by the given angle
  *
@@ -1724,19 +1732,18 @@ function translate(out, a, v) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat3} out
  */
-
 function rotate(out, a, rad) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a10 = a[3],
-      a11 = a[4],
-      a12 = a[5],
-      a20 = a[6],
-      a21 = a[7],
-      a22 = a[8],
-      s = Math.sin(rad),
-      c = Math.cos(rad);
+    a01 = a[1],
+    a02 = a[2],
+    a10 = a[3],
+    a11 = a[4],
+    a12 = a[5],
+    a20 = a[6],
+    a21 = a[7],
+    a22 = a[8],
+    s = Math.sin(rad),
+    c = Math.cos(rad);
   out[0] = c * a00 + s * a10;
   out[1] = c * a01 + s * a11;
   out[2] = c * a02 + s * a12;
@@ -1748,18 +1755,18 @@ function rotate(out, a, rad) {
   out[8] = a22;
   return out;
 }
+
 /**
  * Scales the mat3 by the dimensions in the given vec2
  *
  * @param {mat3} out the receiving matrix
- * @param {ReadonlyMat3} a the matrix to rotate
+ * @param {ReadonlyMat3} a the matrix to scale
  * @param {ReadonlyVec2} v the vec2 to scale the matrix by
  * @returns {mat3} out
  **/
-
 function scale(out, a, v) {
   var x = v[0],
-      y = v[1];
+    y = v[1];
   out[0] = x * a[0];
   out[1] = x * a[1];
   out[2] = x * a[2];
@@ -1771,6 +1778,7 @@ function scale(out, a, v) {
   out[8] = a[8];
   return out;
 }
+
 /**
  * Creates a matrix from a vector translation
  * This is equivalent to (but much faster than):
@@ -1782,7 +1790,6 @@ function scale(out, a, v) {
  * @param {ReadonlyVec2} v Translation vector
  * @returns {mat3} out
  */
-
 function fromTranslation(out, v) {
   out[0] = 1;
   out[1] = 0;
@@ -1795,6 +1802,7 @@ function fromTranslation(out, v) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a given angle
  * This is equivalent to (but much faster than):
@@ -1806,10 +1814,9 @@ function fromTranslation(out, v) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat3} out
  */
-
 function fromRotation(out, rad) {
   var s = Math.sin(rad),
-      c = Math.cos(rad);
+    c = Math.cos(rad);
   out[0] = c;
   out[1] = s;
   out[2] = 0;
@@ -1821,6 +1828,7 @@ function fromRotation(out, rad) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a vector scaling
  * This is equivalent to (but much faster than):
@@ -1832,7 +1840,6 @@ function fromRotation(out, rad) {
  * @param {ReadonlyVec2} v Scaling vector
  * @returns {mat3} out
  */
-
 function fromScaling(out, v) {
   out[0] = v[0];
   out[1] = 0;
@@ -1845,6 +1852,7 @@ function fromScaling(out, v) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Copies the values from a mat2d into a mat3
  *
@@ -1852,7 +1860,6 @@ function fromScaling(out, v) {
  * @param {ReadonlyMat2d} a the matrix to copy
  * @returns {mat3} out
  **/
-
 function fromMat2d(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -1865,6 +1872,7 @@ function fromMat2d(out, a) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Calculates a 3x3 matrix from the given quaternion
  *
@@ -1873,12 +1881,11 @@ function fromMat2d(out, a) {
  *
  * @returns {mat3} out
  */
-
 function fromQuat(out, q) {
   var x = q[0],
-      y = q[1],
-      z = q[2],
-      w = q[3];
+    y = q[1],
+    z = q[2],
+    w = q[3];
   var x2 = x + x;
   var y2 = y + y;
   var z2 = z + z;
@@ -1902,6 +1909,7 @@ function fromQuat(out, q) {
   out[8] = 1 - xx - yy;
   return out;
 }
+
 /**
  * Calculates a 3x3 normal matrix (transpose inverse) from the 4x4 matrix
  *
@@ -1910,24 +1918,23 @@ function fromQuat(out, q) {
  *
  * @returns {mat3} out
  */
-
 function normalFromMat4(out, a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a03 = a[3];
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3];
   var a10 = a[4],
-      a11 = a[5],
-      a12 = a[6],
-      a13 = a[7];
+    a11 = a[5],
+    a12 = a[6],
+    a13 = a[7];
   var a20 = a[8],
-      a21 = a[9],
-      a22 = a[10],
-      a23 = a[11];
+    a21 = a[9],
+    a22 = a[10],
+    a23 = a[11];
   var a30 = a[12],
-      a31 = a[13],
-      a32 = a[14],
-      a33 = a[15];
+    a31 = a[13],
+    a32 = a[14],
+    a33 = a[15];
   var b00 = a00 * a11 - a01 * a10;
   var b01 = a00 * a12 - a02 * a10;
   var b02 = a00 * a13 - a03 * a10;
@@ -1939,14 +1946,13 @@ function normalFromMat4(out, a) {
   var b08 = a20 * a33 - a23 * a30;
   var b09 = a21 * a32 - a22 * a31;
   var b10 = a21 * a33 - a23 * a31;
-  var b11 = a22 * a33 - a23 * a32; // Calculate the determinant
+  var b11 = a22 * a33 - a23 * a32;
 
+  // Calculate the determinant
   var det = b00 * b11 - b01 * b10 + b02 * b09 + b03 * b08 - b04 * b07 + b05 * b06;
-
   if (!det) {
     return null;
   }
-
   det = 1.0 / det;
   out[0] = (a11 * b11 - a12 * b10 + a13 * b09) * det;
   out[1] = (a12 * b08 - a10 * b11 - a13 * b07) * det;
@@ -1959,6 +1965,7 @@ function normalFromMat4(out, a) {
   out[8] = (a30 * b04 - a31 * b02 + a33 * b00) * det;
   return out;
 }
+
 /**
  * Generates a 2D projection matrix with the given bounds
  *
@@ -1967,7 +1974,6 @@ function normalFromMat4(out, a) {
  * @param {number} height Height of gl context
  * @returns {mat3} out
  */
-
 function projection(out, width, height) {
   out[0] = 2 / width;
   out[1] = 0;
@@ -1980,26 +1986,27 @@ function projection(out, width, height) {
   out[8] = 1;
   return out;
 }
+
 /**
  * Returns a string representation of a mat3
  *
  * @param {ReadonlyMat3} a matrix to represent as a string
  * @returns {String} string representation of the matrix
  */
-
 function str(a) {
   return "mat3(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ", " + a[4] + ", " + a[5] + ", " + a[6] + ", " + a[7] + ", " + a[8] + ")";
 }
+
 /**
  * Returns Frobenius norm of a mat3
  *
  * @param {ReadonlyMat3} a the matrix to calculate Frobenius norm of
  * @returns {Number} Frobenius norm
  */
-
 function frob(a) {
-  return Math.hypot(a[0], a[1], a[2], a[3], a[4], a[5], a[6], a[7], a[8]);
+  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2] + a[3] * a[3] + a[4] * a[4] + a[5] * a[5] + a[6] * a[6] + a[7] * a[7] + a[8] * a[8]);
 }
+
 /**
  * Adds two mat3's
  *
@@ -2008,7 +2015,6 @@ function frob(a) {
  * @param {ReadonlyMat3} b the second operand
  * @returns {mat3} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -2021,6 +2027,7 @@ function add(out, a, b) {
   out[8] = a[8] + b[8];
   return out;
 }
+
 /**
  * Subtracts matrix b from matrix a
  *
@@ -2029,7 +2036,6 @@ function add(out, a, b) {
  * @param {ReadonlyMat3} b the second operand
  * @returns {mat3} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
@@ -2042,6 +2048,7 @@ function subtract(out, a, b) {
   out[8] = a[8] - b[8];
   return out;
 }
+
 /**
  * Multiply each element of the matrix by a scalar.
  *
@@ -2050,7 +2057,6 @@ function subtract(out, a, b) {
  * @param {Number} b amount to scale the matrix's elements by
  * @returns {mat3} out
  */
-
 function multiplyScalar(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -2063,6 +2069,7 @@ function multiplyScalar(out, a, b) {
   out[8] = a[8] * b;
   return out;
 }
+
 /**
  * Adds two mat3's after multiplying each element of the second operand by a scalar value.
  *
@@ -2072,7 +2079,6 @@ function multiplyScalar(out, a, b) {
  * @param {Number} scale the amount to scale b's elements by before adding
  * @returns {mat3} out
  */
-
 function multiplyScalarAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
@@ -2085,6 +2091,7 @@ function multiplyScalarAndAdd(out, a, b, scale) {
   out[8] = a[8] + b[8] * scale;
   return out;
 }
+
 /**
  * Returns whether or not the matrices have exactly the same elements in the same position (when compared with ===)
  *
@@ -2092,10 +2099,10 @@ function multiplyScalarAndAdd(out, a, b, scale) {
  * @param {ReadonlyMat3} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3] && a[4] === b[4] && a[5] === b[5] && a[6] === b[6] && a[7] === b[7] && a[8] === b[8];
 }
+
 /**
  * Returns whether or not the matrices have approximately the same elements in the same position.
  *
@@ -2103,39 +2110,38 @@ function exactEquals(a, b) {
  * @param {ReadonlyMat3} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5],
-      a6 = a[6],
-      a7 = a[7],
-      a8 = a[8];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5],
+    a6 = a[6],
+    a7 = a[7],
+    a8 = a[8];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3],
-      b4 = b[4],
-      b5 = b[5],
-      b6 = b[6],
-      b7 = b[7],
-      b8 = b[8];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3],
+    b4 = b[4],
+    b5 = b[5],
+    b6 = b[6],
+    b7 = b[7],
+    b8 = b[8];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3)) && Math.abs(a4 - b4) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a4), Math.abs(b4)) && Math.abs(a5 - b5) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a5), Math.abs(b5)) && Math.abs(a6 - b6) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a6), Math.abs(b6)) && Math.abs(a7 - b7) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a7), Math.abs(b7)) && Math.abs(a8 - b8) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a8), Math.abs(b8));
 }
+
 /**
  * Alias for {@link mat3.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link mat3.subtract}
  * @function
  */
-
 var sub = subtract;
 
 /***/ }),
@@ -2172,13 +2178,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getTranslation", function() { return getTranslation; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getScaling", function() { return getScaling; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getRotation", function() { return getRotation; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "decompose", function() { return decompose; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "fromRotationTranslationScale", function() { return fromRotationTranslationScale; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "fromRotationTranslationScaleOrigin", function() { return fromRotationTranslationScaleOrigin; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "fromQuat", function() { return fromQuat; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "frustum", function() { return frustum; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "perspectiveNO", function() { return perspectiveNO; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "perspective", function() { return perspective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "perspectiveZO", function() { return perspectiveZO; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "perspectiveFromFieldOfView", function() { return perspectiveFromFieldOfView; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "orthoNO", function() { return orthoNO; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ortho", function() { return ortho; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "orthoZO", function() { return orthoZO; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "lookAt", function() { return lookAt; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "targetTo", function() { return targetTo; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "str", function() { return str; });
@@ -2193,6 +2204,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "sub", function() { return sub; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 4x4 Matrix<br>Format: column-major, when typed out it looks like row-major<br>The matrices are being post multiplied.
  * @module mat4
@@ -2203,10 +2215,8 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {mat4} a new 4x4 matrix
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](16);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[1] = 0;
     out[2] = 0;
@@ -2221,20 +2231,19 @@ function create() {
     out[13] = 0;
     out[14] = 0;
   }
-
   out[0] = 1;
   out[5] = 1;
   out[10] = 1;
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a new mat4 initialized with values from an existing matrix
  *
  * @param {ReadonlyMat4} a matrix to clone
  * @returns {mat4} a new 4x4 matrix
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](16);
   out[0] = a[0];
@@ -2255,6 +2264,7 @@ function clone(a) {
   out[15] = a[15];
   return out;
 }
+
 /**
  * Copy the values from one mat4 to another
  *
@@ -2262,7 +2272,6 @@ function clone(a) {
  * @param {ReadonlyMat4} a the source matrix
  * @returns {mat4} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -2282,6 +2291,7 @@ function copy(out, a) {
   out[15] = a[15];
   return out;
 }
+
 /**
  * Create a new mat4 with the given values
  *
@@ -2303,7 +2313,6 @@ function copy(out, a) {
  * @param {Number} m33 Component in column 3, row 3 position (index 15)
  * @returns {mat4} A new mat4
  */
-
 function fromValues(m00, m01, m02, m03, m10, m11, m12, m13, m20, m21, m22, m23, m30, m31, m32, m33) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](16);
   out[0] = m00;
@@ -2324,6 +2333,7 @@ function fromValues(m00, m01, m02, m03, m10, m11, m12, m13, m20, m21, m22, m23, 
   out[15] = m33;
   return out;
 }
+
 /**
  * Set the components of a mat4 to the given values
  *
@@ -2346,7 +2356,6 @@ function fromValues(m00, m01, m02, m03, m10, m11, m12, m13, m20, m21, m22, m23, 
  * @param {Number} m33 Component in column 3, row 3 position (index 15)
  * @returns {mat4} out
  */
-
 function set(out, m00, m01, m02, m03, m10, m11, m12, m13, m20, m21, m22, m23, m30, m31, m32, m33) {
   out[0] = m00;
   out[1] = m01;
@@ -2366,13 +2375,13 @@ function set(out, m00, m01, m02, m03, m10, m11, m12, m13, m20, m21, m22, m23, m3
   out[15] = m33;
   return out;
 }
+
 /**
  * Set a mat4 to the identity matrix
  *
  * @param {mat4} out the receiving matrix
  * @returns {mat4} out
  */
-
 function identity(out) {
   out[0] = 1;
   out[1] = 0;
@@ -2392,6 +2401,7 @@ function identity(out) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Transpose the values of a mat4
  *
@@ -2399,15 +2409,14 @@ function identity(out) {
  * @param {ReadonlyMat4} a the source matrix
  * @returns {mat4} out
  */
-
 function transpose(out, a) {
   // If we are transposing ourselves we can skip a few steps but have to cache some values
   if (out === a) {
     var a01 = a[1],
-        a02 = a[2],
-        a03 = a[3];
+      a02 = a[2],
+      a03 = a[3];
     var a12 = a[6],
-        a13 = a[7];
+      a13 = a[7];
     var a23 = a[11];
     out[1] = a[4];
     out[2] = a[8];
@@ -2439,34 +2448,33 @@ function transpose(out, a) {
     out[14] = a[11];
     out[15] = a[15];
   }
-
   return out;
 }
+
 /**
  * Inverts a mat4
  *
  * @param {mat4} out the receiving matrix
  * @param {ReadonlyMat4} a the source matrix
- * @returns {mat4} out
+ * @returns {mat4 | null} out, or null if source matrix is not invertible
  */
-
 function invert(out, a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a03 = a[3];
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3];
   var a10 = a[4],
-      a11 = a[5],
-      a12 = a[6],
-      a13 = a[7];
+    a11 = a[5],
+    a12 = a[6],
+    a13 = a[7];
   var a20 = a[8],
-      a21 = a[9],
-      a22 = a[10],
-      a23 = a[11];
+    a21 = a[9],
+    a22 = a[10],
+    a23 = a[11];
   var a30 = a[12],
-      a31 = a[13],
-      a32 = a[14],
-      a33 = a[15];
+    a31 = a[13],
+    a32 = a[14],
+    a33 = a[15];
   var b00 = a00 * a11 - a01 * a10;
   var b01 = a00 * a12 - a02 * a10;
   var b02 = a00 * a13 - a03 * a10;
@@ -2478,14 +2486,13 @@ function invert(out, a) {
   var b08 = a20 * a33 - a23 * a30;
   var b09 = a21 * a32 - a22 * a31;
   var b10 = a21 * a33 - a23 * a31;
-  var b11 = a22 * a33 - a23 * a32; // Calculate the determinant
+  var b11 = a22 * a33 - a23 * a32;
 
+  // Calculate the determinant
   var det = b00 * b11 - b01 * b10 + b02 * b09 + b03 * b08 - b04 * b07 + b05 * b06;
-
   if (!det) {
     return null;
   }
-
   det = 1.0 / det;
   out[0] = (a11 * b11 - a12 * b10 + a13 * b09) * det;
   out[1] = (a02 * b10 - a01 * b11 - a03 * b09) * det;
@@ -2505,6 +2512,7 @@ function invert(out, a) {
   out[15] = (a20 * b03 - a21 * b01 + a22 * b00) * det;
   return out;
 }
+
 /**
  * Calculates the adjugate of a mat4
  *
@@ -2512,66 +2520,23 @@ function invert(out, a) {
  * @param {ReadonlyMat4} a the source matrix
  * @returns {mat4} out
  */
-
 function adjoint(out, a) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a03 = a[3];
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3];
   var a10 = a[4],
-      a11 = a[5],
-      a12 = a[6],
-      a13 = a[7];
+    a11 = a[5],
+    a12 = a[6],
+    a13 = a[7];
   var a20 = a[8],
-      a21 = a[9],
-      a22 = a[10],
-      a23 = a[11];
+    a21 = a[9],
+    a22 = a[10],
+    a23 = a[11];
   var a30 = a[12],
-      a31 = a[13],
-      a32 = a[14],
-      a33 = a[15];
-  out[0] = a11 * (a22 * a33 - a23 * a32) - a21 * (a12 * a33 - a13 * a32) + a31 * (a12 * a23 - a13 * a22);
-  out[1] = -(a01 * (a22 * a33 - a23 * a32) - a21 * (a02 * a33 - a03 * a32) + a31 * (a02 * a23 - a03 * a22));
-  out[2] = a01 * (a12 * a33 - a13 * a32) - a11 * (a02 * a33 - a03 * a32) + a31 * (a02 * a13 - a03 * a12);
-  out[3] = -(a01 * (a12 * a23 - a13 * a22) - a11 * (a02 * a23 - a03 * a22) + a21 * (a02 * a13 - a03 * a12));
-  out[4] = -(a10 * (a22 * a33 - a23 * a32) - a20 * (a12 * a33 - a13 * a32) + a30 * (a12 * a23 - a13 * a22));
-  out[5] = a00 * (a22 * a33 - a23 * a32) - a20 * (a02 * a33 - a03 * a32) + a30 * (a02 * a23 - a03 * a22);
-  out[6] = -(a00 * (a12 * a33 - a13 * a32) - a10 * (a02 * a33 - a03 * a32) + a30 * (a02 * a13 - a03 * a12));
-  out[7] = a00 * (a12 * a23 - a13 * a22) - a10 * (a02 * a23 - a03 * a22) + a20 * (a02 * a13 - a03 * a12);
-  out[8] = a10 * (a21 * a33 - a23 * a31) - a20 * (a11 * a33 - a13 * a31) + a30 * (a11 * a23 - a13 * a21);
-  out[9] = -(a00 * (a21 * a33 - a23 * a31) - a20 * (a01 * a33 - a03 * a31) + a30 * (a01 * a23 - a03 * a21));
-  out[10] = a00 * (a11 * a33 - a13 * a31) - a10 * (a01 * a33 - a03 * a31) + a30 * (a01 * a13 - a03 * a11);
-  out[11] = -(a00 * (a11 * a23 - a13 * a21) - a10 * (a01 * a23 - a03 * a21) + a20 * (a01 * a13 - a03 * a11));
-  out[12] = -(a10 * (a21 * a32 - a22 * a31) - a20 * (a11 * a32 - a12 * a31) + a30 * (a11 * a22 - a12 * a21));
-  out[13] = a00 * (a21 * a32 - a22 * a31) - a20 * (a01 * a32 - a02 * a31) + a30 * (a01 * a22 - a02 * a21);
-  out[14] = -(a00 * (a11 * a32 - a12 * a31) - a10 * (a01 * a32 - a02 * a31) + a30 * (a01 * a12 - a02 * a11));
-  out[15] = a00 * (a11 * a22 - a12 * a21) - a10 * (a01 * a22 - a02 * a21) + a20 * (a01 * a12 - a02 * a11);
-  return out;
-}
-/**
- * Calculates the determinant of a mat4
- *
- * @param {ReadonlyMat4} a the source matrix
- * @returns {Number} determinant of a
- */
-
-function determinant(a) {
-  var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a03 = a[3];
-  var a10 = a[4],
-      a11 = a[5],
-      a12 = a[6],
-      a13 = a[7];
-  var a20 = a[8],
-      a21 = a[9],
-      a22 = a[10],
-      a23 = a[11];
-  var a30 = a[12],
-      a31 = a[13],
-      a32 = a[14],
-      a33 = a[15];
+    a31 = a[13],
+    a32 = a[14],
+    a33 = a[15];
   var b00 = a00 * a11 - a01 * a10;
   var b01 = a00 * a12 - a02 * a10;
   var b02 = a00 * a13 - a03 * a10;
@@ -2583,10 +2548,64 @@ function determinant(a) {
   var b08 = a20 * a33 - a23 * a30;
   var b09 = a21 * a32 - a22 * a31;
   var b10 = a21 * a33 - a23 * a31;
-  var b11 = a22 * a33 - a23 * a32; // Calculate the determinant
-
-  return b00 * b11 - b01 * b10 + b02 * b09 + b03 * b08 - b04 * b07 + b05 * b06;
+  var b11 = a22 * a33 - a23 * a32;
+  out[0] = a11 * b11 - a12 * b10 + a13 * b09;
+  out[1] = a02 * b10 - a01 * b11 - a03 * b09;
+  out[2] = a31 * b05 - a32 * b04 + a33 * b03;
+  out[3] = a22 * b04 - a21 * b05 - a23 * b03;
+  out[4] = a12 * b08 - a10 * b11 - a13 * b07;
+  out[5] = a00 * b11 - a02 * b08 + a03 * b07;
+  out[6] = a32 * b02 - a30 * b05 - a33 * b01;
+  out[7] = a20 * b05 - a22 * b02 + a23 * b01;
+  out[8] = a10 * b10 - a11 * b08 + a13 * b06;
+  out[9] = a01 * b08 - a00 * b10 - a03 * b06;
+  out[10] = a30 * b04 - a31 * b02 + a33 * b00;
+  out[11] = a21 * b02 - a20 * b04 - a23 * b00;
+  out[12] = a11 * b07 - a10 * b09 - a12 * b06;
+  out[13] = a00 * b09 - a01 * b07 + a02 * b06;
+  out[14] = a31 * b01 - a30 * b03 - a32 * b00;
+  out[15] = a20 * b03 - a21 * b01 + a22 * b00;
+  return out;
 }
+
+/**
+ * Calculates the determinant of a mat4
+ *
+ * @param {ReadonlyMat4} a the source matrix
+ * @returns {Number} determinant of a
+ */
+function determinant(a) {
+  var a00 = a[0],
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3];
+  var a10 = a[4],
+    a11 = a[5],
+    a12 = a[6],
+    a13 = a[7];
+  var a20 = a[8],
+    a21 = a[9],
+    a22 = a[10],
+    a23 = a[11];
+  var a30 = a[12],
+    a31 = a[13],
+    a32 = a[14],
+    a33 = a[15];
+  var b0 = a00 * a11 - a01 * a10;
+  var b1 = a00 * a12 - a02 * a10;
+  var b2 = a01 * a12 - a02 * a11;
+  var b3 = a20 * a31 - a21 * a30;
+  var b4 = a20 * a32 - a22 * a30;
+  var b5 = a21 * a32 - a22 * a31;
+  var b6 = a00 * b5 - a01 * b4 + a02 * b3;
+  var b7 = a10 * b5 - a11 * b4 + a12 * b3;
+  var b8 = a20 * b2 - a21 * b1 + a22 * b0;
+  var b9 = a30 * b2 - a31 * b1 + a32 * b0;
+
+  // Calculate the determinant
+  return a13 * b6 - a03 * b7 + a33 * b8 - a23 * b9;
+}
+
 /**
  * Multiplies two mat4s
  *
@@ -2595,29 +2614,29 @@ function determinant(a) {
  * @param {ReadonlyMat4} b the second operand
  * @returns {mat4} out
  */
-
 function multiply(out, a, b) {
   var a00 = a[0],
-      a01 = a[1],
-      a02 = a[2],
-      a03 = a[3];
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3];
   var a10 = a[4],
-      a11 = a[5],
-      a12 = a[6],
-      a13 = a[7];
+    a11 = a[5],
+    a12 = a[6],
+    a13 = a[7];
   var a20 = a[8],
-      a21 = a[9],
-      a22 = a[10],
-      a23 = a[11];
+    a21 = a[9],
+    a22 = a[10],
+    a23 = a[11];
   var a30 = a[12],
-      a31 = a[13],
-      a32 = a[14],
-      a33 = a[15]; // Cache only the current line of the second matrix
+    a31 = a[13],
+    a32 = a[14],
+    a33 = a[15];
 
+  // Cache only the current line of the second matrix
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3];
   out[0] = b0 * a00 + b1 * a10 + b2 * a20 + b3 * a30;
   out[1] = b0 * a01 + b1 * a11 + b2 * a21 + b3 * a31;
   out[2] = b0 * a02 + b1 * a12 + b2 * a22 + b3 * a32;
@@ -2648,6 +2667,7 @@ function multiply(out, a, b) {
   out[15] = b0 * a03 + b1 * a13 + b2 * a23 + b3 * a33;
   return out;
 }
+
 /**
  * Translate a mat4 by the given vector
  *
@@ -2656,15 +2676,13 @@ function multiply(out, a, b) {
  * @param {ReadonlyVec3} v vector to translate by
  * @returns {mat4} out
  */
-
 function translate(out, a, v) {
   var x = v[0],
-      y = v[1],
-      z = v[2];
+    y = v[1],
+    z = v[2];
   var a00, a01, a02, a03;
   var a10, a11, a12, a13;
   var a20, a21, a22, a23;
-
   if (a === out) {
     out[12] = a[0] * x + a[4] * y + a[8] * z + a[12];
     out[13] = a[1] * x + a[5] * y + a[9] * z + a[13];
@@ -2700,9 +2718,9 @@ function translate(out, a, v) {
     out[14] = a02 * x + a12 * y + a22 * z + a[14];
     out[15] = a03 * x + a13 * y + a23 * z + a[15];
   }
-
   return out;
 }
+
 /**
  * Scales the mat4 by the dimensions in the given vec3 not using vectorization
  *
@@ -2711,11 +2729,10 @@ function translate(out, a, v) {
  * @param {ReadonlyVec3} v the vec3 to scale the matrix by
  * @returns {mat4} out
  **/
-
 function scale(out, a, v) {
   var x = v[0],
-      y = v[1],
-      z = v[2];
+    y = v[1],
+    z = v[2];
   out[0] = a[0] * x;
   out[1] = a[1] * x;
   out[2] = a[2] * x;
@@ -2734,6 +2751,7 @@ function scale(out, a, v) {
   out[15] = a[15];
   return out;
 }
+
 /**
  * Rotates a mat4 by the given angle around the given axis
  *
@@ -2743,12 +2761,11 @@ function scale(out, a, v) {
  * @param {ReadonlyVec3} axis the axis to rotate around
  * @returns {mat4} out
  */
-
 function rotate(out, a, rad, axis) {
   var x = axis[0],
-      y = axis[1],
-      z = axis[2];
-  var len = Math.hypot(x, y, z);
+    y = axis[1],
+    z = axis[2];
+  var len = Math.sqrt(x * x + y * y + z * z);
   var s, c, t;
   var a00, a01, a02, a03;
   var a10, a11, a12, a13;
@@ -2756,11 +2773,9 @@ function rotate(out, a, rad, axis) {
   var b00, b01, b02;
   var b10, b11, b12;
   var b20, b21, b22;
-
   if (len < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     return null;
   }
-
   len = 1 / len;
   x *= len;
   y *= len;
@@ -2779,8 +2794,9 @@ function rotate(out, a, rad, axis) {
   a20 = a[8];
   a21 = a[9];
   a22 = a[10];
-  a23 = a[11]; // Construct the elements of the rotation matrix
+  a23 = a[11];
 
+  // Construct the elements of the rotation matrix
   b00 = x * x * t + c;
   b01 = y * x * t + z * s;
   b02 = z * x * t - y * s;
@@ -2789,8 +2805,9 @@ function rotate(out, a, rad, axis) {
   b12 = z * y * t + x * s;
   b20 = x * z * t + y * s;
   b21 = y * z * t - x * s;
-  b22 = z * z * t + c; // Perform rotation-specific matrix multiplication
+  b22 = z * z * t + c;
 
+  // Perform rotation-specific matrix multiplication
   out[0] = a00 * b00 + a10 * b01 + a20 * b02;
   out[1] = a01 * b00 + a11 * b01 + a21 * b02;
   out[2] = a02 * b00 + a12 * b01 + a22 * b02;
@@ -2803,7 +2820,6 @@ function rotate(out, a, rad, axis) {
   out[9] = a01 * b20 + a11 * b21 + a21 * b22;
   out[10] = a02 * b20 + a12 * b21 + a22 * b22;
   out[11] = a03 * b20 + a13 * b21 + a23 * b22;
-
   if (a !== out) {
     // If the source and destination differ, copy the unchanged last row
     out[12] = a[12];
@@ -2811,9 +2827,9 @@ function rotate(out, a, rad, axis) {
     out[14] = a[14];
     out[15] = a[15];
   }
-
   return out;
 }
+
 /**
  * Rotates a matrix by the given angle around the X axis
  *
@@ -2822,7 +2838,6 @@ function rotate(out, a, rad, axis) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function rotateX(out, a, rad) {
   var s = Math.sin(rad);
   var c = Math.cos(rad);
@@ -2834,7 +2849,6 @@ function rotateX(out, a, rad) {
   var a21 = a[9];
   var a22 = a[10];
   var a23 = a[11];
-
   if (a !== out) {
     // If the source and destination differ, copy the unchanged rows
     out[0] = a[0];
@@ -2845,9 +2859,9 @@ function rotateX(out, a, rad) {
     out[13] = a[13];
     out[14] = a[14];
     out[15] = a[15];
-  } // Perform axis-specific matrix multiplication
+  }
 
-
+  // Perform axis-specific matrix multiplication
   out[4] = a10 * c + a20 * s;
   out[5] = a11 * c + a21 * s;
   out[6] = a12 * c + a22 * s;
@@ -2858,6 +2872,7 @@ function rotateX(out, a, rad) {
   out[11] = a23 * c - a13 * s;
   return out;
 }
+
 /**
  * Rotates a matrix by the given angle around the Y axis
  *
@@ -2866,7 +2881,6 @@ function rotateX(out, a, rad) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function rotateY(out, a, rad) {
   var s = Math.sin(rad);
   var c = Math.cos(rad);
@@ -2878,7 +2892,6 @@ function rotateY(out, a, rad) {
   var a21 = a[9];
   var a22 = a[10];
   var a23 = a[11];
-
   if (a !== out) {
     // If the source and destination differ, copy the unchanged rows
     out[4] = a[4];
@@ -2889,9 +2902,9 @@ function rotateY(out, a, rad) {
     out[13] = a[13];
     out[14] = a[14];
     out[15] = a[15];
-  } // Perform axis-specific matrix multiplication
+  }
 
-
+  // Perform axis-specific matrix multiplication
   out[0] = a00 * c - a20 * s;
   out[1] = a01 * c - a21 * s;
   out[2] = a02 * c - a22 * s;
@@ -2902,6 +2915,7 @@ function rotateY(out, a, rad) {
   out[11] = a03 * s + a23 * c;
   return out;
 }
+
 /**
  * Rotates a matrix by the given angle around the Z axis
  *
@@ -2910,7 +2924,6 @@ function rotateY(out, a, rad) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function rotateZ(out, a, rad) {
   var s = Math.sin(rad);
   var c = Math.cos(rad);
@@ -2922,7 +2935,6 @@ function rotateZ(out, a, rad) {
   var a11 = a[5];
   var a12 = a[6];
   var a13 = a[7];
-
   if (a !== out) {
     // If the source and destination differ, copy the unchanged last row
     out[8] = a[8];
@@ -2933,9 +2945,9 @@ function rotateZ(out, a, rad) {
     out[13] = a[13];
     out[14] = a[14];
     out[15] = a[15];
-  } // Perform axis-specific matrix multiplication
+  }
 
-
+  // Perform axis-specific matrix multiplication
   out[0] = a00 * c + a10 * s;
   out[1] = a01 * c + a11 * s;
   out[2] = a02 * c + a12 * s;
@@ -2946,6 +2958,7 @@ function rotateZ(out, a, rad) {
   out[7] = a13 * c - a03 * s;
   return out;
 }
+
 /**
  * Creates a matrix from a vector translation
  * This is equivalent to (but much faster than):
@@ -2957,7 +2970,6 @@ function rotateZ(out, a, rad) {
  * @param {ReadonlyVec3} v Translation vector
  * @returns {mat4} out
  */
-
 function fromTranslation(out, v) {
   out[0] = 1;
   out[1] = 0;
@@ -2977,6 +2989,7 @@ function fromTranslation(out, v) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a vector scaling
  * This is equivalent to (but much faster than):
@@ -2988,7 +3001,6 @@ function fromTranslation(out, v) {
  * @param {ReadonlyVec3} v Scaling vector
  * @returns {mat4} out
  */
-
 function fromScaling(out, v) {
   out[0] = v[0];
   out[1] = 0;
@@ -3008,6 +3020,7 @@ function fromScaling(out, v) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a given angle around a given axis
  * This is equivalent to (but much faster than):
@@ -3020,26 +3033,24 @@ function fromScaling(out, v) {
  * @param {ReadonlyVec3} axis the axis to rotate around
  * @returns {mat4} out
  */
-
 function fromRotation(out, rad, axis) {
   var x = axis[0],
-      y = axis[1],
-      z = axis[2];
-  var len = Math.hypot(x, y, z);
+    y = axis[1],
+    z = axis[2];
+  var len = Math.sqrt(x * x + y * y + z * z);
   var s, c, t;
-
   if (len < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     return null;
   }
-
   len = 1 / len;
   x *= len;
   y *= len;
   z *= len;
   s = Math.sin(rad);
   c = Math.cos(rad);
-  t = 1 - c; // Perform rotation-specific matrix multiplication
+  t = 1 - c;
 
+  // Perform rotation-specific matrix multiplication
   out[0] = x * x * t + c;
   out[1] = y * x * t + z * s;
   out[2] = z * x * t - y * s;
@@ -3058,6 +3069,7 @@ function fromRotation(out, rad, axis) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from the given angle around the X axis
  * This is equivalent to (but much faster than):
@@ -3069,11 +3081,11 @@ function fromRotation(out, rad, axis) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function fromXRotation(out, rad) {
   var s = Math.sin(rad);
-  var c = Math.cos(rad); // Perform axis-specific matrix multiplication
+  var c = Math.cos(rad);
 
+  // Perform axis-specific matrix multiplication
   out[0] = 1;
   out[1] = 0;
   out[2] = 0;
@@ -3092,6 +3104,7 @@ function fromXRotation(out, rad) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from the given angle around the Y axis
  * This is equivalent to (but much faster than):
@@ -3103,11 +3116,11 @@ function fromXRotation(out, rad) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function fromYRotation(out, rad) {
   var s = Math.sin(rad);
-  var c = Math.cos(rad); // Perform axis-specific matrix multiplication
+  var c = Math.cos(rad);
 
+  // Perform axis-specific matrix multiplication
   out[0] = c;
   out[1] = 0;
   out[2] = -s;
@@ -3126,6 +3139,7 @@ function fromYRotation(out, rad) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from the given angle around the Z axis
  * This is equivalent to (but much faster than):
@@ -3137,11 +3151,11 @@ function fromYRotation(out, rad) {
  * @param {Number} rad the angle to rotate the matrix by
  * @returns {mat4} out
  */
-
 function fromZRotation(out, rad) {
   var s = Math.sin(rad);
-  var c = Math.cos(rad); // Perform axis-specific matrix multiplication
+  var c = Math.cos(rad);
 
+  // Perform axis-specific matrix multiplication
   out[0] = c;
   out[1] = s;
   out[2] = 0;
@@ -3160,28 +3174,28 @@ function fromZRotation(out, rad) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a quaternion rotation and vector translation
  * This is equivalent to (but much faster than):
  *
  *     mat4.identity(dest);
- *     mat4.translate(dest, vec);
+ *     mat4.translate(dest, dest, vec);
  *     let quatMat = mat4.create();
- *     quat4.toMat4(quat, quatMat);
- *     mat4.multiply(dest, quatMat);
+ *     mat4.fromQuat(quatMat, quat);
+ *     mat4.multiply(dest, dest, quatMat);
  *
  * @param {mat4} out mat4 receiving operation result
- * @param {quat4} q Rotation quaternion
+ * @param {quat} q Rotation quaternion
  * @param {ReadonlyVec3} v Translation vector
  * @returns {mat4} out
  */
-
 function fromRotationTranslation(out, q, v) {
   // Quaternion math
   var x = q[0],
-      y = q[1],
-      z = q[2],
-      w = q[3];
+    y = q[1],
+    z = q[2],
+    w = q[3];
   var x2 = x + x;
   var y2 = y + y;
   var z2 = z + z;
@@ -3212,6 +3226,7 @@ function fromRotationTranslation(out, q, v) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a new mat4 from a dual quat.
  *
@@ -3219,19 +3234,18 @@ function fromRotationTranslation(out, q, v) {
  * @param {ReadonlyQuat2} a Dual Quaternion
  * @returns {mat4} mat4 receiving operation result
  */
-
 function fromQuat2(out, a) {
   var translation = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](3);
   var bx = -a[0],
-      by = -a[1],
-      bz = -a[2],
-      bw = a[3],
-      ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7];
-  var magnitude = bx * bx + by * by + bz * bz + bw * bw; //Only scale if it makes sense
-
+    by = -a[1],
+    bz = -a[2],
+    bw = a[3],
+    ax = a[4],
+    ay = a[5],
+    az = a[6],
+    aw = a[7];
+  var magnitude = bx * bx + by * by + bz * bz + bw * bw;
+  //Only scale if it makes sense
   if (magnitude > 0) {
     translation[0] = (ax * bw + aw * bx + ay * bz - az * by) * 2 / magnitude;
     translation[1] = (ay * bw + aw * by + az * bx - ax * bz) * 2 / magnitude;
@@ -3241,10 +3255,10 @@ function fromQuat2(out, a) {
     translation[1] = (ay * bw + aw * by + az * bx - ax * bz) * 2;
     translation[2] = (az * bw + aw * bz + ax * by - ay * bx) * 2;
   }
-
   fromRotationTranslation(out, a, translation);
   return out;
 }
+
 /**
  * Returns the translation vector component of a transformation
  *  matrix. If a matrix is built with fromRotationTranslation,
@@ -3254,24 +3268,23 @@ function fromQuat2(out, a) {
  * @param  {ReadonlyMat4} mat Matrix to be decomposed (input)
  * @return {vec3} out
  */
-
 function getTranslation(out, mat) {
   out[0] = mat[12];
   out[1] = mat[13];
   out[2] = mat[14];
   return out;
 }
+
 /**
  * Returns the scaling factor component of a transformation
  *  matrix. If a matrix is built with fromRotationTranslationScale
- *  with a normalized Quaternion paramter, the returned vector will be
+ *  with a normalized Quaternion parameter, the returned vector will be
  *  the same as the scaling vector
  *  originally supplied.
  * @param  {vec3} out Vector to receive scaling factor component
  * @param  {ReadonlyMat4} mat Matrix to be decomposed (input)
  * @return {vec3} out
  */
-
 function getScaling(out, mat) {
   var m11 = mat[0];
   var m12 = mat[1];
@@ -3282,11 +3295,12 @@ function getScaling(out, mat) {
   var m31 = mat[8];
   var m32 = mat[9];
   var m33 = mat[10];
-  out[0] = Math.hypot(m11, m12, m13);
-  out[1] = Math.hypot(m21, m22, m23);
-  out[2] = Math.hypot(m31, m32, m33);
+  out[0] = Math.sqrt(m11 * m11 + m12 * m12 + m13 * m13);
+  out[1] = Math.sqrt(m21 * m21 + m22 * m22 + m23 * m23);
+  out[2] = Math.sqrt(m31 * m31 + m32 * m32 + m33 * m33);
   return out;
 }
+
 /**
  * Returns a quaternion representing the rotational component
  *  of a transformation matrix. If a matrix is built with
@@ -3296,7 +3310,6 @@ function getScaling(out, mat) {
  * @param {ReadonlyMat4} mat Matrix to be decomposed (input)
  * @return {quat} out
  */
-
 function getRotation(out, mat) {
   var scaling = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](3);
   getScaling(scaling, mat);
@@ -3314,7 +3327,6 @@ function getRotation(out, mat) {
   var sm33 = mat[10] * is3;
   var trace = sm11 + sm22 + sm33;
   var S = 0;
-
   if (trace > 0) {
     S = Math.sqrt(trace + 1.0) * 2;
     out[3] = 0.25 * S;
@@ -3340,33 +3352,99 @@ function getRotation(out, mat) {
     out[1] = (sm23 + sm32) / S;
     out[2] = 0.25 * S;
   }
-
   return out;
 }
+
+/**
+ * Decomposes a transformation matrix into its rotation, translation
+ * and scale components. Returns only the rotation component
+ * @param  {quat} out_r Quaternion to receive the rotation component
+ * @param  {vec3} out_t Vector to receive the translation vector
+ * @param  {vec3} out_s Vector to receive the scaling factor
+ * @param  {ReadonlyMat4} mat Matrix to be decomposed (input)
+ * @returns {quat} out_r
+ */
+function decompose(out_r, out_t, out_s, mat) {
+  out_t[0] = mat[12];
+  out_t[1] = mat[13];
+  out_t[2] = mat[14];
+  var m11 = mat[0];
+  var m12 = mat[1];
+  var m13 = mat[2];
+  var m21 = mat[4];
+  var m22 = mat[5];
+  var m23 = mat[6];
+  var m31 = mat[8];
+  var m32 = mat[9];
+  var m33 = mat[10];
+  out_s[0] = Math.sqrt(m11 * m11 + m12 * m12 + m13 * m13);
+  out_s[1] = Math.sqrt(m21 * m21 + m22 * m22 + m23 * m23);
+  out_s[2] = Math.sqrt(m31 * m31 + m32 * m32 + m33 * m33);
+  var is1 = 1 / out_s[0];
+  var is2 = 1 / out_s[1];
+  var is3 = 1 / out_s[2];
+  var sm11 = m11 * is1;
+  var sm12 = m12 * is2;
+  var sm13 = m13 * is3;
+  var sm21 = m21 * is1;
+  var sm22 = m22 * is2;
+  var sm23 = m23 * is3;
+  var sm31 = m31 * is1;
+  var sm32 = m32 * is2;
+  var sm33 = m33 * is3;
+  var trace = sm11 + sm22 + sm33;
+  var S = 0;
+  if (trace > 0) {
+    S = Math.sqrt(trace + 1.0) * 2;
+    out_r[3] = 0.25 * S;
+    out_r[0] = (sm23 - sm32) / S;
+    out_r[1] = (sm31 - sm13) / S;
+    out_r[2] = (sm12 - sm21) / S;
+  } else if (sm11 > sm22 && sm11 > sm33) {
+    S = Math.sqrt(1.0 + sm11 - sm22 - sm33) * 2;
+    out_r[3] = (sm23 - sm32) / S;
+    out_r[0] = 0.25 * S;
+    out_r[1] = (sm12 + sm21) / S;
+    out_r[2] = (sm31 + sm13) / S;
+  } else if (sm22 > sm33) {
+    S = Math.sqrt(1.0 + sm22 - sm11 - sm33) * 2;
+    out_r[3] = (sm31 - sm13) / S;
+    out_r[0] = (sm12 + sm21) / S;
+    out_r[1] = 0.25 * S;
+    out_r[2] = (sm23 + sm32) / S;
+  } else {
+    S = Math.sqrt(1.0 + sm33 - sm11 - sm22) * 2;
+    out_r[3] = (sm12 - sm21) / S;
+    out_r[0] = (sm31 + sm13) / S;
+    out_r[1] = (sm23 + sm32) / S;
+    out_r[2] = 0.25 * S;
+  }
+  return out_r;
+}
+
 /**
  * Creates a matrix from a quaternion rotation, vector translation and vector scale
  * This is equivalent to (but much faster than):
  *
  *     mat4.identity(dest);
- *     mat4.translate(dest, vec);
+ *     mat4.translate(dest, dest, vec);
  *     let quatMat = mat4.create();
- *     quat4.toMat4(quat, quatMat);
- *     mat4.multiply(dest, quatMat);
- *     mat4.scale(dest, scale)
+ *     mat4.fromQuat(quatMat, quat);
+ *     mat4.multiply(dest, dest, quatMat);
+ *     mat4.scale(dest, dest, scale)
  *
  * @param {mat4} out mat4 receiving operation result
- * @param {quat4} q Rotation quaternion
+ * @param {quat} q Rotation quaternion
  * @param {ReadonlyVec3} v Translation vector
  * @param {ReadonlyVec3} s Scaling vector
  * @returns {mat4} out
  */
-
 function fromRotationTranslationScale(out, q, v, s) {
   // Quaternion math
   var x = q[0],
-      y = q[1],
-      z = q[2],
-      w = q[3];
+    y = q[1],
+    z = q[2],
+    w = q[3];
   var x2 = x + x;
   var y2 = y + y;
   var z2 = z + z;
@@ -3400,33 +3478,33 @@ function fromRotationTranslationScale(out, q, v, s) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Creates a matrix from a quaternion rotation, vector translation and vector scale, rotating and scaling around the given origin
  * This is equivalent to (but much faster than):
  *
  *     mat4.identity(dest);
- *     mat4.translate(dest, vec);
- *     mat4.translate(dest, origin);
+ *     mat4.translate(dest, dest, vec);
+ *     mat4.translate(dest, dest, origin);
  *     let quatMat = mat4.create();
- *     quat4.toMat4(quat, quatMat);
- *     mat4.multiply(dest, quatMat);
- *     mat4.scale(dest, scale)
- *     mat4.translate(dest, negativeOrigin);
+ *     mat4.fromQuat(quatMat, quat);
+ *     mat4.multiply(dest, dest, quatMat);
+ *     mat4.scale(dest, dest, scale)
+ *     mat4.translate(dest, dest, negativeOrigin);
  *
  * @param {mat4} out mat4 receiving operation result
- * @param {quat4} q Rotation quaternion
+ * @param {quat} q Rotation quaternion
  * @param {ReadonlyVec3} v Translation vector
  * @param {ReadonlyVec3} s Scaling vector
  * @param {ReadonlyVec3} o The origin vector around which to scale and rotate
  * @returns {mat4} out
  */
-
 function fromRotationTranslationScaleOrigin(out, q, v, s, o) {
   // Quaternion math
   var x = q[0],
-      y = q[1],
-      z = q[2],
-      w = q[3];
+    y = q[1],
+    z = q[2],
+    w = q[3];
   var x2 = x + x;
   var y2 = y + y;
   var z2 = z + z;
@@ -3472,6 +3550,7 @@ function fromRotationTranslationScaleOrigin(out, q, v, s, o) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Calculates a 4x4 matrix from the given quaternion
  *
@@ -3480,12 +3559,11 @@ function fromRotationTranslationScaleOrigin(out, q, v, s, o) {
  *
  * @returns {mat4} out
  */
-
 function fromQuat(out, q) {
   var x = q[0],
-      y = q[1],
-      z = q[2],
-      w = q[3];
+    y = q[1],
+    z = q[2],
+    w = q[3];
   var x2 = x + x;
   var y2 = y + y;
   var z2 = z + z;
@@ -3516,6 +3594,7 @@ function fromQuat(out, q) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Generates a frustum matrix with the given bounds
  *
@@ -3528,7 +3607,6 @@ function fromQuat(out, q) {
  * @param {Number} far Far bound of the frustum
  * @returns {mat4} out
  */
-
 function frustum(out, left, right, bottom, top, near, far) {
   var rl = 1 / (right - left);
   var tb = 1 / (top - bottom);
@@ -3551,8 +3629,11 @@ function frustum(out, left, right, bottom, top, near, far) {
   out[15] = 0;
   return out;
 }
+
 /**
  * Generates a perspective projection matrix with the given bounds.
+ * The near/far clip planes correspond to a normalized device coordinate Z range of [-1, 1],
+ * which matches WebGL/OpenGL's clip volume.
  * Passing null/undefined/no value for far will generate infinite projection matrix.
  *
  * @param {mat4} out mat4 frustum matrix will be written into
@@ -3562,10 +3643,8 @@ function frustum(out, left, right, bottom, top, near, far) {
  * @param {number} far Far bound of the frustum, can be null or Infinity
  * @returns {mat4} out
  */
-
-function perspective(out, fovy, aspect, near, far) {
-  var f = 1.0 / Math.tan(fovy / 2),
-      nf;
+function perspectiveNO(out, fovy, aspect, near, far) {
+  var f = 1.0 / Math.tan(fovy / 2);
   out[0] = f / aspect;
   out[1] = 0;
   out[2] = 0;
@@ -3580,18 +3659,63 @@ function perspective(out, fovy, aspect, near, far) {
   out[12] = 0;
   out[13] = 0;
   out[15] = 0;
-
   if (far != null && far !== Infinity) {
-    nf = 1 / (near - far);
+    var nf = 1 / (near - far);
     out[10] = (far + near) * nf;
     out[14] = 2 * far * near * nf;
   } else {
     out[10] = -1;
     out[14] = -2 * near;
   }
-
   return out;
 }
+
+/**
+ * Alias for {@link mat4.perspectiveNO}
+ * @function
+ */
+var perspective = perspectiveNO;
+
+/**
+ * Generates a perspective projection matrix suitable for WebGPU with the given bounds.
+ * The near/far clip planes correspond to a normalized device coordinate Z range of [0, 1],
+ * which matches WebGPU/Vulkan/DirectX/Metal's clip volume.
+ * Passing null/undefined/no value for far will generate infinite projection matrix.
+ *
+ * @param {mat4} out mat4 frustum matrix will be written into
+ * @param {number} fovy Vertical field of view in radians
+ * @param {number} aspect Aspect ratio. typically viewport width/height
+ * @param {number} near Near bound of the frustum
+ * @param {number} far Far bound of the frustum, can be null or Infinity
+ * @returns {mat4} out
+ */
+function perspectiveZO(out, fovy, aspect, near, far) {
+  var f = 1.0 / Math.tan(fovy / 2);
+  out[0] = f / aspect;
+  out[1] = 0;
+  out[2] = 0;
+  out[3] = 0;
+  out[4] = 0;
+  out[5] = f;
+  out[6] = 0;
+  out[7] = 0;
+  out[8] = 0;
+  out[9] = 0;
+  out[11] = -1;
+  out[12] = 0;
+  out[13] = 0;
+  out[15] = 0;
+  if (far != null && far !== Infinity) {
+    var nf = 1 / (near - far);
+    out[10] = far * nf;
+    out[14] = far * near * nf;
+  } else {
+    out[10] = -1;
+    out[14] = -near;
+  }
+  return out;
+}
+
 /**
  * Generates a perspective projection matrix with the given field of view.
  * This is primarily useful for generating projection matrices to be used
@@ -3603,7 +3727,6 @@ function perspective(out, fovy, aspect, near, far) {
  * @param {number} far Far bound of the frustum
  * @returns {mat4} out
  */
-
 function perspectiveFromFieldOfView(out, fov, near, far) {
   var upTan = Math.tan(fov.upDegrees * Math.PI / 180.0);
   var downTan = Math.tan(fov.downDegrees * Math.PI / 180.0);
@@ -3629,8 +3752,11 @@ function perspectiveFromFieldOfView(out, fov, near, far) {
   out[15] = 0.0;
   return out;
 }
+
 /**
- * Generates a orthogonal projection matrix with the given bounds
+ * Generates a orthogonal projection matrix with the given bounds.
+ * The near/far clip planes correspond to a normalized device coordinate Z range of [-1, 1],
+ * which matches WebGL/OpenGL's clip volume.
  *
  * @param {mat4} out mat4 frustum matrix will be written into
  * @param {number} left Left bound of the frustum
@@ -3641,8 +3767,7 @@ function perspectiveFromFieldOfView(out, fov, near, far) {
  * @param {number} far Far bound of the frustum
  * @returns {mat4} out
  */
-
-function ortho(out, left, right, bottom, top, near, far) {
+function orthoNO(out, left, right, bottom, top, near, far) {
   var lr = 1 / (left - right);
   var bt = 1 / (bottom - top);
   var nf = 1 / (near - far);
@@ -3664,6 +3789,50 @@ function ortho(out, left, right, bottom, top, near, far) {
   out[15] = 1;
   return out;
 }
+
+/**
+ * Alias for {@link mat4.orthoNO}
+ * @function
+ */
+var ortho = orthoNO;
+
+/**
+ * Generates a orthogonal projection matrix with the given bounds.
+ * The near/far clip planes correspond to a normalized device coordinate Z range of [0, 1],
+ * which matches WebGPU/Vulkan/DirectX/Metal's clip volume.
+ *
+ * @param {mat4} out mat4 frustum matrix will be written into
+ * @param {number} left Left bound of the frustum
+ * @param {number} right Right bound of the frustum
+ * @param {number} bottom Bottom bound of the frustum
+ * @param {number} top Top bound of the frustum
+ * @param {number} near Near bound of the frustum
+ * @param {number} far Far bound of the frustum
+ * @returns {mat4} out
+ */
+function orthoZO(out, left, right, bottom, top, near, far) {
+  var lr = 1 / (left - right);
+  var bt = 1 / (bottom - top);
+  var nf = 1 / (near - far);
+  out[0] = -2 * lr;
+  out[1] = 0;
+  out[2] = 0;
+  out[3] = 0;
+  out[4] = 0;
+  out[5] = -2 * bt;
+  out[6] = 0;
+  out[7] = 0;
+  out[8] = 0;
+  out[9] = 0;
+  out[10] = nf;
+  out[11] = 0;
+  out[12] = (left + right) * lr;
+  out[13] = (top + bottom) * bt;
+  out[14] = near * nf;
+  out[15] = 1;
+  return out;
+}
+
 /**
  * Generates a look-at matrix with the given eye position, focal point, and up axis.
  * If you want a matrix that actually makes an object look at another object, you should use targetTo instead.
@@ -3674,7 +3843,6 @@ function ortho(out, left, right, bottom, top, near, far) {
  * @param {ReadonlyVec3} up vec3 pointing up
  * @returns {mat4} out
  */
-
 function lookAt(out, eye, center, up) {
   var x0, x1, x2, y0, y1, y2, z0, z1, z2, len;
   var eyex = eye[0];
@@ -3686,23 +3854,20 @@ function lookAt(out, eye, center, up) {
   var centerx = center[0];
   var centery = center[1];
   var centerz = center[2];
-
   if (Math.abs(eyex - centerx) < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] && Math.abs(eyey - centery) < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] && Math.abs(eyez - centerz) < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     return identity(out);
   }
-
   z0 = eyex - centerx;
   z1 = eyey - centery;
   z2 = eyez - centerz;
-  len = 1 / Math.hypot(z0, z1, z2);
+  len = 1 / Math.sqrt(z0 * z0 + z1 * z1 + z2 * z2);
   z0 *= len;
   z1 *= len;
   z2 *= len;
   x0 = upy * z2 - upz * z1;
   x1 = upz * z0 - upx * z2;
   x2 = upx * z1 - upy * z0;
-  len = Math.hypot(x0, x1, x2);
-
+  len = Math.sqrt(x0 * x0 + x1 * x1 + x2 * x2);
   if (!len) {
     x0 = 0;
     x1 = 0;
@@ -3713,12 +3878,10 @@ function lookAt(out, eye, center, up) {
     x1 *= len;
     x2 *= len;
   }
-
   y0 = z1 * x2 - z2 * x1;
   y1 = z2 * x0 - z0 * x2;
   y2 = z0 * x1 - z1 * x0;
-  len = Math.hypot(y0, y1, y2);
-
+  len = Math.sqrt(y0 * y0 + y1 * y1 + y2 * y2);
   if (!len) {
     y0 = 0;
     y1 = 0;
@@ -3729,7 +3892,6 @@ function lookAt(out, eye, center, up) {
     y1 *= len;
     y2 *= len;
   }
-
   out[0] = x0;
   out[1] = y0;
   out[2] = z0;
@@ -3748,47 +3910,43 @@ function lookAt(out, eye, center, up) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Generates a matrix that makes something look at something else.
  *
  * @param {mat4} out mat4 frustum matrix will be written into
  * @param {ReadonlyVec3} eye Position of the viewer
- * @param {ReadonlyVec3} center Point the viewer is looking at
+ * @param {ReadonlyVec3} target Point the viewer is looking at
  * @param {ReadonlyVec3} up vec3 pointing up
  * @returns {mat4} out
  */
-
 function targetTo(out, eye, target, up) {
   var eyex = eye[0],
-      eyey = eye[1],
-      eyez = eye[2],
-      upx = up[0],
-      upy = up[1],
-      upz = up[2];
+    eyey = eye[1],
+    eyez = eye[2],
+    upx = up[0],
+    upy = up[1],
+    upz = up[2];
   var z0 = eyex - target[0],
-      z1 = eyey - target[1],
-      z2 = eyez - target[2];
+    z1 = eyey - target[1],
+    z2 = eyez - target[2];
   var len = z0 * z0 + z1 * z1 + z2 * z2;
-
   if (len > 0) {
     len = 1 / Math.sqrt(len);
     z0 *= len;
     z1 *= len;
     z2 *= len;
   }
-
   var x0 = upy * z2 - upz * z1,
-      x1 = upz * z0 - upx * z2,
-      x2 = upx * z1 - upy * z0;
+    x1 = upz * z0 - upx * z2,
+    x2 = upx * z1 - upy * z0;
   len = x0 * x0 + x1 * x1 + x2 * x2;
-
   if (len > 0) {
     len = 1 / Math.sqrt(len);
     x0 *= len;
     x1 *= len;
     x2 *= len;
   }
-
   out[0] = x0;
   out[1] = x1;
   out[2] = x2;
@@ -3807,26 +3965,27 @@ function targetTo(out, eye, target, up) {
   out[15] = 1;
   return out;
 }
+
 /**
  * Returns a string representation of a mat4
  *
  * @param {ReadonlyMat4} a matrix to represent as a string
  * @returns {String} string representation of the matrix
  */
-
 function str(a) {
   return "mat4(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ", " + a[4] + ", " + a[5] + ", " + a[6] + ", " + a[7] + ", " + a[8] + ", " + a[9] + ", " + a[10] + ", " + a[11] + ", " + a[12] + ", " + a[13] + ", " + a[14] + ", " + a[15] + ")";
 }
+
 /**
  * Returns Frobenius norm of a mat4
  *
  * @param {ReadonlyMat4} a the matrix to calculate Frobenius norm of
  * @returns {Number} Frobenius norm
  */
-
 function frob(a) {
-  return Math.hypot(a[0], a[1], a[2], a[3], a[4], a[5], a[6], a[7], a[8], a[9], a[10], a[11], a[12], a[13], a[14], a[15]);
+  return Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2] + a[3] * a[3] + a[4] * a[4] + a[5] * a[5] + a[6] * a[6] + a[7] * a[7] + a[8] * a[8] + a[9] * a[9] + a[10] * a[10] + a[11] * a[11] + a[12] * a[12] + a[13] * a[13] + a[14] * a[14] + a[15] * a[15]);
 }
+
 /**
  * Adds two mat4's
  *
@@ -3835,7 +3994,6 @@ function frob(a) {
  * @param {ReadonlyMat4} b the second operand
  * @returns {mat4} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -3855,6 +4013,7 @@ function add(out, a, b) {
   out[15] = a[15] + b[15];
   return out;
 }
+
 /**
  * Subtracts matrix b from matrix a
  *
@@ -3863,7 +4022,6 @@ function add(out, a, b) {
  * @param {ReadonlyMat4} b the second operand
  * @returns {mat4} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
@@ -3883,6 +4041,7 @@ function subtract(out, a, b) {
   out[15] = a[15] - b[15];
   return out;
 }
+
 /**
  * Multiply each element of the matrix by a scalar.
  *
@@ -3891,7 +4050,6 @@ function subtract(out, a, b) {
  * @param {Number} b amount to scale the matrix's elements by
  * @returns {mat4} out
  */
-
 function multiplyScalar(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -3911,6 +4069,7 @@ function multiplyScalar(out, a, b) {
   out[15] = a[15] * b;
   return out;
 }
+
 /**
  * Adds two mat4's after multiplying each element of the second operand by a scalar value.
  *
@@ -3920,7 +4079,6 @@ function multiplyScalar(out, a, b) {
  * @param {Number} scale the amount to scale b's elements by before adding
  * @returns {mat4} out
  */
-
 function multiplyScalarAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
@@ -3940,6 +4098,7 @@ function multiplyScalarAndAdd(out, a, b, scale) {
   out[15] = a[15] + b[15] * scale;
   return out;
 }
+
 /**
  * Returns whether or not the matrices have exactly the same elements in the same position (when compared with ===)
  *
@@ -3947,10 +4106,10 @@ function multiplyScalarAndAdd(out, a, b, scale) {
  * @param {ReadonlyMat4} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3] && a[4] === b[4] && a[5] === b[5] && a[6] === b[6] && a[7] === b[7] && a[8] === b[8] && a[9] === b[9] && a[10] === b[10] && a[11] === b[11] && a[12] === b[12] && a[13] === b[13] && a[14] === b[14] && a[15] === b[15];
 }
+
 /**
  * Returns whether or not the matrices have approximately the same elements in the same position.
  *
@@ -3958,53 +4117,52 @@ function exactEquals(a, b) {
  * @param {ReadonlyMat4} b The second matrix.
  * @returns {Boolean} True if the matrices are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var a4 = a[4],
-      a5 = a[5],
-      a6 = a[6],
-      a7 = a[7];
+    a5 = a[5],
+    a6 = a[6],
+    a7 = a[7];
   var a8 = a[8],
-      a9 = a[9],
-      a10 = a[10],
-      a11 = a[11];
+    a9 = a[9],
+    a10 = a[10],
+    a11 = a[11];
   var a12 = a[12],
-      a13 = a[13],
-      a14 = a[14],
-      a15 = a[15];
+    a13 = a[13],
+    a14 = a[14],
+    a15 = a[15];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3];
   var b4 = b[4],
-      b5 = b[5],
-      b6 = b[6],
-      b7 = b[7];
+    b5 = b[5],
+    b6 = b[6],
+    b7 = b[7];
   var b8 = b[8],
-      b9 = b[9],
-      b10 = b[10],
-      b11 = b[11];
+    b9 = b[9],
+    b10 = b[10],
+    b11 = b[11];
   var b12 = b[12],
-      b13 = b[13],
-      b14 = b[14],
-      b15 = b[15];
+    b13 = b[13],
+    b14 = b[14],
+    b15 = b[15];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3)) && Math.abs(a4 - b4) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a4), Math.abs(b4)) && Math.abs(a5 - b5) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a5), Math.abs(b5)) && Math.abs(a6 - b6) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a6), Math.abs(b6)) && Math.abs(a7 - b7) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a7), Math.abs(b7)) && Math.abs(a8 - b8) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a8), Math.abs(b8)) && Math.abs(a9 - b9) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a9), Math.abs(b9)) && Math.abs(a10 - b10) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a10), Math.abs(b10)) && Math.abs(a11 - b11) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a11), Math.abs(b11)) && Math.abs(a12 - b12) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a12), Math.abs(b12)) && Math.abs(a13 - b13) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a13), Math.abs(b13)) && Math.abs(a14 - b14) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a14), Math.abs(b14)) && Math.abs(a15 - b15) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a15), Math.abs(b15));
 }
+
 /**
  * Alias for {@link mat4.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link mat4.subtract}
  * @function
  */
-
 var sub = subtract;
 
 /***/ }),
@@ -4060,8 +4218,9 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+
 /**
- * Quaternion
+ * Quaternion in the format XYZW
  * @module quat
  */
 
@@ -4070,26 +4229,23 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {quat} a new quaternion
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[0] = 0;
     out[1] = 0;
     out[2] = 0;
   }
-
   out[3] = 1;
   return out;
 }
+
 /**
  * Set a quat to the identity quaternion
  *
  * @param {quat} out the receiving quaternion
  * @returns {quat} out
  */
-
 function identity(out) {
   out[0] = 0;
   out[1] = 0;
@@ -4097,6 +4253,7 @@ function identity(out) {
   out[3] = 1;
   return out;
 }
+
 /**
  * Sets a quat from the given angle and rotation axis,
  * then returns it.
@@ -4106,7 +4263,6 @@ function identity(out) {
  * @param {Number} rad the angle in radians
  * @returns {quat} out
  **/
-
 function setAxisAngle(out, axis, rad) {
   rad = rad * 0.5;
   var s = Math.sin(rad);
@@ -4116,6 +4272,7 @@ function setAxisAngle(out, axis, rad) {
   out[3] = Math.cos(rad);
   return out;
 }
+
 /**
  * Gets the rotation axis and angle for a given
  *  quaternion. If a quaternion is created with
@@ -4129,11 +4286,9 @@ function setAxisAngle(out, axis, rad) {
  * @param  {ReadonlyQuat} q     Quaternion to be decomposed
  * @return {Number}     Angle, in radians, of the rotation
  */
-
 function getAxisAngle(out_axis, q) {
   var rad = Math.acos(q[3]) * 2.0;
   var s = Math.sin(rad / 2.0);
-
   if (s > _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     out_axis[0] = q[0] / s;
     out_axis[1] = q[1] / s;
@@ -4144,9 +4299,9 @@ function getAxisAngle(out_axis, q) {
     out_axis[1] = 0;
     out_axis[2] = 0;
   }
-
   return rad;
 }
+
 /**
  * Gets the angular distance between two unit quaternions
  *
@@ -4154,11 +4309,11 @@ function getAxisAngle(out_axis, q) {
  * @param  {ReadonlyQuat} b     Destination unit quaternion
  * @return {Number}     Angle, in radians, between the two quaternions
  */
-
 function getAngle(a, b) {
   var dotproduct = dot(a, b);
   return Math.acos(2 * dotproduct * dotproduct - 1);
 }
+
 /**
  * Multiplies two quat's
  *
@@ -4167,22 +4322,22 @@ function getAngle(a, b) {
  * @param {ReadonlyQuat} b the second operand
  * @returns {quat} out
  */
-
 function multiply(out, a, b) {
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   var bx = b[0],
-      by = b[1],
-      bz = b[2],
-      bw = b[3];
+    by = b[1],
+    bz = b[2],
+    bw = b[3];
   out[0] = ax * bw + aw * bx + ay * bz - az * by;
   out[1] = ay * bw + aw * by + az * bx - ax * bz;
   out[2] = az * bw + aw * bz + ax * by - ay * bx;
   out[3] = aw * bw - ax * bx - ay * by - az * bz;
   return out;
 }
+
 /**
  * Rotates a quaternion by the given angle about the X axis
  *
@@ -4191,21 +4346,21 @@ function multiply(out, a, b) {
  * @param {number} rad angle (in radians) to rotate
  * @returns {quat} out
  */
-
 function rotateX(out, a, rad) {
   rad *= 0.5;
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   var bx = Math.sin(rad),
-      bw = Math.cos(rad);
+    bw = Math.cos(rad);
   out[0] = ax * bw + aw * bx;
   out[1] = ay * bw + az * bx;
   out[2] = az * bw - ay * bx;
   out[3] = aw * bw - ax * bx;
   return out;
 }
+
 /**
  * Rotates a quaternion by the given angle about the Y axis
  *
@@ -4214,21 +4369,21 @@ function rotateX(out, a, rad) {
  * @param {number} rad angle (in radians) to rotate
  * @returns {quat} out
  */
-
 function rotateY(out, a, rad) {
   rad *= 0.5;
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   var by = Math.sin(rad),
-      bw = Math.cos(rad);
+    bw = Math.cos(rad);
   out[0] = ax * bw - az * by;
   out[1] = ay * bw + aw * by;
   out[2] = az * bw + ax * by;
   out[3] = aw * bw - ay * by;
   return out;
 }
+
 /**
  * Rotates a quaternion by the given angle about the Z axis
  *
@@ -4237,21 +4392,21 @@ function rotateY(out, a, rad) {
  * @param {number} rad angle (in radians) to rotate
  * @returns {quat} out
  */
-
 function rotateZ(out, a, rad) {
   rad *= 0.5;
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   var bz = Math.sin(rad),
-      bw = Math.cos(rad);
+    bw = Math.cos(rad);
   out[0] = ax * bw + ay * bz;
   out[1] = ay * bw - ax * bz;
   out[2] = az * bw + aw * bz;
   out[3] = aw * bw - az * bz;
   return out;
 }
+
 /**
  * Calculates the W component of a quat from the X, Y, and Z components.
  * Assumes that quaternion is 1 unit in length.
@@ -4261,17 +4416,17 @@ function rotateZ(out, a, rad) {
  * @param {ReadonlyQuat} a quat to calculate W component of
  * @returns {quat} out
  */
-
 function calculateW(out, a) {
   var x = a[0],
-      y = a[1],
-      z = a[2];
+    y = a[1],
+    z = a[2];
   out[0] = x;
   out[1] = y;
   out[2] = z;
   out[3] = Math.sqrt(Math.abs(1.0 - x * x - y * y - z * z));
   return out;
 }
+
 /**
  * Calculate the exponential of a unit quaternion.
  *
@@ -4279,12 +4434,11 @@ function calculateW(out, a) {
  * @param {ReadonlyQuat} a quat to calculate the exponential of
  * @returns {quat} out
  */
-
 function exp(out, a) {
   var x = a[0],
-      y = a[1],
-      z = a[2],
-      w = a[3];
+    y = a[1],
+    z = a[2],
+    w = a[3];
   var r = Math.sqrt(x * x + y * y + z * z);
   var et = Math.exp(w);
   var s = r > 0 ? et * Math.sin(r) / r : 0;
@@ -4294,6 +4448,7 @@ function exp(out, a) {
   out[3] = et * Math.cos(r);
   return out;
 }
+
 /**
  * Calculate the natural logarithm of a unit quaternion.
  *
@@ -4301,12 +4456,11 @@ function exp(out, a) {
  * @param {ReadonlyQuat} a quat to calculate the exponential of
  * @returns {quat} out
  */
-
 function ln(out, a) {
   var x = a[0],
-      y = a[1],
-      z = a[2],
-      w = a[3];
+    y = a[1],
+    z = a[2],
+    w = a[3];
   var r = Math.sqrt(x * x + y * y + z * z);
   var t = r > 0 ? Math.atan2(r, w) / r : 0;
   out[0] = x * t;
@@ -4315,6 +4469,7 @@ function ln(out, a) {
   out[3] = 0.5 * Math.log(x * x + y * y + z * z + w * w);
   return out;
 }
+
 /**
  * Calculate the scalar power of a unit quaternion.
  *
@@ -4323,13 +4478,13 @@ function ln(out, a) {
  * @param {Number} b amount to scale the quaternion by
  * @returns {quat} out
  */
-
 function pow(out, a, b) {
   ln(out, a);
   scale(out, out, b);
   exp(out, out);
   return out;
 }
+
 /**
  * Performs a spherical linear interpolation between two quat
  *
@@ -4339,31 +4494,30 @@ function pow(out, a, b) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {quat} out
  */
-
 function slerp(out, a, b, t) {
   // benchmarks:
   //    http://jsperf.com/quaternion-slerp-implementations
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   var bx = b[0],
-      by = b[1],
-      bz = b[2],
-      bw = b[3];
-  var omega, cosom, sinom, scale0, scale1; // calc cosine
+    by = b[1],
+    bz = b[2],
+    bw = b[3];
+  var omega, cosom, sinom, scale0, scale1;
 
-  cosom = ax * bx + ay * by + az * bz + aw * bw; // adjust signs (if necessary)
-
+  // calc cosine
+  cosom = ax * bx + ay * by + az * bz + aw * bw;
+  // adjust signs (if necessary)
   if (cosom < 0.0) {
     cosom = -cosom;
     bx = -bx;
     by = -by;
     bz = -bz;
     bw = -bw;
-  } // calculate coefficients
-
-
+  }
+  // calculate coefficients
   if (1.0 - cosom > _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     // standard case (slerp)
     omega = Math.acos(cosom);
@@ -4375,22 +4529,21 @@ function slerp(out, a, b, t) {
     //  ... so we can do a linear interpolation
     scale0 = 1.0 - t;
     scale1 = t;
-  } // calculate final values
-
-
+  }
+  // calculate final values
   out[0] = scale0 * ax + scale1 * bx;
   out[1] = scale0 * ay + scale1 * by;
   out[2] = scale0 * az + scale1 * bz;
   out[3] = scale0 * aw + scale1 * bw;
   return out;
 }
+
 /**
  * Generates a random unit quaternion
  *
  * @param {quat} out the receiving quaternion
  * @returns {quat} out
  */
-
 function random(out) {
   // Implementation of http://planning.cs.uiuc.edu/node198.html
   // TODO: Calling random 3 times is probably not the fastest solution
@@ -4405,6 +4558,7 @@ function random(out) {
   out[3] = sqrtU1 * Math.cos(2.0 * Math.PI * u3);
   return out;
 }
+
 /**
  * Calculates the inverse of a quat
  *
@@ -4412,14 +4566,15 @@ function random(out) {
  * @param {ReadonlyQuat} a quat to calculate inverse of
  * @returns {quat} out
  */
-
 function invert(out, a) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var dot = a0 * a0 + a1 * a1 + a2 * a2 + a3 * a3;
-  var invDot = dot ? 1.0 / dot : 0; // TODO: Would be faster to return [0,0,0,0] immediately if dot == 0
+  var invDot = dot ? 1.0 / dot : 0;
+
+  // TODO: Would be faster to return [0,0,0,0] immediately if dot == 0
 
   out[0] = -a0 * invDot;
   out[1] = -a1 * invDot;
@@ -4427,6 +4582,7 @@ function invert(out, a) {
   out[3] = a3 * invDot;
   return out;
 }
+
 /**
  * Calculates the conjugate of a quat
  * If the quaternion is normalized, this function is faster than quat.inverse and produces the same result.
@@ -4435,7 +4591,6 @@ function invert(out, a) {
  * @param {ReadonlyQuat} a quat to calculate conjugate of
  * @returns {quat} out
  */
-
 function conjugate(out, a) {
   out[0] = -a[0];
   out[1] = -a[1];
@@ -4443,6 +4598,7 @@ function conjugate(out, a) {
   out[3] = a[3];
   return out;
 }
+
 /**
  * Creates a quaternion from the given 3x3 rotation matrix.
  *
@@ -4454,20 +4610,16 @@ function conjugate(out, a) {
  * @returns {quat} out
  * @function
  */
-
 function fromMat3(out, m) {
   // Algorithm in Ken Shoemake's article in 1987 SIGGRAPH course notes
   // article "Quaternion Calculus and Fast Animation".
   var fTrace = m[0] + m[4] + m[8];
   var fRoot;
-
   if (fTrace > 0.0) {
     // |w| > 1/2, may as well choose w > 1/2
     fRoot = Math.sqrt(fTrace + 1.0); // 2w
-
     out[3] = 0.5 * fRoot;
     fRoot = 0.5 / fRoot; // 1/(4w)
-
     out[0] = (m[5] - m[7]) * fRoot;
     out[1] = (m[6] - m[2]) * fRoot;
     out[2] = (m[1] - m[3]) * fRoot;
@@ -4485,47 +4637,85 @@ function fromMat3(out, m) {
     out[j] = (m[j * 3 + i] + m[i * 3 + j]) * fRoot;
     out[k] = (m[k * 3 + i] + m[i * 3 + k]) * fRoot;
   }
-
   return out;
 }
+
 /**
- * Creates a quaternion from the given euler angle x, y, z.
+ * Creates a quaternion from the given euler angle x, y, z using the provided intrinsic order for the conversion.
  *
  * @param {quat} out the receiving quaternion
- * @param {x} Angle to rotate around X axis in degrees.
- * @param {y} Angle to rotate around Y axis in degrees.
- * @param {z} Angle to rotate around Z axis in degrees.
+ * @param {Number} x Angle to rotate around X axis in degrees.
+ * @param {Number} y Angle to rotate around Y axis in degrees.
+ * @param {Number} z Angle to rotate around Z axis in degrees.
+ * @param {'xyz'|'xzy'|'yxz'|'yzx'|'zxy'|'zyx'} order Intrinsic order for conversion, default is zyx.
  * @returns {quat} out
  * @function
  */
-
 function fromEuler(out, x, y, z) {
-  var halfToRad = 0.5 * Math.PI / 180.0;
+  var order = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : _common_js__WEBPACK_IMPORTED_MODULE_0__["ANGLE_ORDER"];
+  var halfToRad = Math.PI / 360;
   x *= halfToRad;
-  y *= halfToRad;
   z *= halfToRad;
+  y *= halfToRad;
   var sx = Math.sin(x);
   var cx = Math.cos(x);
   var sy = Math.sin(y);
   var cy = Math.cos(y);
   var sz = Math.sin(z);
   var cz = Math.cos(z);
-  out[0] = sx * cy * cz - cx * sy * sz;
-  out[1] = cx * sy * cz + sx * cy * sz;
-  out[2] = cx * cy * sz - sx * sy * cz;
-  out[3] = cx * cy * cz + sx * sy * sz;
+  switch (order) {
+    case "xyz":
+      out[0] = sx * cy * cz + cx * sy * sz;
+      out[1] = cx * sy * cz - sx * cy * sz;
+      out[2] = cx * cy * sz + sx * sy * cz;
+      out[3] = cx * cy * cz - sx * sy * sz;
+      break;
+    case "xzy":
+      out[0] = sx * cy * cz - cx * sy * sz;
+      out[1] = cx * sy * cz - sx * cy * sz;
+      out[2] = cx * cy * sz + sx * sy * cz;
+      out[3] = cx * cy * cz + sx * sy * sz;
+      break;
+    case "yxz":
+      out[0] = sx * cy * cz + cx * sy * sz;
+      out[1] = cx * sy * cz - sx * cy * sz;
+      out[2] = cx * cy * sz - sx * sy * cz;
+      out[3] = cx * cy * cz + sx * sy * sz;
+      break;
+    case "yzx":
+      out[0] = sx * cy * cz + cx * sy * sz;
+      out[1] = cx * sy * cz + sx * cy * sz;
+      out[2] = cx * cy * sz - sx * sy * cz;
+      out[3] = cx * cy * cz - sx * sy * sz;
+      break;
+    case "zxy":
+      out[0] = sx * cy * cz - cx * sy * sz;
+      out[1] = cx * sy * cz + sx * cy * sz;
+      out[2] = cx * cy * sz + sx * sy * cz;
+      out[3] = cx * cy * cz - sx * sy * sz;
+      break;
+    case "zyx":
+      out[0] = sx * cy * cz - cx * sy * sz;
+      out[1] = cx * sy * cz + sx * cy * sz;
+      out[2] = cx * cy * sz - sx * sy * cz;
+      out[3] = cx * cy * cz + sx * sy * sz;
+      break;
+    default:
+      throw new Error('Unknown angle order ' + order);
+  }
   return out;
 }
+
 /**
- * Returns a string representation of a quatenion
+ * Returns a string representation of a quaternion
  *
  * @param {ReadonlyQuat} a vector to represent as a string
  * @returns {String} string representation of the vector
  */
-
 function str(a) {
   return "quat(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ")";
 }
+
 /**
  * Creates a new quat initialized with values from an existing quaternion
  *
@@ -4533,8 +4723,8 @@ function str(a) {
  * @returns {quat} a new quaternion
  * @function
  */
-
 var clone = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["clone"];
+
 /**
  * Creates a new quat initialized with the given values
  *
@@ -4545,8 +4735,8 @@ var clone = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["clone"];
  * @returns {quat} a new quaternion
  * @function
  */
-
 var fromValues = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["fromValues"];
+
 /**
  * Copy the values from one quat to another
  *
@@ -4555,8 +4745,8 @@ var fromValues = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["fromValues"];
  * @returns {quat} out
  * @function
  */
-
 var copy = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["copy"];
+
 /**
  * Set the components of a quat to the given values
  *
@@ -4568,8 +4758,8 @@ var copy = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["copy"];
  * @returns {quat} out
  * @function
  */
-
 var set = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["set"];
+
 /**
  * Adds two quat's
  *
@@ -4579,14 +4769,14 @@ var set = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["set"];
  * @returns {quat} out
  * @function
  */
-
 var add = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["add"];
+
 /**
  * Alias for {@link quat.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Scales a quat by a scalar number
  *
@@ -4596,8 +4786,8 @@ var mul = multiply;
  * @returns {quat} out
  * @function
  */
-
 var scale = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["scale"];
+
 /**
  * Calculates the dot product of two quat's
  *
@@ -4606,8 +4796,8 @@ var scale = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["scale"];
  * @returns {Number} dot product of a and b
  * @function
  */
-
 var dot = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["dot"];
+
 /**
  * Performs a linear interpolation between two quat's
  *
@@ -4618,22 +4808,22 @@ var dot = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["dot"];
  * @returns {quat} out
  * @function
  */
-
 var lerp = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["lerp"];
+
 /**
  * Calculates the length of a quat
  *
  * @param {ReadonlyQuat} a vector to calculate length of
  * @returns {Number} length of a
  */
-
 var length = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["length"];
+
 /**
  * Alias for {@link quat.length}
  * @function
  */
-
 var len = length;
+
 /**
  * Calculates the squared length of a quat
  *
@@ -4641,14 +4831,14 @@ var len = length;
  * @returns {Number} squared length of a
  * @function
  */
-
 var squaredLength = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["squaredLength"];
+
 /**
  * Alias for {@link quat.squaredLength}
  * @function
  */
-
 var sqrLen = squaredLength;
+
 /**
  * Normalize a quat
  *
@@ -4657,8 +4847,8 @@ var sqrLen = squaredLength;
  * @returns {quat} out
  * @function
  */
-
 var normalize = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["normalize"];
+
 /**
  * Returns whether or not the quaternions have exactly the same elements in the same position (when compared with ===)
  *
@@ -4666,17 +4856,21 @@ var normalize = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["normalize"];
  * @param {ReadonlyQuat} b The second quaternion.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 var exactEquals = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["exactEquals"];
-/**
- * Returns whether or not the quaternions have approximately the same elements in the same position.
- *
- * @param {ReadonlyQuat} a The first vector.
- * @param {ReadonlyQuat} b The second vector.
- * @returns {Boolean} True if the vectors are equal, false otherwise.
- */
 
-var equals = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["equals"];
+/**
+ * Returns whether or not the quaternions point approximately to the same direction.
+ *
+ * Both quaternions are assumed to be unit length.
+ *
+ * @param {ReadonlyQuat} a The first unit quaternion.
+ * @param {ReadonlyQuat} b The second unit quaternion.
+ * @returns {Boolean} True if the quaternions are equal, false otherwise.
+ */
+function equals(a, b) {
+  return Math.abs(_vec4_js__WEBPACK_IMPORTED_MODULE_3__["dot"](a, b)) >= 1 - _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"];
+}
+
 /**
  * Sets a quaternion to represent the shortest rotation from one
  * vector to another.
@@ -4688,14 +4882,12 @@ var equals = _vec4_js__WEBPACK_IMPORTED_MODULE_3__["equals"];
  * @param {ReadonlyVec3} b the destination vector
  * @returns {quat} out
  */
-
 var rotationTo = function () {
   var tmpvec3 = _vec3_js__WEBPACK_IMPORTED_MODULE_2__["create"]();
   var xUnitVec3 = _vec3_js__WEBPACK_IMPORTED_MODULE_2__["fromValues"](1, 0, 0);
   var yUnitVec3 = _vec3_js__WEBPACK_IMPORTED_MODULE_2__["fromValues"](0, 1, 0);
   return function (out, a, b) {
     var dot = _vec3_js__WEBPACK_IMPORTED_MODULE_2__["dot"](a, b);
-
     if (dot < -0.999999) {
       _vec3_js__WEBPACK_IMPORTED_MODULE_2__["cross"](tmpvec3, xUnitVec3, a);
       if (_vec3_js__WEBPACK_IMPORTED_MODULE_2__["len"](tmpvec3) < 0.000001) _vec3_js__WEBPACK_IMPORTED_MODULE_2__["cross"](tmpvec3, yUnitVec3, a);
@@ -4718,6 +4910,7 @@ var rotationTo = function () {
     }
   };
 }();
+
 /**
  * Performs a spherical linear interpolation with two control points
  *
@@ -4729,7 +4922,6 @@ var rotationTo = function () {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {quat} out
  */
-
 var sqlerp = function () {
   var temp1 = create();
   var temp2 = create();
@@ -4740,6 +4932,7 @@ var sqlerp = function () {
     return out;
   };
 }();
+
 /**
  * Sets the specified quaternion with values corresponding to the given
  * axes. Each axis is a vec3 and is expected to be unit length and
@@ -4750,7 +4943,6 @@ var sqlerp = function () {
  * @param {ReadonlyVec3} up    the vector representing the local "up" direction
  * @returns {quat} out
  */
-
 var setAxes = function () {
   var matr = _mat3_js__WEBPACK_IMPORTED_MODULE_1__["create"]();
   return function (out, view, right, up) {
@@ -4799,6 +4991,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "dot", function() { return dot; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "cross", function() { return cross; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "lerp", function() { return lerp; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "slerp", function() { return slerp; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "hermite", function() { return hermite; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "bezier", function() { return bezier; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "random", function() { return random; });
@@ -4823,6 +5016,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "forEach", function() { return forEach; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 3 Dimensional Vector
  * @module vec3
@@ -4833,25 +5027,22 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {vec3} a new 3D vector
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](3);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[0] = 0;
     out[1] = 0;
     out[2] = 0;
   }
-
   return out;
 }
+
 /**
  * Creates a new vec3 initialized with values from an existing vector
  *
  * @param {ReadonlyVec3} a vector to clone
  * @returns {vec3} a new 3D vector
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](3);
   out[0] = a[0];
@@ -4859,19 +5050,20 @@ function clone(a) {
   out[2] = a[2];
   return out;
 }
+
 /**
  * Calculates the length of a vec3
  *
  * @param {ReadonlyVec3} a vector to calculate length of
  * @returns {Number} length of a
  */
-
 function length(a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
-  return Math.hypot(x, y, z);
+  return Math.sqrt(x * x + y * y + z * z);
 }
+
 /**
  * Creates a new vec3 initialized with the given values
  *
@@ -4880,7 +5072,6 @@ function length(a) {
  * @param {Number} z Z component
  * @returns {vec3} a new 3D vector
  */
-
 function fromValues(x, y, z) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](3);
   out[0] = x;
@@ -4888,6 +5079,7 @@ function fromValues(x, y, z) {
   out[2] = z;
   return out;
 }
+
 /**
  * Copy the values from one vec3 to another
  *
@@ -4895,13 +5087,13 @@ function fromValues(x, y, z) {
  * @param {ReadonlyVec3} a the source vector
  * @returns {vec3} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
   out[2] = a[2];
   return out;
 }
+
 /**
  * Set the components of a vec3 to the given values
  *
@@ -4911,13 +5103,13 @@ function copy(out, a) {
  * @param {Number} z Z component
  * @returns {vec3} out
  */
-
 function set(out, x, y, z) {
   out[0] = x;
   out[1] = y;
   out[2] = z;
   return out;
 }
+
 /**
  * Adds two vec3's
  *
@@ -4926,13 +5118,13 @@ function set(out, x, y, z) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
   out[2] = a[2] + b[2];
   return out;
 }
+
 /**
  * Subtracts vector b from vector a
  *
@@ -4941,13 +5133,13 @@ function add(out, a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
   out[2] = a[2] - b[2];
   return out;
 }
+
 /**
  * Multiplies two vec3's
  *
@@ -4956,13 +5148,13 @@ function subtract(out, a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function multiply(out, a, b) {
   out[0] = a[0] * b[0];
   out[1] = a[1] * b[1];
   out[2] = a[2] * b[2];
   return out;
 }
+
 /**
  * Divides two vec3's
  *
@@ -4971,13 +5163,13 @@ function multiply(out, a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function divide(out, a, b) {
   out[0] = a[0] / b[0];
   out[1] = a[1] / b[1];
   out[2] = a[2] / b[2];
   return out;
 }
+
 /**
  * Math.ceil the components of a vec3
  *
@@ -4985,13 +5177,13 @@ function divide(out, a, b) {
  * @param {ReadonlyVec3} a vector to ceil
  * @returns {vec3} out
  */
-
 function ceil(out, a) {
   out[0] = Math.ceil(a[0]);
   out[1] = Math.ceil(a[1]);
   out[2] = Math.ceil(a[2]);
   return out;
 }
+
 /**
  * Math.floor the components of a vec3
  *
@@ -4999,13 +5191,13 @@ function ceil(out, a) {
  * @param {ReadonlyVec3} a vector to floor
  * @returns {vec3} out
  */
-
 function floor(out, a) {
   out[0] = Math.floor(a[0]);
   out[1] = Math.floor(a[1]);
   out[2] = Math.floor(a[2]);
   return out;
 }
+
 /**
  * Returns the minimum of two vec3's
  *
@@ -5014,13 +5206,13 @@ function floor(out, a) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function min(out, a, b) {
   out[0] = Math.min(a[0], b[0]);
   out[1] = Math.min(a[1], b[1]);
   out[2] = Math.min(a[2], b[2]);
   return out;
 }
+
 /**
  * Returns the maximum of two vec3's
  *
@@ -5029,27 +5221,27 @@ function min(out, a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function max(out, a, b) {
   out[0] = Math.max(a[0], b[0]);
   out[1] = Math.max(a[1], b[1]);
   out[2] = Math.max(a[2], b[2]);
   return out;
 }
+
 /**
- * Math.round the components of a vec3
+ * symmetric round the components of a vec3
  *
  * @param {vec3} out the receiving vector
  * @param {ReadonlyVec3} a vector to round
  * @returns {vec3} out
  */
-
 function round(out, a) {
-  out[0] = Math.round(a[0]);
-  out[1] = Math.round(a[1]);
-  out[2] = Math.round(a[2]);
+  out[0] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[0]);
+  out[1] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[1]);
+  out[2] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[2]);
   return out;
 }
+
 /**
  * Scales a vec3 by a scalar number
  *
@@ -5058,13 +5250,13 @@ function round(out, a) {
  * @param {Number} b amount to scale the vector by
  * @returns {vec3} out
  */
-
 function scale(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
   out[2] = a[2] * b;
   return out;
 }
+
 /**
  * Adds two vec3's after scaling the second operand by a scalar value
  *
@@ -5074,13 +5266,13 @@ function scale(out, a, b) {
  * @param {Number} scale the amount to scale b by before adding
  * @returns {vec3} out
  */
-
 function scaleAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
   out[2] = a[2] + b[2] * scale;
   return out;
 }
+
 /**
  * Calculates the euclidian distance between two vec3's
  *
@@ -5088,13 +5280,13 @@ function scaleAndAdd(out, a, b, scale) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {Number} distance between a and b
  */
-
 function distance(a, b) {
   var x = b[0] - a[0];
   var y = b[1] - a[1];
   var z = b[2] - a[2];
-  return Math.hypot(x, y, z);
+  return Math.sqrt(x * x + y * y + z * z);
 }
+
 /**
  * Calculates the squared euclidian distance between two vec3's
  *
@@ -5102,26 +5294,26 @@ function distance(a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {Number} squared distance between a and b
  */
-
 function squaredDistance(a, b) {
   var x = b[0] - a[0];
   var y = b[1] - a[1];
   var z = b[2] - a[2];
   return x * x + y * y + z * z;
 }
+
 /**
  * Calculates the squared length of a vec3
  *
  * @param {ReadonlyVec3} a vector to calculate squared length of
  * @returns {Number} squared length of a
  */
-
 function squaredLength(a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
   return x * x + y * y + z * z;
 }
+
 /**
  * Negates the components of a vec3
  *
@@ -5129,13 +5321,13 @@ function squaredLength(a) {
  * @param {ReadonlyVec3} a vector to negate
  * @returns {vec3} out
  */
-
 function negate(out, a) {
   out[0] = -a[0];
   out[1] = -a[1];
   out[2] = -a[2];
   return out;
 }
+
 /**
  * Returns the inverse of the components of a vec3
  *
@@ -5143,13 +5335,13 @@ function negate(out, a) {
  * @param {ReadonlyVec3} a vector to invert
  * @returns {vec3} out
  */
-
 function inverse(out, a) {
   out[0] = 1.0 / a[0];
   out[1] = 1.0 / a[1];
   out[2] = 1.0 / a[2];
   return out;
 }
+
 /**
  * Normalize a vec3
  *
@@ -5157,23 +5349,21 @@ function inverse(out, a) {
  * @param {ReadonlyVec3} a vector to normalize
  * @returns {vec3} out
  */
-
 function normalize(out, a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
   var len = x * x + y * y + z * z;
-
   if (len > 0) {
     //TODO: evaluate use of glm_invsqrt here?
     len = 1 / Math.sqrt(len);
   }
-
   out[0] = a[0] * len;
   out[1] = a[1] * len;
   out[2] = a[2] * len;
   return out;
 }
+
 /**
  * Calculates the dot product of two vec3's
  *
@@ -5181,10 +5371,10 @@ function normalize(out, a) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {Number} dot product of a and b
  */
-
 function dot(a, b) {
   return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 }
+
 /**
  * Computes the cross product of two vec3's
  *
@@ -5193,19 +5383,19 @@ function dot(a, b) {
  * @param {ReadonlyVec3} b the second operand
  * @returns {vec3} out
  */
-
 function cross(out, a, b) {
   var ax = a[0],
-      ay = a[1],
-      az = a[2];
+    ay = a[1],
+    az = a[2];
   var bx = b[0],
-      by = b[1],
-      bz = b[2];
+    by = b[1],
+    bz = b[2];
   out[0] = ay * bz - az * by;
   out[1] = az * bx - ax * bz;
   out[2] = ax * by - ay * bx;
   return out;
 }
+
 /**
  * Performs a linear interpolation between two vec3's
  *
@@ -5215,7 +5405,6 @@ function cross(out, a, b) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {vec3} out
  */
-
 function lerp(out, a, b, t) {
   var ax = a[0];
   var ay = a[1];
@@ -5225,6 +5414,27 @@ function lerp(out, a, b, t) {
   out[2] = az + t * (b[2] - az);
   return out;
 }
+
+/**
+ * Performs a spherical linear interpolation between two vec3's
+ *
+ * @param {vec3} out the receiving vector
+ * @param {ReadonlyVec3} a the first operand
+ * @param {ReadonlyVec3} b the second operand
+ * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
+ * @returns {vec3} out
+ */
+function slerp(out, a, b, t) {
+  var angle = Math.acos(Math.min(Math.max(dot(a, b), -1), 1));
+  var sinTotal = Math.sin(angle);
+  var ratioA = Math.sin((1 - t) * angle) / sinTotal;
+  var ratioB = Math.sin(t * angle) / sinTotal;
+  out[0] = ratioA * a[0] + ratioB * b[0];
+  out[1] = ratioA * a[1] + ratioB * b[1];
+  out[2] = ratioA * a[2] + ratioB * b[2];
+  return out;
+}
+
 /**
  * Performs a hermite interpolation with two control points
  *
@@ -5236,7 +5446,6 @@ function lerp(out, a, b, t) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {vec3} out
  */
-
 function hermite(out, a, b, c, d, t) {
   var factorTimes2 = t * t;
   var factor1 = factorTimes2 * (2 * t - 3) + 1;
@@ -5248,6 +5457,7 @@ function hermite(out, a, b, c, d, t) {
   out[2] = a[2] * factor1 + b[2] * factor2 + c[2] * factor3 + d[2] * factor4;
   return out;
 }
+
 /**
  * Performs a bezier interpolation with two control points
  *
@@ -5259,7 +5469,6 @@ function hermite(out, a, b, c, d, t) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {vec3} out
  */
-
 function bezier(out, a, b, c, d, t) {
   var inverseFactor = 1 - t;
   var inverseFactorTimesTwo = inverseFactor * inverseFactor;
@@ -5273,16 +5482,16 @@ function bezier(out, a, b, c, d, t) {
   out[2] = a[2] * factor1 + b[2] * factor2 + c[2] * factor3 + d[2] * factor4;
   return out;
 }
+
 /**
  * Generates a random vector with the given scale
  *
  * @param {vec3} out the receiving vector
- * @param {Number} [scale] Length of the resulting vector. If ommitted, a unit vector will be returned
+ * @param {Number} [scale] Length of the resulting vector. If omitted, a unit vector will be returned
  * @returns {vec3} out
  */
-
 function random(out, scale) {
-  scale = scale || 1.0;
+  scale = scale === undefined ? 1.0 : scale;
   var r = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2.0 * Math.PI;
   var z = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2.0 - 1.0;
   var zScale = Math.sqrt(1.0 - z * z) * scale;
@@ -5291,6 +5500,7 @@ function random(out, scale) {
   out[2] = z * scale;
   return out;
 }
+
 /**
  * Transforms the vec3 with a mat4.
  * 4th vector component is implicitly '1'
@@ -5300,11 +5510,10 @@ function random(out, scale) {
  * @param {ReadonlyMat4} m matrix to transform with
  * @returns {vec3} out
  */
-
 function transformMat4(out, a, m) {
   var x = a[0],
-      y = a[1],
-      z = a[2];
+    y = a[1],
+    z = a[2];
   var w = m[3] * x + m[7] * y + m[11] * z + m[15];
   w = w || 1.0;
   out[0] = (m[0] * x + m[4] * y + m[8] * z + m[12]) / w;
@@ -5312,6 +5521,7 @@ function transformMat4(out, a, m) {
   out[2] = (m[2] * x + m[6] * y + m[10] * z + m[14]) / w;
   return out;
 }
+
 /**
  * Transforms the vec3 with a mat3.
  *
@@ -5320,59 +5530,54 @@ function transformMat4(out, a, m) {
  * @param {ReadonlyMat3} m the 3x3 matrix to transform with
  * @returns {vec3} out
  */
-
 function transformMat3(out, a, m) {
   var x = a[0],
-      y = a[1],
-      z = a[2];
+    y = a[1],
+    z = a[2];
   out[0] = x * m[0] + y * m[3] + z * m[6];
   out[1] = x * m[1] + y * m[4] + z * m[7];
   out[2] = x * m[2] + y * m[5] + z * m[8];
   return out;
 }
+
 /**
  * Transforms the vec3 with a quat
  * Can also be used for dual quaternions. (Multiply it with the real part)
  *
  * @param {vec3} out the receiving vector
  * @param {ReadonlyVec3} a the vector to transform
- * @param {ReadonlyQuat} q quaternion to transform with
+ * @param {ReadonlyQuat} q normalized quaternion to transform with
  * @returns {vec3} out
  */
-
 function transformQuat(out, a, q) {
-  // benchmarks: https://jsperf.com/quaternion-transform-vec3-implementations-fixed
+  // Fast Vector Rotation using Quaternions by Robert Eisele
+  // https://raw.org/proof/vector-rotation-using-quaternions/
+
   var qx = q[0],
-      qy = q[1],
-      qz = q[2],
-      qw = q[3];
-  var x = a[0],
-      y = a[1],
-      z = a[2]; // var qvec = [qx, qy, qz];
-  // var uv = vec3.cross([], qvec, a);
+    qy = q[1],
+    qz = q[2],
+    qw = q[3];
+  var vx = a[0],
+    vy = a[1],
+    vz = a[2];
 
-  var uvx = qy * z - qz * y,
-      uvy = qz * x - qx * z,
-      uvz = qx * y - qy * x; // var uuv = vec3.cross([], qvec, uv);
+  // t = q x v
+  var tx = qy * vz - qz * vy;
+  var ty = qz * vx - qx * vz;
+  var tz = qx * vy - qy * vx;
 
-  var uuvx = qy * uvz - qz * uvy,
-      uuvy = qz * uvx - qx * uvz,
-      uuvz = qx * uvy - qy * uvx; // vec3.scale(uv, uv, 2 * w);
+  // t = 2t
+  tx = tx + tx;
+  ty = ty + ty;
+  tz = tz + tz;
 
-  var w2 = qw * 2;
-  uvx *= w2;
-  uvy *= w2;
-  uvz *= w2; // vec3.scale(uuv, uuv, 2);
-
-  uuvx *= 2;
-  uuvy *= 2;
-  uuvz *= 2; // return vec3.add(out, a, vec3.add(out, uv, uuv));
-
-  out[0] = x + uvx + uuvx;
-  out[1] = y + uvy + uuvy;
-  out[2] = z + uvz + uuvz;
+  // v + w t + q x t
+  out[0] = vx + qw * tx + qy * tz - qz * ty;
+  out[1] = vy + qw * ty + qz * tx - qx * tz;
+  out[2] = vz + qw * tz + qx * ty - qy * tx;
   return out;
 }
+
 /**
  * Rotate a 3D vector around the x-axis
  * @param {vec3} out The receiving vec3
@@ -5381,24 +5586,26 @@ function transformQuat(out, a, q) {
  * @param {Number} rad The angle of rotation in radians
  * @returns {vec3} out
  */
-
 function rotateX(out, a, b, rad) {
   var p = [],
-      r = []; //Translate point to the origin
-
+    r = [];
+  //Translate point to the origin
   p[0] = a[0] - b[0];
   p[1] = a[1] - b[1];
-  p[2] = a[2] - b[2]; //perform rotation
+  p[2] = a[2] - b[2];
 
+  //perform rotation
   r[0] = p[0];
   r[1] = p[1] * Math.cos(rad) - p[2] * Math.sin(rad);
-  r[2] = p[1] * Math.sin(rad) + p[2] * Math.cos(rad); //translate to correct position
+  r[2] = p[1] * Math.sin(rad) + p[2] * Math.cos(rad);
 
+  //translate to correct position
   out[0] = r[0] + b[0];
   out[1] = r[1] + b[1];
   out[2] = r[2] + b[2];
   return out;
 }
+
 /**
  * Rotate a 3D vector around the y-axis
  * @param {vec3} out The receiving vec3
@@ -5407,24 +5614,26 @@ function rotateX(out, a, b, rad) {
  * @param {Number} rad The angle of rotation in radians
  * @returns {vec3} out
  */
-
 function rotateY(out, a, b, rad) {
   var p = [],
-      r = []; //Translate point to the origin
-
+    r = [];
+  //Translate point to the origin
   p[0] = a[0] - b[0];
   p[1] = a[1] - b[1];
-  p[2] = a[2] - b[2]; //perform rotation
+  p[2] = a[2] - b[2];
 
+  //perform rotation
   r[0] = p[2] * Math.sin(rad) + p[0] * Math.cos(rad);
   r[1] = p[1];
-  r[2] = p[2] * Math.cos(rad) - p[0] * Math.sin(rad); //translate to correct position
+  r[2] = p[2] * Math.cos(rad) - p[0] * Math.sin(rad);
 
+  //translate to correct position
   out[0] = r[0] + b[0];
   out[1] = r[1] + b[1];
   out[2] = r[2] + b[2];
   return out;
 }
+
 /**
  * Rotate a 3D vector around the z-axis
  * @param {vec3} out The receiving vec3
@@ -5433,67 +5642,67 @@ function rotateY(out, a, b, rad) {
  * @param {Number} rad The angle of rotation in radians
  * @returns {vec3} out
  */
-
 function rotateZ(out, a, b, rad) {
   var p = [],
-      r = []; //Translate point to the origin
-
+    r = [];
+  //Translate point to the origin
   p[0] = a[0] - b[0];
   p[1] = a[1] - b[1];
-  p[2] = a[2] - b[2]; //perform rotation
+  p[2] = a[2] - b[2];
 
+  //perform rotation
   r[0] = p[0] * Math.cos(rad) - p[1] * Math.sin(rad);
   r[1] = p[0] * Math.sin(rad) + p[1] * Math.cos(rad);
-  r[2] = p[2]; //translate to correct position
+  r[2] = p[2];
 
+  //translate to correct position
   out[0] = r[0] + b[0];
   out[1] = r[1] + b[1];
   out[2] = r[2] + b[2];
   return out;
 }
+
 /**
  * Get the angle between two 3D vectors
  * @param {ReadonlyVec3} a The first operand
  * @param {ReadonlyVec3} b The second operand
  * @returns {Number} The angle in radians
  */
-
 function angle(a, b) {
   var ax = a[0],
-      ay = a[1],
-      az = a[2],
-      bx = b[0],
-      by = b[1],
-      bz = b[2],
-      mag1 = Math.sqrt(ax * ax + ay * ay + az * az),
-      mag2 = Math.sqrt(bx * bx + by * by + bz * bz),
-      mag = mag1 * mag2,
-      cosine = mag && dot(a, b) / mag;
+    ay = a[1],
+    az = a[2],
+    bx = b[0],
+    by = b[1],
+    bz = b[2],
+    mag = Math.sqrt((ax * ax + ay * ay + az * az) * (bx * bx + by * by + bz * bz)),
+    cosine = mag && dot(a, b) / mag;
   return Math.acos(Math.min(Math.max(cosine, -1), 1));
 }
+
 /**
  * Set the components of a vec3 to zero
  *
  * @param {vec3} out the receiving vector
  * @returns {vec3} out
  */
-
 function zero(out) {
   out[0] = 0.0;
   out[1] = 0.0;
   out[2] = 0.0;
   return out;
 }
+
 /**
  * Returns a string representation of a vector
  *
  * @param {ReadonlyVec3} a vector to represent as a string
  * @returns {String} string representation of the vector
  */
-
 function str(a) {
   return "vec3(" + a[0] + ", " + a[1] + ", " + a[2] + ")";
 }
+
 /**
  * Returns whether or not the vectors have exactly the same elements in the same position (when compared with ===)
  *
@@ -5501,10 +5710,10 @@ function str(a) {
  * @param {ReadonlyVec3} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2];
 }
+
 /**
  * Returns whether or not the vectors have approximately the same elements in the same position.
  *
@@ -5512,58 +5721,58 @@ function exactEquals(a, b) {
  * @param {ReadonlyVec3} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2];
+    a1 = a[1],
+    a2 = a[2];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2];
+    b1 = b[1],
+    b2 = b[2];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2));
 }
+
 /**
  * Alias for {@link vec3.subtract}
  * @function
  */
-
 var sub = subtract;
+
 /**
  * Alias for {@link vec3.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link vec3.divide}
  * @function
  */
-
 var div = divide;
+
 /**
  * Alias for {@link vec3.distance}
  * @function
  */
-
 var dist = distance;
+
 /**
  * Alias for {@link vec3.squaredDistance}
  * @function
  */
-
 var sqrDist = squaredDistance;
+
 /**
  * Alias for {@link vec3.length}
  * @function
  */
-
 var len = length;
+
 /**
  * Alias for {@link vec3.squaredLength}
  * @function
  */
-
 var sqrLen = squaredLength;
+
 /**
  * Perform some operation over an array of vec3s.
  *
@@ -5576,26 +5785,21 @@ var sqrLen = squaredLength;
  * @returns {Array} a
  * @function
  */
-
 var forEach = function () {
   var vec = create();
   return function (a, stride, offset, count, fn, arg) {
     var i, l;
-
     if (!stride) {
       stride = 3;
     }
-
     if (!offset) {
       offset = 0;
     }
-
     if (count) {
       l = Math.min(count * stride + offset, a.length);
     } else {
       l = a.length;
     }
-
     for (i = offset; i < l; i += stride) {
       vec[0] = a[i];
       vec[1] = a[i + 1];
@@ -5605,7 +5809,6 @@ var forEach = function () {
       a[i + 1] = vec[1];
       a[i + 2] = vec[2];
     }
-
     return a;
   };
 }();
@@ -5659,6 +5862,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "forEach", function() { return forEach; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 4 Dimensional Vector
  * @module vec4
@@ -5669,26 +5873,23 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {vec4} a new 4D vector
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[0] = 0;
     out[1] = 0;
     out[2] = 0;
     out[3] = 0;
   }
-
   return out;
 }
+
 /**
  * Creates a new vec4 initialized with values from an existing vector
  *
  * @param {ReadonlyVec4} a vector to clone
  * @returns {vec4} a new 4D vector
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
   out[0] = a[0];
@@ -5697,6 +5898,7 @@ function clone(a) {
   out[3] = a[3];
   return out;
 }
+
 /**
  * Creates a new vec4 initialized with the given values
  *
@@ -5706,7 +5908,6 @@ function clone(a) {
  * @param {Number} w W component
  * @returns {vec4} a new 4D vector
  */
-
 function fromValues(x, y, z, w) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](4);
   out[0] = x;
@@ -5715,6 +5916,7 @@ function fromValues(x, y, z, w) {
   out[3] = w;
   return out;
 }
+
 /**
  * Copy the values from one vec4 to another
  *
@@ -5722,7 +5924,6 @@ function fromValues(x, y, z, w) {
  * @param {ReadonlyVec4} a the source vector
  * @returns {vec4} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -5730,6 +5931,7 @@ function copy(out, a) {
   out[3] = a[3];
   return out;
 }
+
 /**
  * Set the components of a vec4 to the given values
  *
@@ -5740,7 +5942,6 @@ function copy(out, a) {
  * @param {Number} w W component
  * @returns {vec4} out
  */
-
 function set(out, x, y, z, w) {
   out[0] = x;
   out[1] = y;
@@ -5748,6 +5949,7 @@ function set(out, x, y, z, w) {
   out[3] = w;
   return out;
 }
+
 /**
  * Adds two vec4's
  *
@@ -5756,7 +5958,6 @@ function set(out, x, y, z, w) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -5764,6 +5965,7 @@ function add(out, a, b) {
   out[3] = a[3] + b[3];
   return out;
 }
+
 /**
  * Subtracts vector b from vector a
  *
@@ -5772,7 +5974,6 @@ function add(out, a, b) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
@@ -5780,6 +5981,7 @@ function subtract(out, a, b) {
   out[3] = a[3] - b[3];
   return out;
 }
+
 /**
  * Multiplies two vec4's
  *
@@ -5788,7 +5990,6 @@ function subtract(out, a, b) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function multiply(out, a, b) {
   out[0] = a[0] * b[0];
   out[1] = a[1] * b[1];
@@ -5796,6 +5997,7 @@ function multiply(out, a, b) {
   out[3] = a[3] * b[3];
   return out;
 }
+
 /**
  * Divides two vec4's
  *
@@ -5804,7 +6006,6 @@ function multiply(out, a, b) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function divide(out, a, b) {
   out[0] = a[0] / b[0];
   out[1] = a[1] / b[1];
@@ -5812,6 +6013,7 @@ function divide(out, a, b) {
   out[3] = a[3] / b[3];
   return out;
 }
+
 /**
  * Math.ceil the components of a vec4
  *
@@ -5819,7 +6021,6 @@ function divide(out, a, b) {
  * @param {ReadonlyVec4} a vector to ceil
  * @returns {vec4} out
  */
-
 function ceil(out, a) {
   out[0] = Math.ceil(a[0]);
   out[1] = Math.ceil(a[1]);
@@ -5827,6 +6028,7 @@ function ceil(out, a) {
   out[3] = Math.ceil(a[3]);
   return out;
 }
+
 /**
  * Math.floor the components of a vec4
  *
@@ -5834,7 +6036,6 @@ function ceil(out, a) {
  * @param {ReadonlyVec4} a vector to floor
  * @returns {vec4} out
  */
-
 function floor(out, a) {
   out[0] = Math.floor(a[0]);
   out[1] = Math.floor(a[1]);
@@ -5842,6 +6043,7 @@ function floor(out, a) {
   out[3] = Math.floor(a[3]);
   return out;
 }
+
 /**
  * Returns the minimum of two vec4's
  *
@@ -5850,7 +6052,6 @@ function floor(out, a) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function min(out, a, b) {
   out[0] = Math.min(a[0], b[0]);
   out[1] = Math.min(a[1], b[1]);
@@ -5858,6 +6059,7 @@ function min(out, a, b) {
   out[3] = Math.min(a[3], b[3]);
   return out;
 }
+
 /**
  * Returns the maximum of two vec4's
  *
@@ -5866,7 +6068,6 @@ function min(out, a, b) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {vec4} out
  */
-
 function max(out, a, b) {
   out[0] = Math.max(a[0], b[0]);
   out[1] = Math.max(a[1], b[1]);
@@ -5874,21 +6075,22 @@ function max(out, a, b) {
   out[3] = Math.max(a[3], b[3]);
   return out;
 }
+
 /**
- * Math.round the components of a vec4
+ * symmetric round the components of a vec4
  *
  * @param {vec4} out the receiving vector
  * @param {ReadonlyVec4} a vector to round
  * @returns {vec4} out
  */
-
 function round(out, a) {
-  out[0] = Math.round(a[0]);
-  out[1] = Math.round(a[1]);
-  out[2] = Math.round(a[2]);
-  out[3] = Math.round(a[3]);
+  out[0] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[0]);
+  out[1] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[1]);
+  out[2] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[2]);
+  out[3] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[3]);
   return out;
 }
+
 /**
  * Scales a vec4 by a scalar number
  *
@@ -5897,7 +6099,6 @@ function round(out, a) {
  * @param {Number} b amount to scale the vector by
  * @returns {vec4} out
  */
-
 function scale(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -5905,6 +6106,7 @@ function scale(out, a, b) {
   out[3] = a[3] * b;
   return out;
 }
+
 /**
  * Adds two vec4's after scaling the second operand by a scalar value
  *
@@ -5914,7 +6116,6 @@ function scale(out, a, b) {
  * @param {Number} scale the amount to scale b by before adding
  * @returns {vec4} out
  */
-
 function scaleAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
@@ -5922,6 +6123,7 @@ function scaleAndAdd(out, a, b, scale) {
   out[3] = a[3] + b[3] * scale;
   return out;
 }
+
 /**
  * Calculates the euclidian distance between two vec4's
  *
@@ -5929,14 +6131,14 @@ function scaleAndAdd(out, a, b, scale) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {Number} distance between a and b
  */
-
 function distance(a, b) {
   var x = b[0] - a[0];
   var y = b[1] - a[1];
   var z = b[2] - a[2];
   var w = b[3] - a[3];
-  return Math.hypot(x, y, z, w);
+  return Math.sqrt(x * x + y * y + z * z + w * w);
 }
+
 /**
  * Calculates the squared euclidian distance between two vec4's
  *
@@ -5944,7 +6146,6 @@ function distance(a, b) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {Number} squared distance between a and b
  */
-
 function squaredDistance(a, b) {
   var x = b[0] - a[0];
   var y = b[1] - a[1];
@@ -5952,27 +6153,27 @@ function squaredDistance(a, b) {
   var w = b[3] - a[3];
   return x * x + y * y + z * z + w * w;
 }
+
 /**
  * Calculates the length of a vec4
  *
  * @param {ReadonlyVec4} a vector to calculate length of
  * @returns {Number} length of a
  */
-
 function length(a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
   var w = a[3];
-  return Math.hypot(x, y, z, w);
+  return Math.sqrt(x * x + y * y + z * z + w * w);
 }
+
 /**
  * Calculates the squared length of a vec4
  *
  * @param {ReadonlyVec4} a vector to calculate squared length of
  * @returns {Number} squared length of a
  */
-
 function squaredLength(a) {
   var x = a[0];
   var y = a[1];
@@ -5980,6 +6181,7 @@ function squaredLength(a) {
   var w = a[3];
   return x * x + y * y + z * z + w * w;
 }
+
 /**
  * Negates the components of a vec4
  *
@@ -5987,7 +6189,6 @@ function squaredLength(a) {
  * @param {ReadonlyVec4} a vector to negate
  * @returns {vec4} out
  */
-
 function negate(out, a) {
   out[0] = -a[0];
   out[1] = -a[1];
@@ -5995,6 +6196,7 @@ function negate(out, a) {
   out[3] = -a[3];
   return out;
 }
+
 /**
  * Returns the inverse of the components of a vec4
  *
@@ -6002,7 +6204,6 @@ function negate(out, a) {
  * @param {ReadonlyVec4} a vector to invert
  * @returns {vec4} out
  */
-
 function inverse(out, a) {
   out[0] = 1.0 / a[0];
   out[1] = 1.0 / a[1];
@@ -6010,6 +6211,7 @@ function inverse(out, a) {
   out[3] = 1.0 / a[3];
   return out;
 }
+
 /**
  * Normalize a vec4
  *
@@ -6017,24 +6219,22 @@ function inverse(out, a) {
  * @param {ReadonlyVec4} a vector to normalize
  * @returns {vec4} out
  */
-
 function normalize(out, a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
   var w = a[3];
   var len = x * x + y * y + z * z + w * w;
-
   if (len > 0) {
     len = 1 / Math.sqrt(len);
   }
-
   out[0] = x * len;
   out[1] = y * len;
   out[2] = z * len;
   out[3] = w * len;
   return out;
 }
+
 /**
  * Calculates the dot product of two vec4's
  *
@@ -6042,27 +6242,26 @@ function normalize(out, a) {
  * @param {ReadonlyVec4} b the second operand
  * @returns {Number} dot product of a and b
  */
-
 function dot(a, b) {
   return a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3];
 }
+
 /**
  * Returns the cross-product of three vectors in a 4-dimensional space
  *
- * @param {ReadonlyVec4} result the receiving vector
- * @param {ReadonlyVec4} U the first vector
- * @param {ReadonlyVec4} V the second vector
- * @param {ReadonlyVec4} W the third vector
+ * @param {ReadonlyVec4} out the receiving vector
+ * @param {ReadonlyVec4} u the first vector
+ * @param {ReadonlyVec4} v the second vector
+ * @param {ReadonlyVec4} w the third vector
  * @returns {vec4} result
  */
-
 function cross(out, u, v, w) {
   var A = v[0] * w[1] - v[1] * w[0],
-      B = v[0] * w[2] - v[2] * w[0],
-      C = v[0] * w[3] - v[3] * w[0],
-      D = v[1] * w[2] - v[2] * w[1],
-      E = v[1] * w[3] - v[3] * w[1],
-      F = v[2] * w[3] - v[3] * w[2];
+    B = v[0] * w[2] - v[2] * w[0],
+    C = v[0] * w[3] - v[3] * w[0],
+    D = v[1] * w[2] - v[2] * w[1],
+    E = v[1] * w[3] - v[3] * w[1],
+    F = v[2] * w[3] - v[3] * w[2];
   var G = u[0];
   var H = u[1];
   var I = u[2];
@@ -6073,6 +6272,7 @@ function cross(out, u, v, w) {
   out[3] = -(G * D) + H * B - I * A;
   return out;
 }
+
 /**
  * Performs a linear interpolation between two vec4's
  *
@@ -6082,7 +6282,6 @@ function cross(out, u, v, w) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {vec4} out
  */
-
 function lerp(out, a, b, t) {
   var ax = a[0];
   var ay = a[1];
@@ -6094,34 +6293,31 @@ function lerp(out, a, b, t) {
   out[3] = aw + t * (b[3] - aw);
   return out;
 }
+
 /**
  * Generates a random vector with the given scale
  *
  * @param {vec4} out the receiving vector
- * @param {Number} [scale] Length of the resulting vector. If ommitted, a unit vector will be returned
+ * @param {Number} [scale] Length of the resulting vector. If omitted, a unit vector will be returned
  * @returns {vec4} out
  */
-
 function random(out, scale) {
-  scale = scale || 1.0; // Marsaglia, George. Choosing a Point from the Surface of a
+  scale = scale === undefined ? 1.0 : scale;
+
+  // Marsaglia, George. Choosing a Point from the Surface of a
   // Sphere. Ann. Math. Statist. 43 (1972), no. 2, 645--646.
   // http://projecteuclid.org/euclid.aoms/1177692644;
-
   var v1, v2, v3, v4;
   var s1, s2;
-
-  do {
-    v1 = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2 - 1;
-    v2 = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2 - 1;
-    s1 = v1 * v1 + v2 * v2;
-  } while (s1 >= 1);
-
-  do {
-    v3 = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2 - 1;
-    v4 = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2 - 1;
-    s2 = v3 * v3 + v4 * v4;
-  } while (s2 >= 1);
-
+  var rand;
+  rand = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]();
+  v1 = rand * 2 - 1;
+  v2 = (4 * _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() - 2) * Math.sqrt(rand * -rand + rand);
+  s1 = v1 * v1 + v2 * v2;
+  rand = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]();
+  v3 = rand * 2 - 1;
+  v4 = (4 * _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() - 2) * Math.sqrt(rand * -rand + rand);
+  s2 = v3 * v3 + v4 * v4;
   var d = Math.sqrt((1 - s1) / s2);
   out[0] = scale * v1;
   out[1] = scale * v2;
@@ -6129,6 +6325,7 @@ function random(out, scale) {
   out[3] = scale * v4 * d;
   return out;
 }
+
 /**
  * Transforms the vec4 with a mat4.
  *
@@ -6137,54 +6334,62 @@ function random(out, scale) {
  * @param {ReadonlyMat4} m matrix to transform with
  * @returns {vec4} out
  */
-
 function transformMat4(out, a, m) {
   var x = a[0],
-      y = a[1],
-      z = a[2],
-      w = a[3];
+    y = a[1],
+    z = a[2],
+    w = a[3];
   out[0] = m[0] * x + m[4] * y + m[8] * z + m[12] * w;
   out[1] = m[1] * x + m[5] * y + m[9] * z + m[13] * w;
   out[2] = m[2] * x + m[6] * y + m[10] * z + m[14] * w;
   out[3] = m[3] * x + m[7] * y + m[11] * z + m[15] * w;
   return out;
 }
+
 /**
  * Transforms the vec4 with a quat
  *
  * @param {vec4} out the receiving vector
  * @param {ReadonlyVec4} a the vector to transform
- * @param {ReadonlyQuat} q quaternion to transform with
+ * @param {ReadonlyQuat} q normalized quaternion to transform with
  * @returns {vec4} out
  */
-
 function transformQuat(out, a, q) {
-  var x = a[0],
-      y = a[1],
-      z = a[2];
+  // Fast Vector Rotation using Quaternions by Robert Eisele
+  // https://raw.org/proof/vector-rotation-using-quaternions/
+
   var qx = q[0],
-      qy = q[1],
-      qz = q[2],
-      qw = q[3]; // calculate quat * vec
+    qy = q[1],
+    qz = q[2],
+    qw = q[3];
+  var vx = a[0],
+    vy = a[1],
+    vz = a[2];
 
-  var ix = qw * x + qy * z - qz * y;
-  var iy = qw * y + qz * x - qx * z;
-  var iz = qw * z + qx * y - qy * x;
-  var iw = -qx * x - qy * y - qz * z; // calculate result * inverse quat
+  // t = q x v
+  var tx = qy * vz - qz * vy;
+  var ty = qz * vx - qx * vz;
+  var tz = qx * vy - qy * vx;
 
-  out[0] = ix * qw + iw * -qx + iy * -qz - iz * -qy;
-  out[1] = iy * qw + iw * -qy + iz * -qx - ix * -qz;
-  out[2] = iz * qw + iw * -qz + ix * -qy - iy * -qx;
+  // t = 2t
+  tx = tx + tx;
+  ty = ty + ty;
+  tz = tz + tz;
+
+  // v + w t + q x t
+  out[0] = vx + qw * tx + qy * tz - qz * ty;
+  out[1] = vy + qw * ty + qz * tx - qx * tz;
+  out[2] = vz + qw * tz + qx * ty - qy * tx;
   out[3] = a[3];
   return out;
 }
+
 /**
  * Set the components of a vec4 to zero
  *
  * @param {vec4} out the receiving vector
  * @returns {vec4} out
  */
-
 function zero(out) {
   out[0] = 0.0;
   out[1] = 0.0;
@@ -6192,16 +6397,17 @@ function zero(out) {
   out[3] = 0.0;
   return out;
 }
+
 /**
  * Returns a string representation of a vector
  *
  * @param {ReadonlyVec4} a vector to represent as a string
  * @returns {String} string representation of the vector
  */
-
 function str(a) {
   return "vec4(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ")";
 }
+
 /**
  * Returns whether or not the vectors have exactly the same elements in the same position (when compared with ===)
  *
@@ -6209,10 +6415,10 @@ function str(a) {
  * @param {ReadonlyVec4} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3];
 }
+
 /**
  * Returns whether or not the vectors have approximately the same elements in the same position.
  *
@@ -6220,60 +6426,60 @@ function exactEquals(a, b) {
  * @param {ReadonlyVec4} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3));
 }
+
 /**
  * Alias for {@link vec4.subtract}
  * @function
  */
-
 var sub = subtract;
+
 /**
  * Alias for {@link vec4.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link vec4.divide}
  * @function
  */
-
 var div = divide;
+
 /**
  * Alias for {@link vec4.distance}
  * @function
  */
-
 var dist = distance;
+
 /**
  * Alias for {@link vec4.squaredDistance}
  * @function
  */
-
 var sqrDist = squaredDistance;
+
 /**
  * Alias for {@link vec4.length}
  * @function
  */
-
 var len = length;
+
 /**
  * Alias for {@link vec4.squaredLength}
  * @function
  */
-
 var sqrLen = squaredLength;
+
 /**
  * Perform some operation over an array of vec4s.
  *
@@ -6286,26 +6492,21 @@ var sqrLen = squaredLength;
  * @returns {Array} a
  * @function
  */
-
 var forEach = function () {
   var vec = create();
   return function (a, stride, offset, count, fn, arg) {
     var i, l;
-
     if (!stride) {
       stride = 4;
     }
-
     if (!offset) {
       offset = 0;
     }
-
     if (count) {
       l = Math.min(count * stride + offset, a.length);
     } else {
       l = a.length;
     }
-
     for (i = offset; i < l; i += stride) {
       vec[0] = a[i];
       vec[1] = a[i + 1];
@@ -6317,7 +6518,6 @@ var forEach = function () {
       a[i + 2] = vec[2];
       a[i + 3] = vec[3];
     }
-
     return a;
   };
 }();
@@ -6373,6 +6573,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+
 /**
  * Dual Quaternion<br>
  * Format: [real, dual]<br>
@@ -6386,10 +6587,8 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {quat2} a new dual quaternion [real -> rotation, dual -> translation]
  */
-
 function create() {
   var dq = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](8);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     dq[0] = 0;
     dq[1] = 0;
@@ -6399,10 +6598,10 @@ function create() {
     dq[6] = 0;
     dq[7] = 0;
   }
-
   dq[3] = 1;
   return dq;
 }
+
 /**
  * Creates a new quat initialized with values from an existing quaternion
  *
@@ -6410,7 +6609,6 @@ function create() {
  * @returns {quat2} new dual quaternion
  * @function
  */
-
 function clone(a) {
   var dq = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](8);
   dq[0] = a[0];
@@ -6423,6 +6621,7 @@ function clone(a) {
   dq[7] = a[7];
   return dq;
 }
+
 /**
  * Creates a new dual quat initialized with the given values
  *
@@ -6437,7 +6636,6 @@ function clone(a) {
  * @returns {quat2} new dual quaternion
  * @function
  */
-
 function fromValues(x1, y1, z1, w1, x2, y2, z2, w2) {
   var dq = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](8);
   dq[0] = x1;
@@ -6450,6 +6648,7 @@ function fromValues(x1, y1, z1, w1, x2, y2, z2, w2) {
   dq[7] = w2;
   return dq;
 }
+
 /**
  * Creates a new dual quat from the given values (quat and translation)
  *
@@ -6463,7 +6662,6 @@ function fromValues(x1, y1, z1, w1, x2, y2, z2, w2) {
  * @returns {quat2} new dual quaternion
  * @function
  */
-
 function fromRotationTranslationValues(x1, y1, z1, w1, x2, y2, z2) {
   var dq = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](8);
   dq[0] = x1;
@@ -6471,32 +6669,32 @@ function fromRotationTranslationValues(x1, y1, z1, w1, x2, y2, z2) {
   dq[2] = z1;
   dq[3] = w1;
   var ax = x2 * 0.5,
-      ay = y2 * 0.5,
-      az = z2 * 0.5;
+    ay = y2 * 0.5,
+    az = z2 * 0.5;
   dq[4] = ax * w1 + ay * z1 - az * y1;
   dq[5] = ay * w1 + az * x1 - ax * z1;
   dq[6] = az * w1 + ax * y1 - ay * x1;
   dq[7] = -ax * x1 - ay * y1 - az * z1;
   return dq;
 }
+
 /**
  * Creates a dual quat from a quaternion and a translation
  *
  * @param {ReadonlyQuat2} dual quaternion receiving operation result
  * @param {ReadonlyQuat} q a normalized quaternion
- * @param {ReadonlyVec3} t tranlation vector
+ * @param {ReadonlyVec3} t translation vector
  * @returns {quat2} dual quaternion receiving operation result
  * @function
  */
-
 function fromRotationTranslation(out, q, t) {
   var ax = t[0] * 0.5,
-      ay = t[1] * 0.5,
-      az = t[2] * 0.5,
-      bx = q[0],
-      by = q[1],
-      bz = q[2],
-      bw = q[3];
+    ay = t[1] * 0.5,
+    az = t[2] * 0.5,
+    bx = q[0],
+    by = q[1],
+    bz = q[2],
+    bw = q[3];
   out[0] = bx;
   out[1] = by;
   out[2] = bz;
@@ -6507,6 +6705,7 @@ function fromRotationTranslation(out, q, t) {
   out[7] = -ax * bx - ay * by - az * bz;
   return out;
 }
+
 /**
  * Creates a dual quat from a translation
  *
@@ -6515,7 +6714,6 @@ function fromRotationTranslation(out, q, t) {
  * @returns {quat2} dual quaternion receiving operation result
  * @function
  */
-
 function fromTranslation(out, t) {
   out[0] = 0;
   out[1] = 0;
@@ -6527,6 +6725,7 @@ function fromTranslation(out, t) {
   out[7] = 0;
   return out;
 }
+
 /**
  * Creates a dual quat from a quaternion
  *
@@ -6535,7 +6734,6 @@ function fromTranslation(out, t) {
  * @returns {quat2} dual quaternion receiving operation result
  * @function
  */
-
 function fromRotation(out, q) {
   out[0] = q[0];
   out[1] = q[1];
@@ -6547,6 +6745,7 @@ function fromRotation(out, q) {
   out[7] = 0;
   return out;
 }
+
 /**
  * Creates a new dual quat from a matrix (4x4)
  *
@@ -6555,7 +6754,6 @@ function fromRotation(out, q) {
  * @returns {quat2} dual quat receiving operation result
  * @function
  */
-
 function fromMat4(out, a) {
   //TODO Optimize this
   var outer = _quat_js__WEBPACK_IMPORTED_MODULE_1__["create"]();
@@ -6565,6 +6763,7 @@ function fromMat4(out, a) {
   fromRotationTranslation(out, outer, t);
   return out;
 }
+
 /**
  * Copy the values from one dual quat to another
  *
@@ -6573,7 +6772,6 @@ function fromMat4(out, a) {
  * @returns {quat2} out
  * @function
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
@@ -6585,13 +6783,13 @@ function copy(out, a) {
   out[7] = a[7];
   return out;
 }
+
 /**
  * Set a dual quat to the identity dual quaternion
  *
  * @param {quat2} out the receiving quaternion
  * @returns {quat2} out
  */
-
 function identity(out) {
   out[0] = 0;
   out[1] = 0;
@@ -6603,6 +6801,7 @@ function identity(out) {
   out[7] = 0;
   return out;
 }
+
 /**
  * Set the components of a dual quat to the given values
  *
@@ -6618,7 +6817,6 @@ function identity(out) {
  * @returns {quat2} out
  * @function
  */
-
 function set(out, x1, y1, z1, w1, x2, y2, z2, w2) {
   out[0] = x1;
   out[1] = y1;
@@ -6630,21 +6828,21 @@ function set(out, x1, y1, z1, w1, x2, y2, z2, w2) {
   out[7] = w2;
   return out;
 }
+
 /**
  * Gets the real part of a dual quat
  * @param  {quat} out real part
  * @param  {ReadonlyQuat2} a Dual Quaternion
  * @return {quat} real part
  */
-
 var getReal = _quat_js__WEBPACK_IMPORTED_MODULE_1__["copy"];
+
 /**
  * Gets the dual part of a dual quat
  * @param  {quat} out dual part
  * @param  {ReadonlyQuat2} a Dual Quaternion
  * @return {quat} dual part
  */
-
 function getDual(out, a) {
   out[0] = a[4];
   out[1] = a[5];
@@ -6652,6 +6850,7 @@ function getDual(out, a) {
   out[3] = a[7];
   return out;
 }
+
 /**
  * Set the real component of a dual quat to the given quaternion
  *
@@ -6660,8 +6859,8 @@ function getDual(out, a) {
  * @returns {quat2} out
  * @function
  */
-
 var setReal = _quat_js__WEBPACK_IMPORTED_MODULE_1__["copy"];
+
 /**
  * Set the dual component of a dual quat to the given quaternion
  *
@@ -6670,7 +6869,6 @@ var setReal = _quat_js__WEBPACK_IMPORTED_MODULE_1__["copy"];
  * @returns {quat2} out
  * @function
  */
-
 function setDual(out, q) {
   out[4] = q[0];
   out[5] = q[1];
@@ -6678,27 +6876,28 @@ function setDual(out, q) {
   out[7] = q[3];
   return out;
 }
+
 /**
  * Gets the translation of a normalized dual quat
  * @param  {vec3} out translation
  * @param  {ReadonlyQuat2} a Dual Quaternion to be decomposed
  * @return {vec3} translation
  */
-
 function getTranslation(out, a) {
   var ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7],
-      bx = -a[0],
-      by = -a[1],
-      bz = -a[2],
-      bw = a[3];
+    ay = a[5],
+    az = a[6],
+    aw = a[7],
+    bx = -a[0],
+    by = -a[1],
+    bz = -a[2],
+    bw = a[3];
   out[0] = (ax * bw + aw * bx + ay * bz - az * by) * 2;
   out[1] = (ay * bw + aw * by + az * bx - ax * bz) * 2;
   out[2] = (az * bw + aw * bz + ax * by - ay * bx) * 2;
   return out;
 }
+
 /**
  * Translates a dual quat by the given vector
  *
@@ -6707,19 +6906,18 @@ function getTranslation(out, a) {
  * @param {ReadonlyVec3} v vector to translate by
  * @returns {quat2} out
  */
-
 function translate(out, a, v) {
   var ax1 = a[0],
-      ay1 = a[1],
-      az1 = a[2],
-      aw1 = a[3],
-      bx1 = v[0] * 0.5,
-      by1 = v[1] * 0.5,
-      bz1 = v[2] * 0.5,
-      ax2 = a[4],
-      ay2 = a[5],
-      az2 = a[6],
-      aw2 = a[7];
+    ay1 = a[1],
+    az1 = a[2],
+    aw1 = a[3],
+    bx1 = v[0] * 0.5,
+    by1 = v[1] * 0.5,
+    bz1 = v[2] * 0.5,
+    ax2 = a[4],
+    ay2 = a[5],
+    az2 = a[6],
+    aw2 = a[7];
   out[0] = ax1;
   out[1] = ay1;
   out[2] = az1;
@@ -6730,6 +6928,7 @@ function translate(out, a, v) {
   out[7] = -ax1 * bx1 - ay1 * by1 - az1 * bz1 + aw2;
   return out;
 }
+
 /**
  * Rotates a dual quat around the X axis
  *
@@ -6738,20 +6937,19 @@ function translate(out, a, v) {
  * @param {number} rad how far should the rotation be
  * @returns {quat2} out
  */
-
 function rotateX(out, a, rad) {
   var bx = -a[0],
-      by = -a[1],
-      bz = -a[2],
-      bw = a[3],
-      ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7],
-      ax1 = ax * bw + aw * bx + ay * bz - az * by,
-      ay1 = ay * bw + aw * by + az * bx - ax * bz,
-      az1 = az * bw + aw * bz + ax * by - ay * bx,
-      aw1 = aw * bw - ax * bx - ay * by - az * bz;
+    by = -a[1],
+    bz = -a[2],
+    bw = a[3],
+    ax = a[4],
+    ay = a[5],
+    az = a[6],
+    aw = a[7],
+    ax1 = ax * bw + aw * bx + ay * bz - az * by,
+    ay1 = ay * bw + aw * by + az * bx - ax * bz,
+    az1 = az * bw + aw * bz + ax * by - ay * bx,
+    aw1 = aw * bw - ax * bx - ay * by - az * bz;
   _quat_js__WEBPACK_IMPORTED_MODULE_1__["rotateX"](out, a, rad);
   bx = out[0];
   by = out[1];
@@ -6763,6 +6961,7 @@ function rotateX(out, a, rad) {
   out[7] = aw1 * bw - ax1 * bx - ay1 * by - az1 * bz;
   return out;
 }
+
 /**
  * Rotates a dual quat around the Y axis
  *
@@ -6771,20 +6970,19 @@ function rotateX(out, a, rad) {
  * @param {number} rad how far should the rotation be
  * @returns {quat2} out
  */
-
 function rotateY(out, a, rad) {
   var bx = -a[0],
-      by = -a[1],
-      bz = -a[2],
-      bw = a[3],
-      ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7],
-      ax1 = ax * bw + aw * bx + ay * bz - az * by,
-      ay1 = ay * bw + aw * by + az * bx - ax * bz,
-      az1 = az * bw + aw * bz + ax * by - ay * bx,
-      aw1 = aw * bw - ax * bx - ay * by - az * bz;
+    by = -a[1],
+    bz = -a[2],
+    bw = a[3],
+    ax = a[4],
+    ay = a[5],
+    az = a[6],
+    aw = a[7],
+    ax1 = ax * bw + aw * bx + ay * bz - az * by,
+    ay1 = ay * bw + aw * by + az * bx - ax * bz,
+    az1 = az * bw + aw * bz + ax * by - ay * bx,
+    aw1 = aw * bw - ax * bx - ay * by - az * bz;
   _quat_js__WEBPACK_IMPORTED_MODULE_1__["rotateY"](out, a, rad);
   bx = out[0];
   by = out[1];
@@ -6796,6 +6994,7 @@ function rotateY(out, a, rad) {
   out[7] = aw1 * bw - ax1 * bx - ay1 * by - az1 * bz;
   return out;
 }
+
 /**
  * Rotates a dual quat around the Z axis
  *
@@ -6804,20 +7003,19 @@ function rotateY(out, a, rad) {
  * @param {number} rad how far should the rotation be
  * @returns {quat2} out
  */
-
 function rotateZ(out, a, rad) {
   var bx = -a[0],
-      by = -a[1],
-      bz = -a[2],
-      bw = a[3],
-      ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7],
-      ax1 = ax * bw + aw * bx + ay * bz - az * by,
-      ay1 = ay * bw + aw * by + az * bx - ax * bz,
-      az1 = az * bw + aw * bz + ax * by - ay * bx,
-      aw1 = aw * bw - ax * bx - ay * by - az * bz;
+    by = -a[1],
+    bz = -a[2],
+    bw = a[3],
+    ax = a[4],
+    ay = a[5],
+    az = a[6],
+    aw = a[7],
+    ax1 = ax * bw + aw * bx + ay * bz - az * by,
+    ay1 = ay * bw + aw * by + az * bx - ax * bz,
+    az1 = az * bw + aw * bz + ax * by - ay * bx,
+    aw1 = aw * bw - ax * bx - ay * by - az * bz;
   _quat_js__WEBPACK_IMPORTED_MODULE_1__["rotateZ"](out, a, rad);
   bx = out[0];
   by = out[1];
@@ -6829,6 +7027,7 @@ function rotateZ(out, a, rad) {
   out[7] = aw1 * bw - ax1 * bx - ay1 * by - az1 * bz;
   return out;
 }
+
 /**
  * Rotates a dual quat by a given quaternion (a * q)
  *
@@ -6837,16 +7036,15 @@ function rotateZ(out, a, rad) {
  * @param {ReadonlyQuat} q quaternion to rotate by
  * @returns {quat2} out
  */
-
 function rotateByQuatAppend(out, a, q) {
   var qx = q[0],
-      qy = q[1],
-      qz = q[2],
-      qw = q[3],
-      ax = a[0],
-      ay = a[1],
-      az = a[2],
-      aw = a[3];
+    qy = q[1],
+    qz = q[2],
+    qw = q[3],
+    ax = a[0],
+    ay = a[1],
+    az = a[2],
+    aw = a[3];
   out[0] = ax * qw + aw * qx + ay * qz - az * qy;
   out[1] = ay * qw + aw * qy + az * qx - ax * qz;
   out[2] = az * qw + aw * qz + ax * qy - ay * qx;
@@ -6861,6 +7059,7 @@ function rotateByQuatAppend(out, a, q) {
   out[7] = aw * qw - ax * qx - ay * qy - az * qz;
   return out;
 }
+
 /**
  * Rotates a dual quat by a given quaternion (q * a)
  *
@@ -6869,16 +7068,15 @@ function rotateByQuatAppend(out, a, q) {
  * @param {ReadonlyQuat2} a the dual quaternion to rotate
  * @returns {quat2} out
  */
-
 function rotateByQuatPrepend(out, q, a) {
   var qx = q[0],
-      qy = q[1],
-      qz = q[2],
-      qw = q[3],
-      bx = a[0],
-      by = a[1],
-      bz = a[2],
-      bw = a[3];
+    qy = q[1],
+    qz = q[2],
+    qw = q[3],
+    bx = a[0],
+    by = a[1],
+    bz = a[2],
+    bw = a[3];
   out[0] = qx * bw + qw * bx + qy * bz - qz * by;
   out[1] = qy * bw + qw * by + qz * bx - qx * bz;
   out[2] = qz * bw + qw * bz + qx * by - qy * bx;
@@ -6893,6 +7091,7 @@ function rotateByQuatPrepend(out, q, a) {
   out[7] = qw * bw - qx * bx - qy * by - qz * bz;
   return out;
 }
+
 /**
  * Rotates a dual quat around a given axis. Does the normalisation automatically
  *
@@ -6902,14 +7101,12 @@ function rotateByQuatPrepend(out, q, a) {
  * @param {Number} rad how far the rotation should be
  * @returns {quat2} out
  */
-
 function rotateAroundAxis(out, a, axis, rad) {
   //Special case for rad = 0
   if (Math.abs(rad) < _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"]) {
     return copy(out, a);
   }
-
-  var axisLength = Math.hypot(axis[0], axis[1], axis[2]);
+  var axisLength = Math.sqrt(axis[0] * axis[0] + axis[1] * axis[1] + axis[2] * axis[2]);
   rad = rad * 0.5;
   var s = Math.sin(rad);
   var bx = s * axis[0] / axisLength;
@@ -6917,23 +7114,24 @@ function rotateAroundAxis(out, a, axis, rad) {
   var bz = s * axis[2] / axisLength;
   var bw = Math.cos(rad);
   var ax1 = a[0],
-      ay1 = a[1],
-      az1 = a[2],
-      aw1 = a[3];
+    ay1 = a[1],
+    az1 = a[2],
+    aw1 = a[3];
   out[0] = ax1 * bw + aw1 * bx + ay1 * bz - az1 * by;
   out[1] = ay1 * bw + aw1 * by + az1 * bx - ax1 * bz;
   out[2] = az1 * bw + aw1 * bz + ax1 * by - ay1 * bx;
   out[3] = aw1 * bw - ax1 * bx - ay1 * by - az1 * bz;
   var ax = a[4],
-      ay = a[5],
-      az = a[6],
-      aw = a[7];
+    ay = a[5],
+    az = a[6],
+    aw = a[7];
   out[4] = ax * bw + aw * bx + ay * bz - az * by;
   out[5] = ay * bw + aw * by + az * bx - ax * bz;
   out[6] = az * bw + aw * bz + ax * by - ay * bx;
   out[7] = aw * bw - ax * bx - ay * by - az * bz;
   return out;
 }
+
 /**
  * Adds two dual quat's
  *
@@ -6943,7 +7141,6 @@ function rotateAroundAxis(out, a, axis, rad) {
  * @returns {quat2} out
  * @function
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
@@ -6955,6 +7152,7 @@ function add(out, a, b) {
   out[7] = a[7] + b[7];
   return out;
 }
+
 /**
  * Multiplies two dual quat's
  *
@@ -6963,24 +7161,23 @@ function add(out, a, b) {
  * @param {ReadonlyQuat2} b the second operand
  * @returns {quat2} out
  */
-
 function multiply(out, a, b) {
   var ax0 = a[0],
-      ay0 = a[1],
-      az0 = a[2],
-      aw0 = a[3],
-      bx1 = b[4],
-      by1 = b[5],
-      bz1 = b[6],
-      bw1 = b[7],
-      ax1 = a[4],
-      ay1 = a[5],
-      az1 = a[6],
-      aw1 = a[7],
-      bx0 = b[0],
-      by0 = b[1],
-      bz0 = b[2],
-      bw0 = b[3];
+    ay0 = a[1],
+    az0 = a[2],
+    aw0 = a[3],
+    bx1 = b[4],
+    by1 = b[5],
+    bz1 = b[6],
+    bw1 = b[7],
+    ax1 = a[4],
+    ay1 = a[5],
+    az1 = a[6],
+    aw1 = a[7],
+    bx0 = b[0],
+    by0 = b[1],
+    bz0 = b[2],
+    bw0 = b[3];
   out[0] = ax0 * bw0 + aw0 * bx0 + ay0 * bz0 - az0 * by0;
   out[1] = ay0 * bw0 + aw0 * by0 + az0 * bx0 - ax0 * bz0;
   out[2] = az0 * bw0 + aw0 * bz0 + ax0 * by0 - ay0 * bx0;
@@ -6991,12 +7188,13 @@ function multiply(out, a, b) {
   out[7] = aw0 * bw1 - ax0 * bx1 - ay0 * by1 - az0 * bz1 + aw1 * bw0 - ax1 * bx0 - ay1 * by0 - az1 * bz0;
   return out;
 }
+
 /**
  * Alias for {@link quat2.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Scales a dual quat by a scalar number
  *
@@ -7006,7 +7204,6 @@ var mul = multiply;
  * @returns {quat2} out
  * @function
  */
-
 function scale(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
@@ -7018,6 +7215,7 @@ function scale(out, a, b) {
   out[7] = a[7] * b;
   return out;
 }
+
 /**
  * Calculates the dot product of two dual quat's (The dot product of the real parts)
  *
@@ -7026,8 +7224,8 @@ function scale(out, a, b) {
  * @returns {Number} dot product of a and b
  * @function
  */
-
 var dot = _quat_js__WEBPACK_IMPORTED_MODULE_1__["dot"];
+
 /**
  * Performs a linear interpolation between two dual quats's
  * NOTE: The resulting dual quaternions won't always be normalized (The error is most noticeable when t = 0.5)
@@ -7038,7 +7236,6 @@ var dot = _quat_js__WEBPACK_IMPORTED_MODULE_1__["dot"];
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {quat2} out
  */
-
 function lerp(out, a, b, t) {
   var mt = 1 - t;
   if (dot(a, b) < 0) t = -t;
@@ -7052,6 +7249,7 @@ function lerp(out, a, b, t) {
   out[7] = a[7] * mt + b[7] * t;
   return out;
 }
+
 /**
  * Calculates the inverse of a dual quat. If they are normalized, conjugate is cheaper
  *
@@ -7059,7 +7257,6 @@ function lerp(out, a, b, t) {
  * @param {ReadonlyQuat2} a dual quat to calculate inverse of
  * @returns {quat2} out
  */
-
 function invert(out, a) {
   var sqlen = squaredLength(a);
   out[0] = -a[0] / sqlen;
@@ -7072,6 +7269,7 @@ function invert(out, a) {
   out[7] = a[7] / sqlen;
   return out;
 }
+
 /**
  * Calculates the conjugate of a dual quat
  * If the dual quaternion is normalized, this function is faster than quat2.inverse and produces the same result.
@@ -7080,7 +7278,6 @@ function invert(out, a) {
  * @param {ReadonlyQuat2} a quat to calculate conjugate of
  * @returns {quat2} out
  */
-
 function conjugate(out, a) {
   out[0] = -a[0];
   out[1] = -a[1];
@@ -7092,6 +7289,7 @@ function conjugate(out, a) {
   out[7] = a[7];
   return out;
 }
+
 /**
  * Calculates the length of a dual quat
  *
@@ -7099,14 +7297,14 @@ function conjugate(out, a) {
  * @returns {Number} length of a
  * @function
  */
-
 var length = _quat_js__WEBPACK_IMPORTED_MODULE_1__["length"];
+
 /**
  * Alias for {@link quat2.length}
  * @function
  */
-
 var len = length;
+
 /**
  * Calculates the squared length of a dual quat
  *
@@ -7114,14 +7312,14 @@ var len = length;
  * @returns {Number} squared length of a
  * @function
  */
-
 var squaredLength = _quat_js__WEBPACK_IMPORTED_MODULE_1__["squaredLength"];
+
 /**
  * Alias for {@link quat2.squaredLength}
  * @function
  */
-
 var sqrLen = squaredLength;
+
 /**
  * Normalize a dual quat
  *
@@ -7130,10 +7328,8 @@ var sqrLen = squaredLength;
  * @returns {quat2} out
  * @function
  */
-
 function normalize(out, a) {
   var magnitude = squaredLength(a);
-
   if (magnitude > 0) {
     magnitude = Math.sqrt(magnitude);
     var a0 = a[0] / magnitude;
@@ -7154,19 +7350,19 @@ function normalize(out, a) {
     out[6] = (b2 - a2 * a_dot_b) / magnitude;
     out[7] = (b3 - a3 * a_dot_b) / magnitude;
   }
-
   return out;
 }
+
 /**
- * Returns a string representation of a dual quatenion
+ * Returns a string representation of a dual quaternion
  *
  * @param {ReadonlyQuat2} a dual quaternion to represent as a string
  * @returns {String} string representation of the dual quat
  */
-
 function str(a) {
   return "quat2(" + a[0] + ", " + a[1] + ", " + a[2] + ", " + a[3] + ", " + a[4] + ", " + a[5] + ", " + a[6] + ", " + a[7] + ")";
 }
+
 /**
  * Returns whether or not the dual quaternions have exactly the same elements in the same position (when compared with ===)
  *
@@ -7174,10 +7370,10 @@ function str(a) {
  * @param {ReadonlyQuat2} b the second dual quaternion.
  * @returns {Boolean} true if the dual quaternions are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3] && a[4] === b[4] && a[5] === b[5] && a[6] === b[6] && a[7] === b[7];
 }
+
 /**
  * Returns whether or not the dual quaternions have approximately the same elements in the same position.
  *
@@ -7185,24 +7381,23 @@ function exactEquals(a, b) {
  * @param {ReadonlyQuat2} b the second dual quat.
  * @returns {Boolean} true if the dual quats are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1],
-      a2 = a[2],
-      a3 = a[3],
-      a4 = a[4],
-      a5 = a[5],
-      a6 = a[6],
-      a7 = a[7];
+    a1 = a[1],
+    a2 = a[2],
+    a3 = a[3],
+    a4 = a[4],
+    a5 = a[5],
+    a6 = a[6],
+    a7 = a[7];
   var b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3],
-      b4 = b[4],
-      b5 = b[5],
-      b6 = b[6],
-      b7 = b[7];
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3],
+    b4 = b[4],
+    b5 = b[5],
+    b6 = b[6],
+    b7 = b[7];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1)) && Math.abs(a2 - b2) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a2), Math.abs(b2)) && Math.abs(a3 - b3) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a3), Math.abs(b3)) && Math.abs(a4 - b4) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a4), Math.abs(b4)) && Math.abs(a5 - b5) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a5), Math.abs(b5)) && Math.abs(a6 - b6) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a6), Math.abs(b6)) && Math.abs(a7 - b7) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a7), Math.abs(b7));
 }
 
@@ -7245,6 +7440,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "transformMat4", function() { return transformMat4; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "rotate", function() { return rotate; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "angle", function() { return angle; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "signedAngle", function() { return signedAngle; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "zero", function() { return zero; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "str", function() { return str; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "exactEquals", function() { return exactEquals; });
@@ -7259,6 +7455,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "forEach", function() { return forEach; });
 /* harmony import */ var _common_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(2);
 
+
 /**
  * 2 Dimensional Vector
  * @module vec2
@@ -7269,30 +7466,28 @@ __webpack_require__.r(__webpack_exports__);
  *
  * @returns {vec2} a new 2D vector
  */
-
 function create() {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](2);
-
   if (_common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"] != Float32Array) {
     out[0] = 0;
     out[1] = 0;
   }
-
   return out;
 }
+
 /**
  * Creates a new vec2 initialized with values from an existing vector
  *
  * @param {ReadonlyVec2} a vector to clone
  * @returns {vec2} a new 2D vector
  */
-
 function clone(a) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](2);
   out[0] = a[0];
   out[1] = a[1];
   return out;
 }
+
 /**
  * Creates a new vec2 initialized with the given values
  *
@@ -7300,13 +7495,13 @@ function clone(a) {
  * @param {Number} y Y component
  * @returns {vec2} a new 2D vector
  */
-
 function fromValues(x, y) {
   var out = new _common_js__WEBPACK_IMPORTED_MODULE_0__["ARRAY_TYPE"](2);
   out[0] = x;
   out[1] = y;
   return out;
 }
+
 /**
  * Copy the values from one vec2 to another
  *
@@ -7314,12 +7509,12 @@ function fromValues(x, y) {
  * @param {ReadonlyVec2} a the source vector
  * @returns {vec2} out
  */
-
 function copy(out, a) {
   out[0] = a[0];
   out[1] = a[1];
   return out;
 }
+
 /**
  * Set the components of a vec2 to the given values
  *
@@ -7328,12 +7523,12 @@ function copy(out, a) {
  * @param {Number} y Y component
  * @returns {vec2} out
  */
-
 function set(out, x, y) {
   out[0] = x;
   out[1] = y;
   return out;
 }
+
 /**
  * Adds two vec2's
  *
@@ -7342,12 +7537,12 @@ function set(out, x, y) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function add(out, a, b) {
   out[0] = a[0] + b[0];
   out[1] = a[1] + b[1];
   return out;
 }
+
 /**
  * Subtracts vector b from vector a
  *
@@ -7356,12 +7551,12 @@ function add(out, a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function subtract(out, a, b) {
   out[0] = a[0] - b[0];
   out[1] = a[1] - b[1];
   return out;
 }
+
 /**
  * Multiplies two vec2's
  *
@@ -7370,12 +7565,12 @@ function subtract(out, a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function multiply(out, a, b) {
   out[0] = a[0] * b[0];
   out[1] = a[1] * b[1];
   return out;
 }
+
 /**
  * Divides two vec2's
  *
@@ -7384,12 +7579,12 @@ function multiply(out, a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function divide(out, a, b) {
   out[0] = a[0] / b[0];
   out[1] = a[1] / b[1];
   return out;
 }
+
 /**
  * Math.ceil the components of a vec2
  *
@@ -7397,12 +7592,12 @@ function divide(out, a, b) {
  * @param {ReadonlyVec2} a vector to ceil
  * @returns {vec2} out
  */
-
 function ceil(out, a) {
   out[0] = Math.ceil(a[0]);
   out[1] = Math.ceil(a[1]);
   return out;
 }
+
 /**
  * Math.floor the components of a vec2
  *
@@ -7410,12 +7605,12 @@ function ceil(out, a) {
  * @param {ReadonlyVec2} a vector to floor
  * @returns {vec2} out
  */
-
 function floor(out, a) {
   out[0] = Math.floor(a[0]);
   out[1] = Math.floor(a[1]);
   return out;
 }
+
 /**
  * Returns the minimum of two vec2's
  *
@@ -7424,12 +7619,12 @@ function floor(out, a) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function min(out, a, b) {
   out[0] = Math.min(a[0], b[0]);
   out[1] = Math.min(a[1], b[1]);
   return out;
 }
+
 /**
  * Returns the maximum of two vec2's
  *
@@ -7438,25 +7633,25 @@ function min(out, a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec2} out
  */
-
 function max(out, a, b) {
   out[0] = Math.max(a[0], b[0]);
   out[1] = Math.max(a[1], b[1]);
   return out;
 }
+
 /**
- * Math.round the components of a vec2
+ * symmetric round the components of a vec2
  *
  * @param {vec2} out the receiving vector
  * @param {ReadonlyVec2} a vector to round
  * @returns {vec2} out
  */
-
 function round(out, a) {
-  out[0] = Math.round(a[0]);
-  out[1] = Math.round(a[1]);
+  out[0] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[0]);
+  out[1] = _common_js__WEBPACK_IMPORTED_MODULE_0__["round"](a[1]);
   return out;
 }
+
 /**
  * Scales a vec2 by a scalar number
  *
@@ -7465,12 +7660,12 @@ function round(out, a) {
  * @param {Number} b amount to scale the vector by
  * @returns {vec2} out
  */
-
 function scale(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
   return out;
 }
+
 /**
  * Adds two vec2's after scaling the second operand by a scalar value
  *
@@ -7480,12 +7675,12 @@ function scale(out, a, b) {
  * @param {Number} scale the amount to scale b by before adding
  * @returns {vec2} out
  */
-
 function scaleAndAdd(out, a, b, scale) {
   out[0] = a[0] + b[0] * scale;
   out[1] = a[1] + b[1] * scale;
   return out;
 }
+
 /**
  * Calculates the euclidian distance between two vec2's
  *
@@ -7493,12 +7688,12 @@ function scaleAndAdd(out, a, b, scale) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {Number} distance between a and b
  */
-
 function distance(a, b) {
   var x = b[0] - a[0],
-      y = b[1] - a[1];
-  return Math.hypot(x, y);
+    y = b[1] - a[1];
+  return Math.sqrt(x * x + y * y);
 }
+
 /**
  * Calculates the squared euclidian distance between two vec2's
  *
@@ -7506,36 +7701,36 @@ function distance(a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {Number} squared distance between a and b
  */
-
 function squaredDistance(a, b) {
   var x = b[0] - a[0],
-      y = b[1] - a[1];
+    y = b[1] - a[1];
   return x * x + y * y;
 }
+
 /**
  * Calculates the length of a vec2
  *
  * @param {ReadonlyVec2} a vector to calculate length of
  * @returns {Number} length of a
  */
-
 function length(a) {
   var x = a[0],
-      y = a[1];
-  return Math.hypot(x, y);
+    y = a[1];
+  return Math.sqrt(x * x + y * y);
 }
+
 /**
  * Calculates the squared length of a vec2
  *
  * @param {ReadonlyVec2} a vector to calculate squared length of
  * @returns {Number} squared length of a
  */
-
 function squaredLength(a) {
   var x = a[0],
-      y = a[1];
+    y = a[1];
   return x * x + y * y;
 }
+
 /**
  * Negates the components of a vec2
  *
@@ -7543,12 +7738,12 @@ function squaredLength(a) {
  * @param {ReadonlyVec2} a vector to negate
  * @returns {vec2} out
  */
-
 function negate(out, a) {
   out[0] = -a[0];
   out[1] = -a[1];
   return out;
 }
+
 /**
  * Returns the inverse of the components of a vec2
  *
@@ -7556,12 +7751,12 @@ function negate(out, a) {
  * @param {ReadonlyVec2} a vector to invert
  * @returns {vec2} out
  */
-
 function inverse(out, a) {
   out[0] = 1.0 / a[0];
   out[1] = 1.0 / a[1];
   return out;
 }
+
 /**
  * Normalize a vec2
  *
@@ -7569,21 +7764,19 @@ function inverse(out, a) {
  * @param {ReadonlyVec2} a vector to normalize
  * @returns {vec2} out
  */
-
 function normalize(out, a) {
   var x = a[0],
-      y = a[1];
+    y = a[1];
   var len = x * x + y * y;
-
   if (len > 0) {
     //TODO: evaluate use of glm_invsqrt here?
     len = 1 / Math.sqrt(len);
   }
-
   out[0] = a[0] * len;
   out[1] = a[1] * len;
   return out;
 }
+
 /**
  * Calculates the dot product of two vec2's
  *
@@ -7591,10 +7784,10 @@ function normalize(out, a) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {Number} dot product of a and b
  */
-
 function dot(a, b) {
   return a[0] * b[0] + a[1] * b[1];
 }
+
 /**
  * Computes the cross product of two vec2's
  * Note that the cross product must by definition produce a 3D vector
@@ -7604,13 +7797,13 @@ function dot(a, b) {
  * @param {ReadonlyVec2} b the second operand
  * @returns {vec3} out
  */
-
 function cross(out, a, b) {
   var z = a[0] * b[1] - a[1] * b[0];
   out[0] = out[1] = 0;
   out[2] = z;
   return out;
 }
+
 /**
  * Performs a linear interpolation between two vec2's
  *
@@ -7620,29 +7813,29 @@ function cross(out, a, b) {
  * @param {Number} t interpolation amount, in the range [0-1], between the two inputs
  * @returns {vec2} out
  */
-
 function lerp(out, a, b, t) {
   var ax = a[0],
-      ay = a[1];
+    ay = a[1];
   out[0] = ax + t * (b[0] - ax);
   out[1] = ay + t * (b[1] - ay);
   return out;
 }
+
 /**
  * Generates a random vector with the given scale
  *
  * @param {vec2} out the receiving vector
- * @param {Number} [scale] Length of the resulting vector. If ommitted, a unit vector will be returned
+ * @param {Number} [scale] Length of the resulting vector. If omitted, a unit vector will be returned
  * @returns {vec2} out
  */
-
 function random(out, scale) {
-  scale = scale || 1.0;
+  scale = scale === undefined ? 1.0 : scale;
   var r = _common_js__WEBPACK_IMPORTED_MODULE_0__["RANDOM"]() * 2.0 * Math.PI;
   out[0] = Math.cos(r) * scale;
   out[1] = Math.sin(r) * scale;
   return out;
 }
+
 /**
  * Transforms the vec2 with a mat2
  *
@@ -7651,14 +7844,14 @@ function random(out, scale) {
  * @param {ReadonlyMat2} m matrix to transform with
  * @returns {vec2} out
  */
-
 function transformMat2(out, a, m) {
   var x = a[0],
-      y = a[1];
+    y = a[1];
   out[0] = m[0] * x + m[2] * y;
   out[1] = m[1] * x + m[3] * y;
   return out;
 }
+
 /**
  * Transforms the vec2 with a mat2d
  *
@@ -7667,14 +7860,14 @@ function transformMat2(out, a, m) {
  * @param {ReadonlyMat2d} m matrix to transform with
  * @returns {vec2} out
  */
-
 function transformMat2d(out, a, m) {
   var x = a[0],
-      y = a[1];
+    y = a[1];
   out[0] = m[0] * x + m[2] * y + m[4];
   out[1] = m[1] * x + m[3] * y + m[5];
   return out;
 }
+
 /**
  * Transforms the vec2 with a mat3
  * 3rd vector component is implicitly '1'
@@ -7684,14 +7877,14 @@ function transformMat2d(out, a, m) {
  * @param {ReadonlyMat3} m matrix to transform with
  * @returns {vec2} out
  */
-
 function transformMat3(out, a, m) {
   var x = a[0],
-      y = a[1];
+    y = a[1];
   out[0] = m[0] * x + m[3] * y + m[6];
   out[1] = m[1] * x + m[4] * y + m[7];
   return out;
 }
+
 /**
  * Transforms the vec2 with a mat4
  * 3rd vector component is implicitly '0'
@@ -7702,7 +7895,6 @@ function transformMat3(out, a, m) {
  * @param {ReadonlyMat4} m matrix to transform with
  * @returns {vec2} out
  */
-
 function transformMat4(out, a, m) {
   var x = a[0];
   var y = a[1];
@@ -7710,6 +7902,7 @@ function transformMat4(out, a, m) {
   out[1] = m[1] * x + m[5] * y + m[13];
   return out;
 }
+
 /**
  * Rotate a 2D vector
  * @param {vec2} out The receiving vec2
@@ -7718,59 +7911,70 @@ function transformMat4(out, a, m) {
  * @param {Number} rad The angle of rotation in radians
  * @returns {vec2} out
  */
-
 function rotate(out, a, b, rad) {
   //Translate point to the origin
   var p0 = a[0] - b[0],
-      p1 = a[1] - b[1],
-      sinC = Math.sin(rad),
-      cosC = Math.cos(rad); //perform rotation and translate to correct position
+    p1 = a[1] - b[1],
+    sinC = Math.sin(rad),
+    cosC = Math.cos(rad);
 
+  //perform rotation and translate to correct position
   out[0] = p0 * cosC - p1 * sinC + b[0];
   out[1] = p0 * sinC + p1 * cosC + b[1];
   return out;
 }
+
 /**
- * Get the angle between two 2D vectors
+ * Get the smallest angle between two 2D vectors
  * @param {ReadonlyVec2} a The first operand
  * @param {ReadonlyVec2} b The second operand
  * @returns {Number} The angle in radians
  */
-
 function angle(a, b) {
-  var x1 = a[0],
-      y1 = a[1],
-      x2 = b[0],
-      y2 = b[1],
-      // mag is the product of the magnitudes of a and b
-  mag = Math.sqrt(x1 * x1 + y1 * y1) * Math.sqrt(x2 * x2 + y2 * y2),
-      // mag &&.. short circuits if mag == 0
-  cosine = mag && (x1 * x2 + y1 * y2) / mag; // Math.min(Math.max(cosine, -1), 1) clamps the cosine between -1 and 1
-
-  return Math.acos(Math.min(Math.max(cosine, -1), 1));
+  var ax = a[0],
+    ay = a[1],
+    bx = b[0],
+    by = b[1];
+  return Math.abs(Math.atan2(ay * bx - ax * by, ax * bx + ay * by));
 }
+
+/**
+ * Get the signed angle in the interval [-pi,pi] between two 2D vectors (positive if `a` is to the right of `b`)
+ * 
+ * @param {ReadonlyVec2} a The first vector
+ * @param {ReadonlyVec2} b The second vector
+ * @returns {number} The signed angle in radians
+ */
+function signedAngle(a, b) {
+  var ax = a[0],
+    ay = a[1],
+    bx = b[0],
+    by = b[1];
+  return Math.atan2(ax * by - ay * bx, ax * bx + ay * by);
+}
+
 /**
  * Set the components of a vec2 to zero
  *
  * @param {vec2} out the receiving vector
  * @returns {vec2} out
  */
-
 function zero(out) {
   out[0] = 0.0;
   out[1] = 0.0;
   return out;
 }
+
 /**
  * Returns a string representation of a vector
  *
  * @param {ReadonlyVec2} a vector to represent as a string
  * @returns {String} string representation of the vector
  */
-
 function str(a) {
   return "vec2(" + a[0] + ", " + a[1] + ")";
 }
+
 /**
  * Returns whether or not the vectors exactly have the same elements in the same position (when compared with ===)
  *
@@ -7778,10 +7982,10 @@ function str(a) {
  * @param {ReadonlyVec2} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function exactEquals(a, b) {
   return a[0] === b[0] && a[1] === b[1];
 }
+
 /**
  * Returns whether or not the vectors have approximately the same elements in the same position.
  *
@@ -7789,56 +7993,56 @@ function exactEquals(a, b) {
  * @param {ReadonlyVec2} b The second vector.
  * @returns {Boolean} True if the vectors are equal, false otherwise.
  */
-
 function equals(a, b) {
   var a0 = a[0],
-      a1 = a[1];
+    a1 = a[1];
   var b0 = b[0],
-      b1 = b[1];
+    b1 = b[1];
   return Math.abs(a0 - b0) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a0), Math.abs(b0)) && Math.abs(a1 - b1) <= _common_js__WEBPACK_IMPORTED_MODULE_0__["EPSILON"] * Math.max(1.0, Math.abs(a1), Math.abs(b1));
 }
+
 /**
  * Alias for {@link vec2.length}
  * @function
  */
-
 var len = length;
+
 /**
  * Alias for {@link vec2.subtract}
  * @function
  */
-
 var sub = subtract;
+
 /**
  * Alias for {@link vec2.multiply}
  * @function
  */
-
 var mul = multiply;
+
 /**
  * Alias for {@link vec2.divide}
  * @function
  */
-
 var div = divide;
+
 /**
  * Alias for {@link vec2.distance}
  * @function
  */
-
 var dist = distance;
+
 /**
  * Alias for {@link vec2.squaredDistance}
  * @function
  */
-
 var sqrDist = squaredDistance;
+
 /**
  * Alias for {@link vec2.squaredLength}
  * @function
  */
-
 var sqrLen = squaredLength;
+
 /**
  * Perform some operation over an array of vec2s.
  *
@@ -7851,26 +8055,21 @@ var sqrLen = squaredLength;
  * @returns {Array} a
  * @function
  */
-
 var forEach = function () {
   var vec = create();
   return function (a, stride, offset, count, fn, arg) {
     var i, l;
-
     if (!stride) {
       stride = 2;
     }
-
     if (!offset) {
       offset = 0;
     }
-
     if (count) {
       l = Math.min(count * stride + offset, a.length);
     } else {
       l = a.length;
     }
-
     for (i = offset; i < l; i += stride) {
       vec[0] = a[i];
       vec[1] = a[i + 1];
@@ -7878,7 +8077,6 @@ var forEach = function () {
       a[i] = vec[0];
       a[i + 1] = vec[1];
     }
-
     return a;
   };
 }();
@@ -7892,10 +8090,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _renderer__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(13);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Renderer", function() { return _renderer__WEBPACK_IMPORTED_MODULE_0__["default"]; });
 
-/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(40);
+/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(35);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Figure2D", function() { return _figure2d__WEBPACK_IMPORTED_MODULE_1__["default"]; });
 
-/* harmony import */ var _mesh2d__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(56);
+/* harmony import */ var _mesh2d__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(51);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Mesh2D", function() { return _mesh2d__WEBPACK_IMPORTED_MODULE_2__["default"]; });
 
 /* harmony import */ var _mesh_cloud__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(29);
@@ -7920,7 +8118,6 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
-
 /***/ }),
 /* 13 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
@@ -7933,14 +8130,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _canvas_renderer__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(20);
 /* harmony import */ var _utils_compress__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(27);
 /* harmony import */ var _utils_canvas__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(25);
-/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(40);
-/* harmony import */ var _mesh2d__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(56);
+/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(35);
+/* harmony import */ var _mesh2d__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(51);
 /* harmony import */ var _mesh_cloud__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(29);
-/* harmony import */ var _utils_transform__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(59);
+/* harmony import */ var _utils_transform__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(54);
 /* harmony import */ var _utils_env__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(21);
-/* harmony import */ var _utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(63);
+/* harmony import */ var _utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(58);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -7980,34 +8176,23 @@ void main() {
   gl_FragColor = texture2D(u_texSampler, vTextureCoord.xy);
 }
 `;
-
 const _glRenderer = Symbol('glRenderer');
-
 const _canvasRenderer = Symbol('canvasRenderer');
-
 const _options = Symbol('options');
-
 const _globalTransform = Symbol('globalTransform');
-
 const _applyGlobalTransform = Symbol('applyGlobalTransform');
-
 const _canvas = Symbol('canvas');
-
 function draw(renderer) {
   const gl = renderer.gl;
   const fbo = renderer.fbo;
-
   if (fbo) {
     gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
   }
-
   renderer._draw();
-
   if (fbo) {
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
   }
 }
-
 function drawFilterContext(renderer, filterContext, width, height) {
   const filterTexture = renderer.createTexture(filterContext.canvas);
   const contours = [[[0, 0], [width, 0], [width, height], [0, height], [0, 0]]];
@@ -8022,11 +8207,9 @@ function drawFilterContext(renderer, filterContext, width, height) {
   filterContext.clearRect(0, 0, width, height);
   delete filterContext._filter;
 }
-
 class Renderer {
   constructor(canvas, opts = {}) {
     let contextType = opts.contextType;
-
     if (!contextType) {
       if (typeof WebGL2RenderingContext === 'function') {
         contextType = 'webgl2';
@@ -8036,7 +8219,6 @@ class Renderer {
         contextType = '2d';
       }
     }
-
     if (!canvas.getContext) {
       // 小程序
       const context = canvas;
@@ -8044,81 +8226,64 @@ class Renderer {
         getContext() {
           return context;
         },
-
         width: opts.width,
         height: opts.height
       };
       context.canvas = canvas;
       contextType = '2d';
     }
-
     this[_canvas] = canvas;
-
     if (contextType !== 'webgl' && contextType !== 'webgl2' && contextType !== '2d') {
       throw new Error(`Unknown context type ${contextType}`);
     }
-
     opts.contextType = contextType;
     this[_options] = Object.assign({}, defaultOpts, opts);
-
     if (contextType === 'webgl' || contextType === 'webgl2') {
       if (contextType === 'webgl2') this[_options].webgl2 = true;
       const renderer = new gl_renderer__WEBPACK_IMPORTED_MODULE_0__["default"](canvas, this[_options]);
-
       if (contextType === 'webgl2' && !renderer.isWebGL2) {
         // webgl2 may disabled by browser settings
         opts.contextType = 'webgl';
       }
-
       Object(_utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__["createShaders"])(renderer);
       Object(_utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__["applyShader"])(renderer);
       Object(_utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__["createCloudShaders"])(renderer);
-      const gl = renderer.gl; // gl.clearColor(1.0, 1.0, 1.0, 1.0);
+      const gl = renderer.gl;
+      // gl.clearColor(1.0, 1.0, 1.0, 1.0);
       // gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE);
-
       gl.clearColor(0.0, 0.0, 0.0, 0.0);
       gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       this[_glRenderer] = renderer;
     } else {
       this[_canvasRenderer] = new _canvas_renderer__WEBPACK_IMPORTED_MODULE_2__["default"](canvas, this[_options]);
     }
-
     this[_globalTransform] = [1, 0, 0, 0, 1, 0, 0, 0, 1];
     this.updateResolution();
   }
-
   get canvas() {
     return this[_canvas];
   }
-
   get canvasRenderer() {
     return this[_canvasRenderer];
   }
-
   get glRenderer() {
     return this[_glRenderer];
   }
-
   get isWebGL2() {
     return this[_glRenderer] && this[_glRenderer].isWebGL2;
   }
-
   get options() {
     return this[_options];
   }
-
   get globalTransformMatrix() {
     const m = this[_globalTransform];
     return [m[0], m[1], m[3], m[4], m[6], m[7]];
   }
-
   get viewMatrix() {
     return this[_globalTransform];
   }
-
   [_applyGlobalTransform]() {
     const renderer = this[_glRenderer] || this[_canvasRenderer];
-
     if (this[_glRenderer]) {
       const {
         width,
@@ -8129,31 +8294,29 @@ class Renderer {
       renderer.uniforms.u_resolution = [width, height];
     }
   }
-
   updateResolution() {
     const {
       width,
       height
     } = this.canvas;
-    const m1 = [// translation
+    const m1 = [
+    // translation
     1, 0, 0, 0, 1, 0, -width / 2, -height / 2, 1];
-    const m2 = [// scale
+    const m2 = [
+    // scale
     2 / width, 0, 0, 0, -2 / height, 0, 0, 0, 1];
     const m3 = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].multiply(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m2, m1);
     this.projectionMatrix = m3;
-
     if (this[_glRenderer]) {
       this[_glRenderer].gl.viewport(0, 0, width, height);
     }
   }
-
   createTexture(img, opts) {
     const renderer = this[_glRenderer] || this[_canvasRenderer];
     return renderer.createTexture(img, opts);
   }
+
   /* async */
-
-
   loadTexture(textureURL, {
     useImageBitmap = false
   } = {}) {
@@ -8162,7 +8325,6 @@ class Renderer {
       useImageBitmap
     });
   }
-
   createText(text, {
     font = '16px arial',
     fillColor = null,
@@ -8181,7 +8343,6 @@ class Renderer {
         rect: img.rect
       };
     }
-
     return {
       _img: {
         font,
@@ -8192,7 +8353,6 @@ class Renderer {
       }
     };
   }
-
   createProgram({
     vertex,
     fragment,
@@ -8200,14 +8360,11 @@ class Renderer {
   } = {}) {
     if (this[_glRenderer]) {
       const program = this[_glRenderer].compileSync(fragment, vertex);
-
       program._attribOpts = options;
       return program;
     }
-
     throw new Error('Context 2D cannot create webgl program.');
   }
-
   createPassProgram({
     vertex = defaultPassVertex,
     fragment = defaultPassFragment,
@@ -8219,21 +8376,17 @@ class Renderer {
       options
     });
   }
-
   useProgram(program, attributeOptions = {}) {
     if (this[_glRenderer]) {
       const attrOpts = Object.assign({}, program._attribOpts, attributeOptions);
       return this[_glRenderer].useProgram(program, attrOpts);
     }
-
     throw new Error('Context 2D cannot use webgl program.');
   }
-
   deleteTexture(texture) {
     const renderer = this[_glRenderer] || this[_canvasRenderer];
     return renderer.deleteTexture(texture);
   }
-
   clear(...rect) {
     if (this[_glRenderer]) {
       const gl = this[_glRenderer].gl;
@@ -8242,19 +8395,16 @@ class Renderer {
       this[_canvasRenderer].clear(...rect);
     }
   }
-
   drawMeshCloud(cloud, {
     clear = false,
     program: drawProgram = null
   } = {}) {
-    const renderer = this[_glRenderer] || this[_canvasRenderer]; // if(!this.isWebGL2) throw new Error('Only webgl2 context support drawMeshCloud.');
-
+    const renderer = this[_glRenderer] || this[_canvasRenderer];
+    // if(!this.isWebGL2) throw new Error('Only webgl2 context support drawMeshCloud.');
     const program = drawProgram || cloud.program;
-
     if (this[_glRenderer]) {
       const gl = renderer.gl;
       if (clear) gl.clear(gl.COLOR_BUFFER_BIT);
-
       if (!program) {
         const mesh = cloud.mesh.meshData;
         const hasTexture = !!mesh.uniforms.u_texSampler;
@@ -8291,9 +8441,7 @@ class Renderer {
           }
         });
       }
-
       this[_applyGlobalTransform]();
-
       renderer.setMeshData([cloud.meshData]);
       if (cloud.beforeRender) cloud.beforeRender(gl, cloud);
       draw(renderer);
@@ -8306,14 +8454,12 @@ class Renderer {
       });
     }
   }
-
   drawMeshes(meshes, {
     clear = false,
     program: drawProgram = null
   } = {}) {
     // eslint-disable-line complexity
     const renderer = this[_glRenderer] || this[_canvasRenderer];
-
     if (this[_glRenderer]) {
       const oldFBO = renderer.fbo;
       const meshData = Object(_utils_compress__WEBPACK_IMPORTED_MODULE_3__["default"])(this, meshes, drawProgram == null);
@@ -8321,24 +8467,22 @@ class Renderer {
       if (clear) gl.clear(gl.COLOR_BUFFER_BIT);
       const hasGlobalTransform = !Object(_utils_transform__WEBPACK_IMPORTED_MODULE_8__["isUnitTransform"])(this.globalTransformMatrix);
       this._drawCalls = 0;
-
       for (const mesh of meshData) {
         // eslint-disable-line no-restricted-syntax
         this._drawCalls++;
         const program = drawProgram || mesh.program;
-
         if (mesh instanceof _mesh_cloud__WEBPACK_IMPORTED_MODULE_7__["default"]) {
           this.drawMeshCloud(mesh, {
             clear,
             program
-          }); // continue; // eslint-disable-line no-continue
+          });
+          // continue; // eslint-disable-line no-continue
         } else {
           const {
             width,
             height
           } = this.canvas;
           if (mesh.beforeRender) mesh.beforeRender(gl, mesh);
-
           if (mesh.pass.length) {
             if (!this.fbo || this.fbo.width !== width || this.fbo.height !== height) {
               this.fbo = {
@@ -8346,65 +8490,52 @@ class Renderer {
                 height,
                 target: renderer.createFBO(),
                 buffer: renderer.createFBO(),
-
                 swap() {
                   [this.target, this.buffer] = [this.buffer, this.target];
                 }
-
               };
             }
-
             renderer.bindFBO(this.fbo.target);
           }
-
           if (!program && mesh.filterCanvas) {
             // 有一些滤镜用shader不好实现：blur、drop-shadow、url
             Object(_utils_shader_creator__WEBPACK_IMPORTED_MODULE_10__["applyShader"])(renderer, {
               hasTexture: true
             });
             let filterContext = this.filterContext;
-
             if (!filterContext) {
               const canvas = _utils_env__WEBPACK_IMPORTED_MODULE_9__["default"].createCanvas(width, height);
               filterContext = canvas.getContext('2d');
               this.filterContext = filterContext;
             }
-
             const originalMesh = meshes[mesh.packIndex];
             const currentFilter = originalMesh.filter;
             const nextMesh = meshes[mesh.packIndex + 1];
             const previousMesh = meshes[mesh.packIndex - 1];
-
             if ((!previousMesh || !previousMesh.filterCanvas || previousMesh.filter !== currentFilter) && (!nextMesh || !nextMesh.filterCanvas || nextMesh.filter !== currentFilter)) {
               if (hasGlobalTransform) {
-                filterContext.save(); // filterContext.transform(...this.globalTransformMatrix);
-
+                filterContext.save();
+                // filterContext.transform(...this.globalTransformMatrix);
                 Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_4__["drawMesh2D"])(originalMesh, filterContext, false);
                 filterContext.restore();
                 Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_4__["applyFilter"])(filterContext, currentFilter);
               } else {
                 Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_4__["drawMesh2D"])(originalMesh, filterContext, true);
               }
-
               this[_applyGlobalTransform]();
-
               drawFilterContext(renderer, filterContext, width, height);
             } else {
               if (hasGlobalTransform) {
-                filterContext.save(); // filterContext.transform(...this.globalTransformMatrix);
+                filterContext.save();
+                // filterContext.transform(...this.globalTransformMatrix);
               }
-
               Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_4__["drawMesh2D"])(originalMesh, filterContext, false);
-
               if (hasGlobalTransform) {
                 filterContext.restore();
               }
-
               if (!nextMesh || !nextMesh.filterCanvas || originalMesh.filter !== nextMesh.filter) {
                 Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_4__["applyFilter"])(filterContext, currentFilter);
-
                 this[_applyGlobalTransform]();
-
                 drawFilterContext(renderer, filterContext, width, height);
               }
             }
@@ -8428,17 +8559,13 @@ class Renderer {
                 }
               });
             }
-
             if (mesh.filterCanvas) {
               console.warn('User program ignored some filter effects.');
             }
-
             this[_applyGlobalTransform]();
-
             renderer.setMeshData([mesh]);
             draw(renderer);
           }
-
           if (mesh.pass.length) {
             const len = mesh.pass.length;
             mesh.pass.forEach((pass, idx) => {
@@ -8457,7 +8584,6 @@ class Renderer {
               draw(renderer);
             });
           }
-
           if (mesh.afterRender) mesh.afterRender(gl, mesh);
         }
       }
@@ -8468,21 +8594,16 @@ class Renderer {
       });
     }
   }
-
   drawImage(image, ...args) {
     const argLength = args.length;
-
     if (argLength < 2) {
       throw new TypeError(`Failed to execute 'drawImage' on 'Renderer': 3 arguments required, but only ${args.length + 1} present.`);
     }
-
     if (argLength !== 2 && argLength !== 4 && argLength !== 8) {
       throw new TypeError(`Failed to execute 'drawImage' on 'Renderer': Valid arities are: [3, 5, 9], but ${args.length + 1} arguments provided.`);
     }
-
     let rect = null;
     let srcRect = null;
-
     if (argLength === 2) {
       // drawImage(image, dx, dy)
       rect = [args[0], args[1], image.width, image.height];
@@ -8494,7 +8615,6 @@ class Renderer {
       srcRect = args.slice(0, 4);
       rect = args.slice(4);
     }
-
     const texture = this.createTexture(image);
     const {
       width,
@@ -8513,24 +8633,20 @@ class Renderer {
     this.drawMeshes([mesh]);
     this.deleteTexture(texture);
   }
-
   setGlobalTransform(...m) {
     this[_globalTransform] = [m[0], m[1], 0, m[2], m[3], 0, m[4], m[5], 1];
     return this;
   }
-
   globalTransform(...m) {
     const transform = this[_globalTransform];
     this[_globalTransform] = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].multiply(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), transform, m);
     return this;
   }
-
   globalTranslate(x, y) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [x, y]);
     return this.globalTransform(...m);
   }
-
   globalRotate(rad, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -8538,7 +8654,6 @@ class Renderer {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.globalTransform(...m);
   }
-
   globalScale(x, y = x, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -8546,7 +8661,6 @@ class Renderer {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.globalTransform(...m);
   }
-
   globalSkew(x, y = x, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -8554,7 +8668,6 @@ class Renderer {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].translate(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.globalTransform(...m);
   }
-
   transformPoint(x, y, matrix) {
     let m = this.globalTransformMatrix;
     if (matrix) m = gl_matrix__WEBPACK_IMPORTED_MODULE_1__["mat3"].multiply(Array.of(0, 0, 0, 0, 0, 0, 0, 0, 0), m, matrix);
@@ -8562,7 +8675,6 @@ class Renderer {
     const newY = x * m[1] + y * m[3] + m[5];
     return [newX, newY];
   }
-
 }
 
 /***/ }),
@@ -8573,7 +8685,6 @@ class Renderer {
 __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _renderer__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(15);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 /* harmony default export */ __webpack_exports__["default"] = (_renderer__WEBPACK_IMPORTED_MODULE_0__["default"]);
 
@@ -8588,27 +8699,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _default_vert_glsl__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(17);
 /* harmony import */ var _default_frag_glsl__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(18);
 /* harmony import */ var _default_feeback_vert_glsl__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(19);
+var _Renderer;
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
 const GLSL_LIBS = {};
-
 function mapTextureCoordinate(positions, size = 3) {
   const texVertexData = [];
   const len = positions.length;
-
   for (let i = 0; i < len; i++) {
     if (i % size < 2) texVertexData.push(0.5 * (positions[i] + 1));
   }
-
   return texVertexData;
 }
-
 function clearBuffers(gl, program) {
   const buffers = program._buffers;
   Object.values(buffers).forEach(buffer => {
@@ -8616,19 +8724,15 @@ function clearBuffers(gl, program) {
   });
   program._buffers = {};
 }
-
 function bindTexture(gl, texture, i) {
   gl.activeTexture(gl.TEXTURE0 + i);
-
   if (Array.isArray(texture._img)) {
     gl.bindTexture(gl.TEXTURE_CUBE_MAP, texture);
   } else {
     gl.bindTexture(gl.TEXTURE_2D, texture);
   }
-
   return texture;
 }
-
 const uniformTypeMap = {
   int: '1i',
   ivec2: '2i',
@@ -8654,64 +8758,53 @@ class Renderer {
   static addLibs(libs = {}) {
     Object.assign(GLSL_LIBS, libs);
   }
-
   static FLOAT(points, buffer) {
     return Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["pointsToBuffer"])(points, Float32Array, buffer);
   }
-
   static UNSIGNED_BYTE(points, buffer) {
     return Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["pointsToBuffer"])(points, Uint8Array, buffer);
   }
-
   static UNSIGNED_SHORT(points, buffer) {
     return Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["pointsToBuffer"])(points, Uint16Array, buffer);
   }
-
   static BYTE(points, buffer) {
     return Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["pointsToBuffer"])(points, Int8Array, buffer);
   }
-
   static SHORT(points, buffer) {
     return Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["pointsToBuffer"])(points, Int16Array, buffer);
   }
-
   constructor(canvas, opts = {}) {
     this.options = Object.assign({}, Renderer.defaultOptions, opts);
     this.canvas = canvas;
     let gl;
-
     if (this.options.webgl2) {
       gl = canvas.getContext('webgl2', this.options);
     }
-
     if (gl == null) {
       gl = Object(_helpers__WEBPACK_IMPORTED_MODULE_0__["setupWebGL"])(canvas, this.options);
       this.aia_ext = gl.getExtension('ANGLE_instanced_arrays');
     }
-
     this.gl = gl;
-    gl.viewport(0, 0, canvas.width, canvas.height); // gl.clearColor(1.0, 1.0, 1.0, 1.0);
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    // gl.clearColor(1.0, 1.0, 1.0, 1.0);
     // gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-
     gl.clearColor(0.0, 0.0, 0.0, 0.0);
     gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     this.programs = [];
     this._events = {};
   }
-
   get program() {
     const gl = this.gl;
     return gl.getParameter(gl.CURRENT_PROGRAM);
-  } // WebGLRenderingContext.uniform[1234][fi][v]()
+  }
+
+  // WebGLRenderingContext.uniform[1234][fi][v]()
   // WebGLRenderingContext.uniformMatrix[234]fv()
-
-
   _declareUniform(program, name, type = '1f') {
     const gl = this.gl;
     const uniform = gl.getUniformLocation(program, name);
     let value;
     const that = this;
-
     if (/^sampler/.test(type)) {
       const samplerMap = program._samplerMap;
       const textures = program._bindTextures;
@@ -8719,22 +8812,18 @@ class Renderer {
         get() {
           return value;
         },
-
         set(v) {
           value = v;
           const idx = samplerMap[name] != null ? samplerMap[name] : textures.length;
           textures[idx] = v;
           bindTexture(gl, v, idx);
-
           if (!samplerMap[name]) {
             samplerMap[name] = idx;
             gl.uniform1i(uniform, idx);
-          } // gl.bindTexture(gl.TEXTURE_2D, null);
-
-
+          }
+          // gl.bindTexture(gl.TEXTURE_2D, null);
           if (that.options.autoUpdate) that.update();
         },
-
         configurable: false,
         enumerable: true
       });
@@ -8746,24 +8835,19 @@ class Renderer {
         get() {
           return value;
         },
-
         set(v) {
           value = v;
-
           if (typeof v === 'number') {
             v = [v];
           }
-
           if (isMatrix) setUniform(uniform, false, v);else if (isTypeV) setUniform(uniform, v);else setUniform(uniform, ...v);
           if (that.options.autoUpdate) that.update();
         },
-
         configurable: false,
         enumerable: true
       });
     }
   }
-
   _draw() {
     const program = this.program;
     program.meshData.forEach((meshData, meshIndex) => {
@@ -8779,22 +8863,17 @@ class Renderer {
       } = meshData;
       const gl = this.gl;
       let mode = meshData.mode != null ? meshData.mode : gl.TRIANGLES;
-
       if (typeof mode === 'string') {
         mode = gl[mode];
       }
-
       if (enableBlend) gl.enable(gl.BLEND);else gl.disable(gl.BLEND);
       gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers.verticesBuffer);
       gl.bufferData(gl.ARRAY_BUFFER, positions, gl.STATIC_DRAW);
-
       if (cells) {
         gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, program._buffers.cellsBuffer);
         gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, cells, gl.STATIC_DRAW);
       }
-
       const locations = [];
-
       if (attributes) {
         Object.values(attributes).forEach(({
           name,
@@ -8803,14 +8882,11 @@ class Renderer {
         }) => {
           gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers[name]);
           gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
-
           if (divisor != null) {
             const location = gl.getAttribLocation(program, name);
-
             if (location >= 0) {
               gl.enableVertexAttribArray(location);
               locations.push(location);
-
               if (gl.vertexAttribDivisor) {
                 gl.vertexAttribDivisor(location, divisor);
               } else if (this.aia_ext) {
@@ -8820,26 +8896,21 @@ class Renderer {
           }
         });
       }
-
       if (uniforms) {
         Object.entries(uniforms).forEach(([key, value]) => {
           this.uniforms[key] = value;
         });
       }
-
       let count;
-
       if (!cells) {
         const dimension = program._dimension;
         count = positions.length / dimension;
       }
-
       if (program._enableTextures && program._buffers.texCoordBuffer) {
         const texVertexData = textureCoord || mapTextureCoordinate(positions, program._dimension);
         gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers.texCoordBuffer);
         gl.bufferData(gl.ARRAY_BUFFER, Renderer.FLOAT(texVertexData), gl.STATIC_DRAW);
       }
-
       if (instanceCount != null) {
         if (cells) {
           if (gl.drawElementsInstanced) {
@@ -8852,7 +8923,6 @@ class Renderer {
         } else {
           this.aia_ext.drawArraysInstancedANGLE(mode, 0, count, instanceCount);
         }
-
         locations.forEach(location => {
           if (gl.vertexAttribDivisor) {
             gl.vertexAttribDivisor(location, null);
@@ -8867,48 +8937,37 @@ class Renderer {
       }
     });
   }
-
   get isWebGL2() {
     return typeof WebGL2RenderingContext !== 'undefined' && this.gl instanceof WebGL2RenderingContext;
   }
-
   get enableTextures() {
     return this.program && this.program._enableTextures;
   }
-
   get uniforms() {
     const program = this.program;
-
     if (!program || !program.uniforms) {
       throw Error('No avaliable program.');
     }
-
     return program.uniforms;
   }
-
   deleteProgram(program) {
     const gl = this.gl;
-
     if (this.program === program) {
       this.startRender = false;
-
       if (this._renderFrameID) {
         cancelAnimationFrame(this._renderFrameID);
         delete this._renderFrameID;
       }
-
       gl.useProgram(null);
     }
-
     const idx = this.programs.indexOf(program);
-
     if (idx >= 0) {
       this.programs.splice(idx, 1);
     }
-
     clearBuffers(gl, program);
     gl.deleteProgram(program);
   }
+
   /**
     [{
       positions: ...
@@ -8918,13 +8977,10 @@ class Renderer {
       uniforms: ...
     }]
    */
-
-
   setMeshData(data) {
     if (!Array.isArray(data)) {
       data = [data];
     }
-
     const program = this.program;
     program.meshData = data.map(({
       mode,
@@ -8943,20 +8999,16 @@ class Renderer {
         enableBlend: !!enableBlend,
         textureCoord: Renderer.FLOAT(textureCoord)
       };
-
       if (cells) {
         meshData.cells = Renderer.USHORT(cells);
         meshData.cellsCount = cellsCount || meshData.cells.length;
       }
-
       if (mode != null) {
         meshData.mode = mode;
       }
-
       if (instanceCount != null) {
         if (!this.isWebGL2 && !this.aia_ext) throw new Error('Cannot use instanceCount in this rendering context, use webgl2 context instead.');else meshData.instanceCount = instanceCount;
       }
-
       if (attributes) {
         const copied = {};
         Object.entries(attributes).forEach(([key, value]) => {
@@ -8970,16 +9022,13 @@ class Renderer {
               type
             } = program._attribute[key];
             let buffer = value.data || value;
-
             if (Array.isArray(buffer)) {
               buffer = Renderer[type](buffer);
             }
-
             copied[key] = {
               name,
               data: buffer
             };
-
             if (value.divisor != null) {
               if (!this.isWebGL2 && !this.aia_ext) throw new Error('Cannot use divisor in this rendering context, use webgl2 context instead.');else copied[key].divisor = value.divisor;
             }
@@ -8987,15 +9036,14 @@ class Renderer {
         });
         meshData.attributes = copied;
       }
-
       return meshData;
     });
     if (this.options.autoUpdate) this.update();
   }
-
   createProgram(fragmentShader, vertexShader) {
     // this.deleteProgram();
     // this._events = {};
+
     const enableTextures = /^\s*uniform\s+sampler/mg.test(fragmentShader);
     if (fragmentShader == null) fragmentShader = _default_frag_glsl__WEBPACK_IMPORTED_MODULE_2__["default"];
     if (vertexShader == null) vertexShader = enableTextures ? _default_feeback_vert_glsl__WEBPACK_IMPORTED_MODULE_3__["default"] : _default_vert_glsl__WEBPACK_IMPORTED_MODULE_1__["default"];
@@ -9009,31 +9057,25 @@ class Renderer {
     program._attribute = {};
     program.uniforms = {};
     program._samplerMap = {};
-    program._bindTextures = []; // console.log(vertexShader);
+    program._bindTextures = [];
 
+    // console.log(vertexShader);
     const pattern = new RegExp(`(?:attribute|in) vec(\\d) ${this.options.vertexPosition}`, 'im');
     let matched = vertexShader.match(pattern);
-
     if (matched) {
       program._dimension = Number(matched[1]);
     }
-
     const texCoordPattern = new RegExp(`(?:attribute|in) vec(\\d) ${this.options.vertexTextureCoord}`, 'im');
     matched = vertexShader.match(texCoordPattern);
-
     if (matched) {
       program._texCoordSize = Number(matched[1]);
     }
-
     const attributePattern = /^\s*(?:attribute|in) (\w+?)(\d*) (\w+)/gim;
     matched = vertexShader.match(attributePattern);
-
     if (matched) {
       for (let i = 0; i < matched.length; i++) {
         const patt = /^\s*(?:attribute|in) (\w+?)(\d*) (\w+)/im;
-
         const _matched = matched[i].match(patt);
-
         if (_matched && _matched[3] !== this.options.vertexPosition && _matched[3] !== this.options.vertexTextureCoord) {
           let [, type, size, name] = _matched;
           if (type === 'mat') size **= 2;
@@ -9046,61 +9088,50 @@ class Renderer {
         }
       }
     }
-
     const uniformPattern = /^\s*uniform\s+(\w+)\s+(\w+)(\[\d+\])?/mg;
     matched = vertexShader.match(uniformPattern) || [];
     matched = matched.concat(fragmentShader.match(uniformPattern) || []);
     matched.forEach(m => {
       const _matched = m.match(/^\s*uniform\s+(\w+)\s+(\w+)(\[\d+\])?/);
-
       let [type, name, isTypeV] = _matched.slice(1);
-
       type = uniformTypeMap[type];
       isTypeV = !!isTypeV;
-
       if (type.indexOf('Matrix') !== 0 && isTypeV) {
         type += 'v';
       }
-
       this._declareUniform(program, name, type);
     });
     program._buffers.verticesBuffer = gl.createBuffer();
     program._buffers.cellsBuffer = gl.createBuffer();
     const vTexCoord = gl.getAttribLocation(program, this.options.vertexTextureCoord);
     program._enableTextures = vTexCoord >= 0;
-
     if (program._enableTextures) {
       program._buffers.texCoordBuffer = gl.createBuffer();
     }
-
     this.programs.push(program);
     return program;
   }
-
   useProgram(program, attrOptions = {}) {
     this.startRender = false;
-
     if (this._renderFrameID) {
       cancelAnimationFrame(this._renderFrameID);
       delete this._renderFrameID;
     }
-
     const gl = this.gl;
-    gl.useProgram(program); // this.program = program;
+    gl.useProgram(program);
+    // this.program = program;
 
     const dimension = program._dimension;
     gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers.verticesBuffer);
     const vPosition = gl.getAttribLocation(program, this.options.vertexPosition);
     gl.vertexAttribPointer(vPosition, dimension, gl.FLOAT, false, 0, 0);
     gl.enableVertexAttribArray(vPosition);
-
     if (program._enableTextures) {
       gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers.texCoordBuffer);
       const vTexCoord = gl.getAttribLocation(program, this.options.vertexTextureCoord);
       gl.vertexAttribPointer(vTexCoord, program._texCoordSize || 2, gl.FLOAT, false, 0, 0);
       gl.enableVertexAttribArray(vTexCoord);
     }
-
     Object.entries(program._attribute).forEach(([name, item]) => {
       if (item !== 'ignored') {
         const size = item.size;
@@ -9111,21 +9142,18 @@ class Renderer {
         if (bufferType === 'UBYTE') bufferType = 'UNSIGNED_BYTE';
         if (bufferType === 'USHORT') bufferType = 'UNSIGNED_SHORT';
         item.type = bufferType;
-
         if (key && key !== name) {
           program._attribute[key] = item;
         }
-
         gl.bindBuffer(gl.ARRAY_BUFFER, program._buffers[name]);
-        const attrib = gl.getAttribLocation(program, name); // console.log(size, gl[bufferType]);
-
+        const attrib = gl.getAttribLocation(program, name);
+        // console.log(size, gl[bufferType]);
         if (attrib >= 0) {
           gl.vertexAttribPointer(attrib, size, gl[bufferType], normalize, 0, 0);
           gl.enableVertexAttribArray(attrib);
         }
       }
     });
-
     if (!program.meshData) {
       const positions = [[-1, -1, 0, 1].slice(0, dimension), [1, -1, 0, 1].slice(0, dimension), [1, 1, 0, 1].slice(0, dimension), [-1, 1, 0, 1].slice(0, dimension)];
       const cells = [[0, 1, 3], [3, 1, 2]];
@@ -9134,38 +9162,28 @@ class Renderer {
         cells
       });
     }
-
     return program;
   }
-
   compileSync(frag, vert) {
     frag = frag || _default_frag_glsl__WEBPACK_IMPORTED_MODULE_2__["default"];
     const loaded = {};
-
     function _compile(content) {
       content = content.replace(/^\s*/mg, '');
       const includes = [];
       const matched = content.match(/^#pragma\s+include\s+.*/mg);
-
       if (matched) {
         // console.log(matched, url);
         for (let i = 0; i < matched.length; i++) {
           const m = matched[i];
-
           const _matched = m.match(/(?:<|")(.*)(?:>|")/);
-
           if (_matched) {
             const type = _matched[0].indexOf('<') === 0 ? 'lib' : 'link';
             let name = _matched[1];
             if (name === 'graph') name = 'graphics';
-
             if (!loaded[name]) {
               loaded[name] = true;
-
               if (type === 'lib') {
                 const c = _compile(GLSL_LIBS[name]); // eslint-disable-line no-await-in-loop
-
-
                 includes.push(c);
               } else if (type === 'link') {
                 throw new Error('Cannot load external links synchronously. Use compile instead of compileSync.');
@@ -9175,55 +9193,42 @@ class Renderer {
             }
           }
         }
-
         includes.forEach(inc => {
           content = content.replace(/^#pragma\s+include\s+.*/m, inc);
         });
       }
-
       return content;
     }
-
     const fragmentShader = _compile(frag);
-
     const vertexShader = vert ? _compile(vert) : null;
     const program = this.createProgram(fragmentShader, vertexShader);
     return program;
   }
-
   async compile(frag, vert) {
     frag = frag || _default_frag_glsl__WEBPACK_IMPORTED_MODULE_2__["default"];
     const loaded = {};
-
     async function _compile(content) {
       content = content.replace(/^\s*/mg, '');
       const includes = [];
       const matched = content.match(/^#pragma\s+include\s+.*/mg);
-
       if (matched) {
         // console.log(matched, url);
         for (let i = 0; i < matched.length; i++) {
           const m = matched[i];
-
           const _matched = m.match(/(?:<|")(.*)(?:>|")/);
-
           if (_matched) {
             const type = _matched[0].indexOf('<') === 0 ? 'lib' : 'link';
             let name = _matched[1];
             if (name === 'graph') name = 'graphics';
-
             if (!loaded[name]) {
-              loaded[name] = true; // TODO: 这里可以优化成异步加载
-
+              loaded[name] = true;
+              // TODO: 这里可以优化成异步加载
               if (type === 'lib') {
                 const c = await _compile(GLSL_LIBS[name]); // eslint-disable-line no-await-in-loop
-
                 includes.push(c);
               } else if (type === 'link') {
                 let c = await Renderer.fetchShader(name); // eslint-disable-line no-await-in-loop
-
                 c = await _compile(c); // eslint-disable-line no-await-in-loop
-
                 includes.push(c);
               }
             } else {
@@ -9231,27 +9236,22 @@ class Renderer {
             }
           }
         }
-
         includes.forEach(inc => {
           content = content.replace(/^#pragma\s+include\s+.*/m, inc);
         });
       }
-
       return content;
     }
-
     const fragmentShader = await _compile(frag);
     const vertexShader = vert ? await _compile(vert) : null;
     const program = this.createProgram(fragmentShader, vertexShader);
     return program;
   }
-
   async load(frag, vert = null) {
     frag = await Renderer.fetchShader(frag);
     if (vert) vert = await Renderer.fetchShader(vert);
     return this.compile(frag, vert);
   }
-
   createTexture(img = null, {
     wrapS = this.gl.CLAMP_TO_EDGE,
     wrapT = this.gl.CLAMP_TO_EDGE,
@@ -9269,7 +9269,6 @@ class Renderer {
       width,
       height
     } = this.canvas;
-
     if (img) {
       if (target === gl.TEXTURE_CUBE_MAP) {
         // For cube maps
@@ -9286,45 +9285,39 @@ class Renderer {
       }
     } else {
       gl.texImage2D(target, 0, gl.RGBA, width, height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-    } // gl.NEAREST is also allowed, instead of gl.LINEAR, as neither mipmap.
+    }
 
+    // gl.NEAREST is also allowed, instead of gl.LINEAR, as neither mipmap.
 
     gl.texParameteri(target, gl.TEXTURE_MIN_FILTER, minFilter);
-    gl.texParameteri(target, gl.TEXTURE_MAG_FILTER, magFilter); // Prevents s-coordinate wrapping (repeating).
-
-    gl.texParameteri(target, gl.TEXTURE_WRAP_S, wrapS); // Prevents t-coordinate wrapping (repeating).
-
+    gl.texParameteri(target, gl.TEXTURE_MAG_FILTER, magFilter);
+    // Prevents s-coordinate wrapping (repeating).
+    gl.texParameteri(target, gl.TEXTURE_WRAP_S, wrapS);
+    // Prevents t-coordinate wrapping (repeating).
     gl.texParameteri(target, gl.TEXTURE_WRAP_T, wrapT);
-
     if (target === gl.TEXTURE_CUBE_MAP) {
       // gl.texParameteri(target, gl.TEXTURE_WRAP_R, gl.CLAMP_TO_EDGE);
       img.width = img[0].width;
       img.height = img[0].height;
     }
-
     gl.bindTexture(target, null);
     texture._img = img || {
       width,
       height
     };
-
     texture.delete = () => {
       this.deleteTexture(texture);
     };
-
     return texture;
   }
-
   deleteTexture(texture) {
     const image = texture._img;
     this.gl.deleteTexture(texture);
-
     if (typeof image.close === 'function') {
       // release ImageBitmap
       image.close();
     }
   }
-
   async loadTexture(source, {
     useImageBitmap = true
   } = {}) {
@@ -9333,7 +9326,6 @@ class Renderer {
     });
     return this.createTexture(img);
   }
-
   createFBO({
     color = 1,
     blend = false,
@@ -9344,98 +9336,79 @@ class Renderer {
     const buffer = gl.createFramebuffer();
     gl.bindFramebuffer(gl.FRAMEBUFFER, buffer);
     const textures = [];
-
     for (let i = 0; i < color; i++) {
       const texture = this.createTexture();
-      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0 + i, gl.TEXTURE_2D, texture, 0
-      /* level */
-      );
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0 + i, gl.TEXTURE_2D, texture, 0 /* level */);
       textures.push(texture);
     }
-
     buffer.textures = textures;
     buffer.texture = textures[0];
     buffer.blend = blend;
     const {
       width,
       height
-    } = this.canvas; // Render buffers
+    } = this.canvas;
 
+    // Render buffers
     if (depth && !stencil) {
       buffer.depthBuffer = gl.createRenderbuffer();
       gl.bindRenderbuffer(gl.RENDERBUFFER, buffer.depthBuffer);
       gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT16, width, height);
       gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, buffer.depthBuffer);
     }
-
     if (stencil && !depth) {
       buffer.stencilBuffer = gl.createRenderbuffer();
       gl.bindRenderbuffer(gl.RENDERBUFFER, buffer.stencilBuffer);
       gl.renderbufferStorage(gl.RENDERBUFFER, gl.STENCIL_INDEX8, width, height);
       gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.STENCIL_ATTACHMENT, gl.RENDERBUFFER, buffer.stencilBuffer);
     }
-
     if (depth && stencil) {
       buffer.depthStencilBuffer = gl.createRenderbuffer();
       gl.bindRenderbuffer(gl.RENDERBUFFER, buffer.depthStencilBuffer);
       gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_STENCIL, width, height);
       gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_STENCIL_ATTACHMENT, gl.RENDERBUFFER, buffer.depthStencilBuffer);
     }
-
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     return buffer;
   }
-
   bindFBO(fbo = null) {
     this.fbo = fbo;
   }
-
   render({
     clearBuffer = true
   } = {}) {
     this.startRender = true;
     const gl = this.gl;
     let program = this.program;
-
     if (!program) {
       program = this.createProgram();
       this.useProgram(program);
     }
-
     if (this.fbo) {
       gl.bindFramebuffer(gl.FRAMEBUFFER, this.fbo);
     }
-
     const depth = this.options.depth;
-
     if (depth) {
       gl.enable(gl.DEPTH_TEST);
     }
-
     this.gl.clear(this.gl.COLOR_BUFFER_BIT | (depth ? this.gl.DEPTH_BUFFER_BIT : 0) | (this.options.stencil ? this.gl.STENCIL_BUFFER_BIT : 0));
     const lastFrameID = this._renderFrameID;
-
     this._draw();
-
     if (this.fbo) {
       gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     }
-
     if (this._renderFrameID === lastFrameID) {
       this._renderFrameID = null;
     }
   }
-
   update() {
     if (!this.startRender) return;
-
     if (this._renderFrameID == null) {
       this._renderFrameID = requestAnimationFrame(this.render.bind(this));
     }
   }
-
 }
-
+_Renderer = Renderer;
 _defineProperty(Renderer, "defaultOptions", {
   preserveDrawingBuffer: true,
   autoUpdate: true,
@@ -9443,13 +9416,9 @@ _defineProperty(Renderer, "defaultOptions", {
   vertexTextureCoord: 'a_vertexTextureCoord',
   webgl2: false
 });
-
-_defineProperty(Renderer, "UBYTE", Renderer.UNSIGNED_BYTE);
-
-_defineProperty(Renderer, "USHORT", Renderer.UNSIGNED_SHORT);
-
+_defineProperty(Renderer, "UBYTE", _Renderer.UNSIGNED_BYTE);
+_defineProperty(Renderer, "USHORT", _Renderer.UNSIGNED_SHORT);
 _defineProperty(Renderer, "fetchShader", _helpers__WEBPACK_IMPORTED_MODULE_0__["fetchShader"]);
-
 _defineProperty(Renderer, "loadImage", _helpers__WEBPACK_IMPORTED_MODULE_0__["loadImage"]);
 
 /***/ }),
@@ -9464,63 +9433,51 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadImage", function() { return loadImage; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "fetchShader", function() { return fetchShader; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function create3DContext(canvas, opt_attribs) {
   const names = ['webgl', 'experimental-webgl', 'webkit-3d', 'moz-webgl'];
   let context = null;
-
   for (let ii = 0; ii < names.length; ++ii) {
     try {
       context = canvas.getContext(names[ii], opt_attribs);
-    } catch (e) {// no-empty
+    } catch (e) {
+      // no-empty
     }
-
     if (context) {
       break;
     }
   }
-
   return context;
 }
-
 function setupWebGL(canvas, opt_attribs) {
   const context = create3DContext(canvas, opt_attribs);
-
   if (!context) {
     throw new Error("Sorry, your browser doesn't support WebGL.");
   }
-
   return context;
 }
 function createProgram(gl, vertex, fragment) {
   const vertShdr = gl.createShader(gl.VERTEX_SHADER);
   gl.shaderSource(vertShdr, vertex);
   gl.compileShader(vertShdr);
-
   if (!gl.getShaderParameter(vertShdr, gl.COMPILE_STATUS)) {
     const msg = `Vertex shader failed to compile.  The error log is:${gl.getShaderInfoLog(vertShdr)}`;
     throw new Error(msg);
   }
-
   const fragShdr = gl.createShader(gl.FRAGMENT_SHADER);
   gl.shaderSource(fragShdr, fragment);
   gl.compileShader(fragShdr);
-
   if (!gl.getShaderParameter(fragShdr, gl.COMPILE_STATUS)) {
     const msg = `Fragment shader failed to compile.  The error log is:${gl.getShaderInfoLog(fragShdr)}`;
     throw new Error(msg);
   }
-
   const program = gl.createProgram();
   gl.attachShader(program, vertShdr);
   gl.attachShader(program, fragShdr);
   gl.linkProgram(program);
-
   if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
     const msg = `Shader program failed to link.  The error log is:${gl.getProgramInfoLog(program)}`;
     throw new Error(msg);
   }
-
   gl.deleteShader(vertShdr);
   gl.deleteShader(fragShdr);
   return program;
@@ -9529,31 +9486,24 @@ function pointsToBuffer(points, Type = Float32Array, buffer = null) {
   if (buffer && !(buffer instanceof Type)) throw new TypeError('Wrong buffer type.');
   if (points == null) return points;
   if (points instanceof Type) return points;
-
   if (points[0] == null || points[0].length == null) {
     if (buffer) {
       buffer.set(points, 0);
       return buffer;
     }
-
     return new Type(points);
   }
-
   const deminsion = points[0].length;
   const len = points.length;
-
   if (!buffer) {
     buffer = new Type(deminsion * len);
   }
-
   let idx = 0;
-
   for (let i = 0; i < len; i++) {
     for (let j = 0; j < deminsion; j++) {
       buffer[idx++] = points[i][j];
     }
   }
-
   return buffer;
 }
 const imageCache = {};
@@ -9564,13 +9514,11 @@ function loadImage(src, {
   if (!imageCache[src]) {
     if (typeof Image === 'function') {
       const img = new Image();
-
       if (typeof src === 'string' && !(typeof location === 'object' && /^file:/.test(location.href)) // eslint-disable-line no-restricted-globals
       && !/^data:/.test(src)) {
         // base64 dont need crossOrigin - fix early webkit cross domain bug
         img.crossOrigin = 'anonymous';
       }
-
       imageCache[src] = new Promise(resolve => {
         img.onload = function () {
           if (useImageBitmap && typeof createImageBitmap === 'function') {
@@ -9587,7 +9535,6 @@ function loadImage(src, {
             resolve(img);
           }
         };
-
         img.src = src;
       });
       if (alias) imageCache[alias] = imageCache[src];
@@ -9610,20 +9557,17 @@ function loadImage(src, {
       });
     }
   }
-
   return imageCache[src];
 }
 const shaderCache = {};
 async function fetchShader(url) {
   if (shaderCache[url]) return shaderCache[url];
   const res = await fetch(url);
-
   if (res.status >= 200 && res.status < 300) {
     const content = await res.text();
     shaderCache[url] = content;
     return content;
   }
-
   throw new Error('Shader loaded error.');
 }
 
@@ -9663,35 +9607,28 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
-
-
 const _transform = Symbol('transform');
-
 class CanvasRenderer {
   constructor(canvas, options) {
     this.context = canvas.getContext('2d');
     this.options = options;
     this[_transform] = [1, 0, 0, 1, 0, 0];
   }
-
   createTexture(img) {
     const texture = {
       _img: img
     };
     return texture;
   }
-
   async loadTexture(textureURL) {
     const image = await _utils_env__WEBPACK_IMPORTED_MODULE_0__["default"].loadImage(textureURL, {
       useImageBitmap: false
     });
     return this.createTexture(image);
   }
-
   deleteTexture(texture) {
     return texture;
   }
-
   clear(x, y, w, h) {
     const context = this.context;
     x = x || 0;
@@ -9700,12 +9637,10 @@ class CanvasRenderer {
     h = h || context.canvas.height - y;
     context.clearRect(x, y, w, h);
   }
-
   drawMeshCloud(cloud, {
     clear = false
   } = {}) {
     const cloudMeshes = [];
-
     for (let i = 0; i < cloud.amount; i++) {
       const transform = cloud.getTransform(i);
       let frame = cloud.getTextureFrame(i);
@@ -9718,9 +9653,9 @@ class CanvasRenderer {
       cloudMeshes.push({
         mesh: cloud.mesh,
         _cloudOptions: [fill, stroke, frame, transform, filter]
-      }); // console.log(transform, colorTransform, frame);
+      });
+      // console.log(transform, colorTransform, frame);
     }
-
     if (cloud.beforeRender) cloud.beforeRender(this.context, cloud);
     this.drawMeshes(cloudMeshes, {
       clear,
@@ -9728,17 +9663,14 @@ class CanvasRenderer {
     });
     if (cloud.afterRender) cloud.afterRender(this.context, cloud);
   }
-
   drawMeshes(meshes, {
     clear = false,
     hook = true
   } = {}) {
     const context = this.context;
-
     if (clear) {
       context.clearRect(0, 0, context.canvas.width, context.canvas.height);
     }
-
     let lastFilter = null;
     const {
       width,
@@ -9748,39 +9680,32 @@ class CanvasRenderer {
     meshes.forEach((mesh, i) => {
       let fill, stroke, frame, transform, cloudFilter;
       if (hook && mesh.beforeRender) mesh.beforeRender(context, mesh);
-
       if (mesh._cloudOptions) {
         [fill, stroke, frame, transform, cloudFilter] = mesh._cloudOptions;
         mesh = mesh.mesh;
       }
-
       let filter = mesh.filter;
       if (cloudFilter) filter = filter ? `${filter} ${cloudFilter}` : cloudFilter;
-
       if (filter && !this.filterBuffer && this.filterBuffer !== false) {
         const canvas = _utils_env__WEBPACK_IMPORTED_MODULE_0__["default"].createCanvas(width, height);
-
         if (canvas) {
           this.filterBuffer = canvas.getContext('2d');
         } else {
           this.filterBuffer = false;
         }
       }
-
       if (lastFilter && lastFilter !== filter) {
         Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_1__["applyFilter"])(this.filterBuffer, lastFilter);
         context.drawImage(this.filterBuffer.canvas, 0, 0, width, height);
         this.filterBuffer.clearRect(0, 0, width, height);
         lastFilter = null;
       }
-
       if (filter && this.filterBuffer) {
         this.filterBuffer.save();
-        this.filterBuffer.transform(...this[_transform]); // console.log(this[_transform]);
-
+        this.filterBuffer.transform(...this[_transform]);
+        // console.log(this[_transform]);
         Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_1__["drawMesh2D"])(mesh, this.filterBuffer, false, fill, stroke, frame, transform);
         this.filterBuffer.restore();
-
         if (i === len - 1) {
           Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_1__["applyFilter"])(this.filterBuffer, filter);
           context.drawImage(this.filterBuffer.canvas, 0, 0, width, height);
@@ -9794,15 +9719,12 @@ class CanvasRenderer {
         Object(_utils_canvas__WEBPACK_IMPORTED_MODULE_1__["drawMesh2D"])(mesh, context, false, fill, stroke, frame, transform);
         context.restore();
       }
-
       if (hook && mesh.afterRender) mesh.afterRender(context, mesh);
     });
   }
-
   setTransform(transform) {
     this[_transform] = transform;
   }
-
 }
 
 /***/ }),
@@ -9818,9 +9740,7 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
-
 const cacheMap = {};
-
 function fontEx(info, ratio) {
   const {
     style,
@@ -9831,15 +9751,12 @@ function fontEx(info, ratio) {
     pxLineHeight,
     family
   } = info;
-
   if (stretch === 'normal') {
     // fix iOS10 bug
     return `${style} ${variant} ${weight} ${size * ratio}px/${pxLineHeight * ratio}px ${family}`;
   }
-
   return `${style} ${variant} ${weight} ${stretch} ${size * ratio}px/${pxLineHeight * ratio}px ${family}`;
 }
-
 function createText(text, {
   font,
   fillColor,
@@ -9850,17 +9767,14 @@ function createText(text, {
   cachable = false
 }) {
   let key;
-
   if (cachable) {
     key = [text, font, String(fillColor), String(strokeColor), String(strokeWidth)].join('###');
     const cachedCanvas = cacheMap[key];
     if (cachedCanvas) return cachedCanvas;
   }
-
   if (!textCanvas) {
     textCanvas = createCanvas(1, 1);
   }
-
   const textContext = textCanvas.getContext('2d');
   textContext.save();
   textContext.font = font;
@@ -9870,11 +9784,9 @@ function createText(text, {
   textContext.restore();
   const fontInfo = Object(_parse_font__WEBPACK_IMPORTED_MODULE_1__["default"])(font);
   const height = Math.max(fontInfo.pxLineHeight, fontInfo.pxHeight * 1.13);
-
   if (/italic|oblique/.test(font)) {
     width += height * Math.tan(15 * Math.PI / 180);
   }
-
   if (!fillColor && !strokeColor) fillColor = '#000';
   const canvas = textContext.canvas;
   const w = Math.ceil(width);
@@ -9887,7 +9799,6 @@ function createText(text, {
   textContext.textBaseline = 'middle';
   const top = canvas.height * 0.5 + fontInfo.pxHeight * 0.05 * ratio;
   const left = canvas.width * 0.5;
-
   if (fillColor) {
     if (Array.isArray(fillColor)) fillColor = Object(_vector_to_rgba__WEBPACK_IMPORTED_MODULE_2__["default"])(fillColor);else if (fillColor.vector) {
       let gradient;
@@ -9895,13 +9806,11 @@ function createText(text, {
         vector,
         colors
       } = fillColor;
-
       if (vector.length === 6) {
         gradient = textContext.createRadialGradient(...vector);
       } else {
         gradient = textContext.createLinearGradient(...vector);
       }
-
       colors.forEach(({
         offset,
         color
@@ -9913,7 +9822,6 @@ function createText(text, {
     textContext.fillStyle = fillColor;
     textContext.fillText(text, left, top);
   }
-
   if (strokeColor) {
     textContext.lineWidth = strokeWidth * ratio;
     if (Array.isArray(strokeColor)) strokeColor = Object(_vector_to_rgba__WEBPACK_IMPORTED_MODULE_2__["default"])(strokeColor);else if (strokeColor.vector) {
@@ -9922,13 +9830,11 @@ function createText(text, {
         vector,
         colors
       } = strokeColor;
-
       if (vector.length === 6) {
         gradient = textContext.createRadialGradient(...vector);
       } else {
         gradient = textContext.createLinearGradient(...vector);
       }
-
       colors.forEach(({
         offset,
         color
@@ -9940,35 +9846,28 @@ function createText(text, {
     textContext.strokeStyle = strokeColor;
     textContext.strokeText(text, left, top);
   }
-
   textContext.restore();
   const ret = {
     image: textCanvas,
     rect: [0, 0, w, h]
   };
-
   if (cachable) {
     cacheMap[key] = ret;
   }
-
   return ret;
-} // Fixed: use offscreen canvas as texture will fail in early chrome.
+}
 
-
+// Fixed: use offscreen canvas as texture will fail in early chrome.
 let isEarlyChrome = false;
-
 if (typeof navigator === 'object' && typeof navigator.userAgent === 'string') {
   const matched = navigator.userAgent.toLowerCase().match(/chrome\/(\d+)/);
-
   if (matched) {
     isEarlyChrome = Number(matched[1]) < 70;
   }
 }
-
 function createCanvas(width, height, options = {}) {
   const offscreen = options.offscreen || !isEarlyChrome && options.offscreen !== false;
   let canvas;
-
   if (typeof global !== 'undefined' && typeof global.createCanvas === 'function') {
     canvas = global.createCanvas(width, height, options);
   } else if (offscreen && typeof OffscreenCanvas === 'function') {
@@ -9978,10 +9877,8 @@ function createCanvas(width, height, options = {}) {
     canvas.width = width;
     canvas.height = height;
   }
-
   return canvas;
 }
-
 const ENV = {
   createCanvas,
   createText,
@@ -10024,12 +9921,10 @@ module.exports = g;
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return parseFont; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function sizeToPixel(value, defaultWidth) {
   // eslint-disable-line complexity
   if (typeof value === 'string') {
     const matched = value.trim().match(/^([\d.]+)(px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin|%)$/);
-
     if (matched) {
       value = {
         size: parseFloat(matched[1]),
@@ -10042,12 +9937,10 @@ function sizeToPixel(value, defaultWidth) {
       };
     }
   }
-
   let {
     size,
     unit
   } = value;
-
   if (unit === 'pt') {
     size /= 0.75;
   } else if (unit === 'pc') {
@@ -10063,7 +9956,6 @@ function sizeToPixel(value, defaultWidth) {
       const root = getComputedStyle(document.documentElement).fontSize;
       defaultWidth = sizeToPixel(root, 16);
     }
-
     size *= defaultWidth;
     if (unit === 'ex') size /= 2;
   } else if (unit === 'q') {
@@ -10077,7 +9969,6 @@ function sizeToPixel(value, defaultWidth) {
     if (typeof document !== 'undefined') {
       const width = document.documentElement.clientWidth;
       const height = document.documentElement.clientHeight;
-
       if (unit === 'vmax') {
         size *= Math.max(width, height) / 100;
       } else {
@@ -10085,30 +9976,31 @@ function sizeToPixel(value, defaultWidth) {
       }
     }
   }
-
   return size;
-} // borrow from node-canvas (https://github.com/Automattic/node-canvas)
+}
+
+// borrow from node-canvas (https://github.com/Automattic/node-canvas)
 
 /**
  * Font RegExp helpers.
  */
 
-
 const weights = 'bold|bolder|lighter|[1-9]00',
-      styles = 'italic|oblique',
-      variants = 'small-caps',
-      stretches = 'ultra-condensed|extra-condensed|condensed|semi-condensed|semi-expanded|expanded|extra-expanded|ultra-expanded',
-      units = 'px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin|%',
-      string = '\'([^\']+)\'|"([^"]+)"|([\\w-]|[\u4e00-\u9fa5])+'; // [ [ <‘font-style’> || <font-variant-css21> || <‘font-weight’> || <‘font-stretch’> ]?
+  styles = 'italic|oblique',
+  variants = 'small-caps',
+  stretches = 'ultra-condensed|extra-condensed|condensed|semi-condensed|semi-expanded|expanded|extra-expanded|ultra-expanded',
+  units = 'px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin|%',
+  string = '\'([^\']+)\'|"([^"]+)"|([\\w-]|[\u4e00-\u9fa5])+';
+
+// [ [ <‘font-style’> || <font-variant-css21> || <‘font-weight’> || <‘font-stretch’> ]?
 //    <‘font-size’> [ / <‘line-height’> ]? <‘font-family’> ]
 // https://drafts.csswg.org/css-fonts-3/#font-prop
-
 const weightRe = new RegExp(`(${weights}) +`, 'i');
 const styleRe = new RegExp(`(${styles}) +`, 'i');
 const variantRe = new RegExp(`(${variants}) +`, 'i');
 const stretchRe = new RegExp(`(${stretches}) +`, 'i');
-/* eslint-disable prefer-template */
 
+/* eslint-disable prefer-template */
 const sizeFamilyRe = new RegExp('([\\d\\.]+)(' + units + ')(?:\\/([\\d\\.]+)(' + units + '))? *' + '((?:' + string + ')( *, *(?:' + string + '))*)');
 /* eslint-enable prefer-template */
 
@@ -10126,8 +10018,9 @@ function parseFont(str, defaultHeight) {
   const sizeFamily = sizeFamilyRe.exec(str);
   if (!sizeFamily) return; // invalid
 
-  const lineHeight = parseFloat(sizeFamily[3]); // Default values and required properties
+  const lineHeight = parseFloat(sizeFamily[3]);
 
+  // Default values and required properties
   const font = {
     weight: 'normal',
     style: 'normal',
@@ -10138,14 +10031,16 @@ function parseFont(str, defaultHeight) {
     lineHeight: Number.isFinite(lineHeight) ? lineHeight : undefined,
     lineHeightUnit: sizeFamily[4],
     family: sizeFamily[5].replace(/ *, */g, ',')
-  }; // Stop search at `sizeFamily.index`
+  };
 
-  const substr = str.substring(0, sizeFamily.index); // Optional, unordered properties.
+  // Stop search at `sizeFamily.index`
+  const substr = str.substring(0, sizeFamily.index);
 
+  // Optional, unordered properties.
   const weight = weightRe.exec(substr),
-        style = styleRe.exec(substr),
-        variant = variantRe.exec(substr),
-        stretch = stretchRe.exec(substr);
+    style = styleRe.exec(substr),
+    variant = variantRe.exec(substr),
+    stretch = stretchRe.exec(substr);
   if (weight) font.weight = weight[1];
   if (style) font.style = style[1];
   if (variant) font.variant = variant[1];
@@ -10169,7 +10064,6 @@ function parseFont(str, defaultHeight) {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return vectorToRGBA; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function vectorToRGBA(vector) {
   return `rgba(${vector.map((c, i) => {
     if (i < 3) return Math.round(c * 255);
@@ -10194,7 +10088,6 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
-
 function applyFilter(context, filter) {
   const canvas = context.canvas;
   context.save();
@@ -10202,44 +10095,35 @@ function applyFilter(context, filter) {
   context.drawImage(canvas, 0, 0, canvas.width, canvas.height);
   context.restore();
 }
-
 function mixRGBA(a, b) {
   const pattern = /rgba\((\d+),(\d+),(\d+),(\d+)\)/;
   a = a.match(pattern).slice(1, 5).map(Number);
   b = b.match(pattern).slice(1, 5).map(Number);
   const c = [];
   const alpha = b[3];
-
   for (let i = 0; i < 4; i++) {
     c[i] = Object(_math__WEBPACK_IMPORTED_MODULE_3__["mix"])(a[i], b[i], alpha);
   }
-
   return `rgba(${c.join()})`;
 }
-
 function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudStroke = null, cloudFrame = null, cloudTransform = null) {
   context.save();
   let stroke = false;
   let fill = false;
   context.globalAlpha = mesh.getOpacity();
-
   if (mesh._updateMatrix) {
     const acc = mesh.transformScale / mesh.contours.scale;
-
     if (acc > 1.5) {
       mesh.accurate(mesh.transformScale);
     }
   }
-
   if (mesh.lineWidth) {
     let gradient = mesh.gradient && mesh.gradient.stroke;
-
     if (gradient) {
       const {
         vector,
         colors
       } = gradient;
-
       if (vector.length === 6) {
         gradient = context.createRadialGradient(...vector);
       } else if (vector.length === 4) {
@@ -10249,7 +10133,6 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
       } else {
         throw new TypeError('Invalid vector dimension.');
       }
-
       colors.forEach(({
         offset,
         color
@@ -10266,34 +10149,27 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
       } else {
         context.strokeStyle = mesh.strokeStyle;
       }
-
       stroke = true;
     }
   }
-
   if (stroke) {
     context.lineWidth = mesh.lineWidth;
     context.lineJoin = mesh.lineJoin;
     context.lineCap = mesh.lineCap;
     context.miterLimit = mesh.miterLimit;
-
     if (mesh.lineDash) {
       context.setLineDash(mesh.lineDash);
-
       if (mesh.lineDashOffset) {
         context.lineDashOffset = mesh.lineDashOffset;
       }
     }
   }
-
   let gradient = mesh.gradient && mesh.gradient.fill;
-
   if (gradient) {
     const {
       vector,
       colors
     } = gradient;
-
     if (vector.length === 6) {
       gradient = context.createRadialGradient(...vector);
     } else if (vector.length === 4) {
@@ -10303,7 +10179,6 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
     } else {
       throw new TypeError('Invalid vector dimension.');
     }
-
     colors.forEach(({
       offset,
       color
@@ -10320,40 +10195,33 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
     } else {
       context.fillStyle = mesh.fillStyle;
     }
-
     fill = true;
-  } // if(enableFilter) {
+  }
+  // if(enableFilter) {
   //   const filter = mesh.filter;
   //   if(filter) {
   //     context.filter = filter;
   //   }
   // }
-
-
   if (cloudTransform) {
     context.transform(...cloudTransform);
   }
-
   context.transform(...mesh.transformMatrix);
-
   if (mesh.clipPath) {
     const clipPath = mesh.clipPath;
     const path = new Path2D(clipPath);
     context.clip(path);
   }
-
   const count = mesh.contours.length;
   mesh.contours.forEach((points, i) => {
     // eslint-disable-line complexity
     const len = points.length;
     const closed = len > 1 && gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].equals(points[0], points[len - 1]);
     const drawTexture = i === count - 1 && mesh.texture;
-
     if (points && len > 0) {
       if (fill || stroke || drawTexture) {
         context.beginPath();
         context.moveTo(...points[0]);
-
         for (let i = 1; i < len; i++) {
           if (i === len - 1 && closed) {
             context.closePath();
@@ -10362,11 +10230,9 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
           }
         }
       }
-
       if (fill) {
         context.fill(mesh.fillRule);
       }
-
       if (drawTexture) {
         context.save();
         context.clip();
@@ -10376,7 +10242,6 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
         } = mesh.texture;
         if (cloudFrame) image = cloudFrame;
         if (options.repeat) console.warn('Context 2D not supported image repeat yet.');
-
         if (image.font) {
           if (options.scale) console.warn('Context 2D not supported text scale yet.');
           if (options.srcRect) console.warn('Context 2D not supported text srcRect yet.');
@@ -10397,21 +10262,18 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
           const fontInfo = Object(_parse_font__WEBPACK_IMPORTED_MODULE_2__["default"])(font);
           const height = Math.max(fontInfo.pxLineHeight, fontInfo.pxHeight * 1.13);
           context.textAlign = 'center';
-          context.textBaseline = 'middle'; // text ignore rect scale
-
+          context.textBaseline = 'middle';
+          // text ignore rect scale
           const rect = options.rect;
           const top = rect[0] + height * 0.5 + fontInfo.pxHeight * 0.06;
           const left = rect[1] + width * 0.5;
-
           if (rect[2] != null) {
             context.scale(rect[2] / width, rect[3] / height);
           }
-
           if (fillColor) {
             context.fillStyle = fillColor;
             context.fillText(text, left, top);
           }
-
           if (strokeColor) {
             context.lineWidth = strokeWidth;
             context.strokeStyle = strokeColor;
@@ -10420,24 +10282,19 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
         } else {
           let rect = options.rect;
           const srcRect = options.srcRect;
-
           if (options.scale) {
             rect = [0, 0, context.canvas.width, context.canvas.height];
           }
-
           if (options.rotated && rect) {
             rect = [-rect[1], rect[0], rect[3], rect[2]];
           }
-
           if (srcRect) {
             rect = rect || [0, 0, srcRect[2], srcRect[3]];
           }
-
           if (options.rotated) {
             context.translate(0, rect ? rect[2] : image.width);
             context.rotate(-0.5 * Math.PI);
           }
-
           if (srcRect) {
             context.drawImage(image, ...srcRect, ...rect);
           } else if (rect) {
@@ -10446,20 +10303,16 @@ function drawMesh2D(mesh, context, enableFilter = true, cloudFill = null, cloudS
             context.drawImage(image, 0, 0);
           }
         }
-
         context.restore();
       }
-
       if (stroke) {
         context.stroke();
       }
     }
   });
   context.restore();
-
   if (enableFilter) {
     const filter = mesh.filter;
-
     if (filter) {
       applyFilter(context, filter);
     }
@@ -10476,7 +10329,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "mix", function() { return mix; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "transformPoint", function() { return transformPoint; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function clamp(value, min, max) {
   if (min > max) [min, max] = [max, min];
   if (value < min) return min;
@@ -10503,15 +10355,14 @@ __webpack_require__.r(__webpack_exports__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
-
-
 function compareUniform(a, b, temp) {
   const ua = a.uniforms || {};
   const ub = b.uniforms || {};
   if (ua.u_texSampler && ub.u_texSampler && ua.u_texSampler !== ub.u_texSampler) return false;
   const keysA = Object.keys(ua),
-        keysB = Object.keys(ub); // console.log(keysA, keysB);
+    keysB = Object.keys(ub);
 
+  // console.log(keysA, keysB);
   const idx1 = keysA.indexOf('u_texSampler');
   const idx2 = keysB.indexOf('u_texSampler');
   if (idx1 >= 0) keysA.splice(idx1, 1);
@@ -10519,20 +10370,16 @@ function compareUniform(a, b, temp) {
   if (keysA.length !== keysB.length) return false;
   const ret = keysA.every(key => {
     const va = ua[key],
-          vb = ub[key];
+      vb = ub[key];
     if (va === vb) return true;
-
     if (va.length && vb.length && va.length === vb.length) {
       for (let i = 0; i < va.length; i++) {
         if (va[i] !== vb[i]) return false;
       }
-
       return true;
     }
-
     return false;
   });
-
   if (ret) {
     if (ua.u_texSampler && !ub.u_texSampler) {
       b.setTexture(ua.u_texSampler, {
@@ -10547,40 +10394,33 @@ function compareUniform(a, b, temp) {
       }
     }
   }
-
   return ret;
 }
-
 const bufferCache = {};
-
 function packData(temp, enableBlend) {
   if (temp.length) {
     const meshData = Object(_flatten_meshes__WEBPACK_IMPORTED_MODULE_0__["default"])(temp, bufferCache);
     meshData.enableBlend = enableBlend;
-
     if (temp[0].filterCanvas) {
       meshData.filterCanvas = true;
     }
-
     meshData.packIndex = temp[0].packIndex;
     meshData.packLength = temp.length;
     meshData.beforeRender = temp[0].beforeRender;
     meshData.pass = temp[0].pass;
+    meshData.mode = temp[0].mode;
     meshData.afterRender = temp[temp.length - 1].afterRender;
     temp.length = 0;
     return meshData;
   }
 }
-
 function* compress(renderer, meshes, ignoreTrasnparent = false) {
   const temp = [];
   const maxSize = renderer.options.bufferSize;
   let size = 0;
   let enableBlend = false;
-
   for (let i = 0; i < meshes.length; i++) {
     const mesh = meshes[i];
-
     if (mesh instanceof _mesh_cloud__WEBPACK_IMPORTED_MODULE_1__["default"]) {
       if (temp.length) yield packData(temp, enableBlend);
       size = 0;
@@ -10588,19 +10428,15 @@ function* compress(renderer, meshes, ignoreTrasnparent = false) {
       yield mesh;
     } else {
       const meshData = mesh.meshData;
-
       if (meshData.clipPath && !meshData.uniforms.u_clipSampler) {
         const texture = renderer.createTexture(meshData.clipPath);
         meshData.uniforms.u_clipSampler = texture;
       }
-
       let len = 0;
-
       if ((!ignoreTrasnparent || !mesh.canIgnore()) && meshData && meshData.positions.length) {
         mesh.packIndex = i;
         const filterCanvas = mesh.filterCanvas;
         len = meshData.positions.length;
-
         if (filterCanvas || size + len > maxSize) {
           // cannot merge
           if (temp.length) yield packData(temp, enableBlend);
@@ -10608,19 +10444,16 @@ function* compress(renderer, meshes, ignoreTrasnparent = false) {
           enableBlend = false;
         } else if (size) {
           const lastMesh = temp[temp.length - 1];
-
-          if (lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || !compareUniform(lastMesh, mesh, temp))) {
+          if (lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || lastMesh.mode !== mesh.mode || !!lastMesh.meshData.cells !== !!mesh.meshData.cells || !compareUniform(lastMesh, mesh, temp))) {
             yield packData(temp, enableBlend);
             size = 0;
             enableBlend = false;
           }
         }
-
         temp.push(mesh);
         enableBlend = enableBlend || mesh.enableBlend;
         size += len;
       }
-
       if (i === meshes.length - 1) {
         if (temp.length) {
           yield packData(temp, enableBlend);
@@ -10638,7 +10471,6 @@ function* compress(renderer, meshes, ignoreTrasnparent = false) {
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return flattenMeshes; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 const typeMap = {
   UNSIGNED_BYTE: Uint8Array,
   UNSIGNED_SHORT: Uint16Array,
@@ -10646,7 +10478,6 @@ const typeMap = {
   SHORT: Int16Array,
   FLOAT: Float32Array
 };
-
 function allocateBuffer(meshes, bufferCache) {
   // eslint-disable-line complexity
   let positionsCount = 0;
@@ -10657,88 +10488,70 @@ function allocateBuffer(meshes, bufferCache) {
   let colorCount = 0;
   let count = 0;
   const program = meshes[0].program;
-
+  const hasCell = !!meshes[0].meshData.cells;
   for (let i = 0; i < meshes.length; i++) {
     const mesh = meshes[i].meshData;
-
     if (mesh) {
       count += mesh.positions.length;
       const dimension = mesh.positions[0].length;
       positionsCount += mesh.positions.length * dimension;
-      cellsCount += mesh.cells.length * 3;
+      if (hasCell) cellsCount += mesh.cells.length * 3;
       colorCount += mesh.attributes.a_color.length * 4;
       const _textureCoord = mesh.textureCoord;
-
       if (_textureCoord) {
         textureCoordCount += _textureCoord.length * _textureCoord[0].length;
       }
-
       const _sourceRect = mesh.attributes.a_sourceRect;
-
       if (_sourceRect) {
         sourceRectCount += _sourceRect.length * 4;
       }
-
       const _clipUV = mesh.attributes.a_clipUV;
-
       if (_clipUV) {
         clipUVCount += _clipUV.length * 2;
       }
     }
   }
-
   if (!bufferCache.positions || bufferCache.positions.length < positionsCount) {
     bufferCache.positions = new Float32Array(positionsCount);
   }
-
-  if (!bufferCache.cells || bufferCache.cells.length < cellsCount) {
+  if (hasCell && (!bufferCache.cells || bufferCache.cells.length < cellsCount)) {
     bufferCache.cells = new Uint16Array(cellsCount);
   }
-
   if (textureCoordCount) {
     if (!bufferCache.textureCoord || bufferCache.textureCoord.length < textureCoordCount) {
       bufferCache.textureCoord = new Float32Array(textureCoordCount);
     }
   }
-
   if (!bufferCache.a_color || bufferCache.a_color.length < colorCount) {
     bufferCache.a_color = new Uint8Array(colorCount);
   }
-
   if (sourceRectCount) {
     if (!bufferCache.a_sourceRect || bufferCache.a_sourceRect.length < sourceRectCount) {
       bufferCache.a_sourceRect = new Float32Array(sourceRectCount);
     }
   }
-
   if (clipUVCount) {
     if (!bufferCache.a_clipUV || bufferCache.a_clipUV.length < clipUVCount) {
       bufferCache.a_clipUV = new Float32Array(clipUVCount);
     }
   }
-
   if (program) {
     const attribs = Object.entries(program._attribute);
     const meta = program._attribOpts || {};
-
     for (let i = 0; i < attribs.length; i++) {
       const [key, opts] = attribs[i];
-
       if (key !== 'a_color' && key !== 'a_sourceRect' && opts !== 'ignored') {
         const type = meta[key] ? meta[key].type : 'FLOAT';
         const TypeArray = typeMap[type];
         const attribCount = opts.size * count;
-
         if (!bufferCache[key] || bufferCache[key].length < attribCount) {
           bufferCache[key] = new TypeArray(attribCount);
         }
       }
     }
   }
-
   return bufferCache;
 }
-
 function flattenMeshes(meshes, bufferCache) {
   // eslint-disable-line complexity
   let positions = [];
@@ -10746,14 +10559,16 @@ function flattenMeshes(meshes, bufferCache) {
   let textureCoord = [];
   let a_color = [];
   let a_sourceRect = []; // sourceRect no buffer;
-
   let a_clipUV = []; // uv no buffer
 
   let idx = 0;
   let cidx = 0;
   const uniforms = meshes[0] ? meshes[0].uniforms || {} : {};
   const program = meshes[0] ? meshes[0].program : null;
-
+  let hasCell = false;
+  if (meshes[0]) {
+    hasCell = !!meshes[0].cells || meshes[0].meshData && !!meshes[0].meshData.cells;
+  }
   if (bufferCache) {
     allocateBuffer(meshes, bufferCache);
     cells = bufferCache.cells;
@@ -10763,24 +10578,18 @@ function flattenMeshes(meshes, bufferCache) {
     a_sourceRect = bufferCache.a_sourceRect;
     a_clipUV = bufferCache.a_clipUV;
   }
-
   let hasSourceRect = false;
   let hasClipPath = false;
   const attributes = {};
-
   for (let i = 0; i < meshes.length; i++) {
     let mesh = meshes[i];
-
     if (mesh) {
       if (mesh.meshData) mesh = mesh.meshData;
-
       if (bufferCache) {
         const _positions = mesh.positions;
-
         for (let j = 0; j < _positions.length; j++) {
           const p = _positions[j];
           const o = 3 * (idx + j);
-
           for (let k = 0; k < p.length; k++) {
             positions[o + k] = p[k];
           }
@@ -10788,26 +10597,23 @@ function flattenMeshes(meshes, bufferCache) {
       } else {
         positions.push(...mesh.positions);
       }
-
-      const _cells = mesh.cells;
-
-      for (let j = 0; j < _cells.length; j++) {
-        const cell = _cells[j];
-
-        if (bufferCache) {
-          const o = 3 * (cidx + j);
-          cells[o] = cell[0] + idx;
-          cells[o + 1] = cell[1] + idx;
-          cells[o + 2] = cell[2] + idx;
-        } else {
-          cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
+      if (hasCell) {
+        const _cells = mesh.cells;
+        for (let j = 0; j < _cells.length; j++) {
+          const cell = _cells[j];
+          if (bufferCache) {
+            const o = 3 * (cidx + j);
+            cells[o] = cell[0] + idx;
+            cells[o + 1] = cell[1] + idx;
+            cells[o + 2] = cell[2] + idx;
+          } else {
+            cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
+          }
         }
-      } // cells.push(...mesh.cells.map(cell => cell.map(c => c + idx)));
-
-
+      }
+      // cells.push(...mesh.cells.map(cell => cell.map(c => c + idx)));
       if (bufferCache) {
         const _colors = mesh.attributes.a_color;
-
         for (let j = 0; j < _colors.length; j++) {
           const c = _colors[j];
           const o = 4 * (idx + j);
@@ -10819,13 +10625,10 @@ function flattenMeshes(meshes, bufferCache) {
       } else {
         a_color.push(...mesh.attributes.a_color);
       }
-
       if (mesh.attributes.a_sourceRect) {
         hasSourceRect = true;
-
         if (bufferCache) {
           const _sourceRect = mesh.attributes.a_sourceRect;
-
           for (let j = 0; j < _sourceRect.length; j++) {
             const s = _sourceRect[j];
             const o = 4 * (idx + j);
@@ -10838,13 +10641,10 @@ function flattenMeshes(meshes, bufferCache) {
           a_sourceRect.push(...mesh.attributes.a_sourceRect);
         }
       }
-
       if (mesh.attributes.a_clipUV) {
         hasClipPath = true;
-
         if (bufferCache) {
           const _clipUV = mesh.attributes.a_clipUV;
-
           for (let j = 0; j < _clipUV.length; j++) {
             const s = _clipUV[j];
             const o = 2 * (idx + j);
@@ -10855,15 +10655,12 @@ function flattenMeshes(meshes, bufferCache) {
           a_clipUV.push(...mesh.attributes.a_clipUV);
         }
       }
-
       if (mesh.textureCoord) {
         if (bufferCache) {
           const _textureCoord = mesh.textureCoord;
-
           for (let j = 0; j < _textureCoord.length; j++) {
             const t = _textureCoord[j];
             const o = 3 * (idx + j);
-
             for (let k = 0; k < t.length; k++) {
               textureCoord[o + k] = t[k];
             }
@@ -10872,25 +10669,19 @@ function flattenMeshes(meshes, bufferCache) {
           textureCoord.push(...mesh.textureCoord);
         }
       }
-
       if (program) {
         const attribs = Object.entries(program._attribute);
-
         for (let j = 0; j < attribs.length; j++) {
           const [name, opts] = attribs[j];
-
           if (name !== 'a_color' && name !== 'a_sourceRect' && opts !== 'ignored') {
             attributes[name] = [];
-
             if (bufferCache) {
               attributes[name] = bufferCache[name];
               const _attr = mesh.attributes[name];
               const size = _attr[0].length;
-
               for (let k = 0; k < _attr.length; k++) {
                 const t = _attr[k];
                 const o = size * (idx + k);
-
                 for (let w = 0; w < t.length; w++) {
                   attributes[name][o + w] = t[w];
                 }
@@ -10901,27 +10692,25 @@ function flattenMeshes(meshes, bufferCache) {
           }
         }
       }
-
       idx += mesh.positions.length;
-      cidx += mesh.cells.length;
+      if (hasCell) cidx += mesh.cells.length;
     }
   }
-
   attributes.a_color = a_color;
   if (hasSourceRect && a_sourceRect && a_sourceRect.length > 0) attributes.a_sourceRect = a_sourceRect;
   const ret = {
     positions,
-    cells,
     attributes,
     uniforms,
-    cellsCount: cidx * 3,
     program
   };
-
+  if (hasCell) {
+    ret.cells = cells;
+    ret.cellsCount = cidx * 3;
+  }
   if (textureCoord && textureCoord.length) {
     ret.textureCoord = textureCoord;
   }
-
   if (hasClipPath && a_clipUV.length > 0) attributes.a_clipUV = a_clipUV;
   return ret;
 }
@@ -10937,36 +10726,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils_math__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(26);
 /* harmony import */ var _utils_parse_color__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(31);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); if (enumerableOnly) symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; }); keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i] != null ? arguments[i] : {}; if (i % 2) { ownKeys(Object(source), true).forEach(function (key) { _defineProperty(target, key, source[key]); }); } else if (Object.getOwnPropertyDescriptors) { Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)); } else { ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
 const _mesh = Symbol('mesh');
-
 const _count = Symbol('count');
-
 const _blend = Symbol('blend');
-
 const _filters = Symbol('filter');
-
 const _textures = Symbol('textures');
-
 const _textureOptions = Symbol('textureOptions');
-
 const _hasCloudColor = Symbol('cloudColor');
-
 const _hasCloudFilter = Symbol('cloudFilter');
-
 const _buffer = Symbol('buffer');
-
 function createBuffer(buffer, oldBuffer = null) {
   const transform0 = new Float32Array(3 * buffer);
   const transform1 = new Float32Array(3 * buffer);
@@ -10978,7 +10755,6 @@ function createBuffer(buffer, oldBuffer = null) {
   const frameIndex = new Uint8Array(buffer);
   const fillColor = new Uint8Array(4 * buffer);
   const strokeColor = new Uint8Array(4 * buffer);
-
   if (oldBuffer) {
     transform0.set(oldBuffer.transform0, 0);
     transform1.set(oldBuffer.transform1, 0);
@@ -10991,7 +10767,6 @@ function createBuffer(buffer, oldBuffer = null) {
     fillColor.set(oldBuffer.fillColor, 0);
     strokeColor.set(oldBuffer.strokeColor, 0);
   }
-
   return {
     bufferSize: buffer,
     transform0,
@@ -11006,7 +10781,6 @@ function createBuffer(buffer, oldBuffer = null) {
     strokeColor
   };
 }
-
 /* harmony default export */ __webpack_exports__["default"] = (class {
   constructor(mesh, amount = 1, {
     buffer = 1000
@@ -11022,66 +10796,48 @@ function createBuffer(buffer, oldBuffer = null) {
     this[_blend] = false;
     this.initBuffer();
   }
-
   initBuffer(offset = 0) {
     const amount = this[_count];
-
     for (let i = offset; i < amount; i++) {
       this[_buffer].transform0.set([1, 0, 0], i * 3);
-
       this[_buffer].transform1.set([0, 1, 0], i * 3);
-
       this[_buffer].frameIndex.set([-1], i);
-
       this[_buffer].fillColor.set([0, 0, 0, 0], i * 4);
-
       this[_buffer].strokeColor.set([0, 0, 0, 0], i * 4);
-
       this.setColorTransform(i, null);
     }
   }
-
   get bufferSize() {
     return this[_buffer].bufferSize;
   }
-
   get mesh() {
     return this[_mesh];
   }
-
   set mesh(mesh) {
     this[_mesh] = mesh;
-
     if (this[_textures]) {
       this.setTextureFrames(this[_textures], this[_textureOptions]);
     }
   }
-
   get hasCloudColor() {
     return this[_hasCloudColor];
   }
-
   get hasCloudFilter() {
     return this[_hasCloudFilter];
   }
-
   _getFilter(idx) {
     this[_filters][idx] = this[_filters][idx] || [];
     return this[_filters][idx];
   }
-
   getFilter(idx) {
     return this._getFilter(idx).join(' ');
   }
-
   get enableBlend() {
     return this[_mesh].enableBlend || this[_blend];
   }
-
   canIgnore() {
     return this[_mesh].canIgnore();
   }
-
   delete(idx) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     const {
@@ -11106,7 +10862,6 @@ function createBuffer(buffer, oldBuffer = null) {
     frameIndex.set(frameIndex.subarray(idx + 1), idx);
     fillColor.set(fillColor.subarray(4 * (idx + 1)), 4 * idx);
     strokeColor.set(strokeColor.subarray(4 * (idx + 1)), 4 * idx);
-
     for (const i in this[_filters]) {
       // eslint-disable-line no-restricted-syntax
       if (i === idx) {
@@ -11116,10 +10871,8 @@ function createBuffer(buffer, oldBuffer = null) {
         delete this[_filters][i];
       }
     }
-
     this[_count]--;
   }
-
   setColorTransform(idx, m) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     idx *= 4;
@@ -11130,7 +10883,6 @@ function createBuffer(buffer, oldBuffer = null) {
       color3,
       color4
     } = this[_buffer];
-
     if (m != null) {
       color0.set([m[0], m[5], m[10], m[15]], idx);
       color1.set([m[1], m[6], m[11], m[16]], idx);
@@ -11146,10 +10898,8 @@ function createBuffer(buffer, oldBuffer = null) {
       color3.set([0, 0, 0, 1], idx);
       color4.set([0, 0, 0, 0], idx);
     }
-
     return this;
   }
-
   getColorTransform(idx) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     idx *= 4;
@@ -11162,30 +10912,24 @@ function createBuffer(buffer, oldBuffer = null) {
     } = this[_buffer];
     return [color0[idx], color1[idx], color2[idx], color3[idx], color4[idx], color0[idx + 1], color1[idx + 1], color2[idx + 1], color3[idx + 1], color4[idx + 1], color0[idx + 2], color1[idx + 2], color2[idx + 2], color3[idx + 2], color4[idx + 2], color0[idx + 3], color1[idx + 3], color2[idx + 3], color3[idx + 3], color4[idx + 3]];
   }
-
   transformColor(idx, m) {
     let transform = this.getColorTransform(idx);
     transform = Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["multiply"])(transform, m);
     this.setColorTransform(idx, transform);
     return this;
   }
-
   setFillColor(idx, color) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     if (typeof color === 'string') color = Object(_utils_parse_color__WEBPACK_IMPORTED_MODULE_3__["default"])(color);
     if (color[3] > 0.0) this[_hasCloudColor] = true;
-
     this[_buffer].fillColor.set(color.map(c => Math.round(255 * c)), 4 * idx);
   }
-
   setStrokeColor(idx, color) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     if (typeof color === 'string') color = Object(_utils_parse_color__WEBPACK_IMPORTED_MODULE_3__["default"])(color);
     if (color[3] > 0.0) this[_hasCloudColor] = true;
-
     this[_buffer].strokeColor.set(color.map(c => Math.round(255 * c)), 4 * idx);
   }
-
   getCloudRGBA(idx) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     idx *= 4;
@@ -11202,55 +10946,38 @@ function createBuffer(buffer, oldBuffer = null) {
       stroke: `rgba(${_strokeColor.join()})`
     };
   }
-
   grayscale(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["grayscale"])(p));
-
     this._getFilter(idx).push(`grayscale(${100 * p}%)`);
   }
-
   brightness(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["brightness"])(p));
-
     this._getFilter(idx).push(`brightness(${100 * p}%)`);
   }
-
   saturate(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["saturate"])(p));
-
     this._getFilter(idx).push(`saturate(${100 * p}%)`);
   }
-
   contrast(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["contrast"])(p));
-
     this._getFilter(idx).push(`contrast(${100 * p}%)`);
   }
-
   invert(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["invert"])(p));
-
     this._getFilter(idx).push(`invert(${100 * p}%)`);
   }
-
   sepia(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["sepia"])(p));
-
     this._getFilter(idx).push(`sepia(${100 * p}%)`);
   }
-
   opacity(idx, p) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["opacity"])(p));
-
     this._getFilter(idx).push(`opacity(${100 * p}%)`);
   }
-
   hueRotate(idx, deg) {
     this.transformColor(idx, Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_1__["hueRotate"])(deg));
-
     this._getFilter(idx).push(`hue-rotate(${deg}deg)`);
   }
-
   setTransform(idx, m) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     idx *= 3;
@@ -11263,7 +10990,6 @@ function createBuffer(buffer, oldBuffer = null) {
     transform1.set([m[1], m[3], m[5]], idx);
     return this;
   }
-
   getTransform(idx) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     idx *= 3;
@@ -11274,51 +11000,40 @@ function createBuffer(buffer, oldBuffer = null) {
     const m = [transform0[idx], transform1[idx], transform0[idx + 1], transform1[idx + 1], transform0[idx + 2], transform1[idx + 2]];
     return m;
   }
-
   getTextureFrame(idx) {
     return this[_textures][this[_buffer].frameIndex[idx]];
   }
-
   setTextureFrames(frames = [], options = {}) {
     if (frames.length > 12) {
       throw new Error('Max frames exceed. Allow 12 frames.');
     }
-
     if (frames.length) {
       const mesh = this[_mesh];
       mesh.setTexture(frames[0], options);
     }
-
     this[_textures] = frames;
     this[_textureOptions] = options;
   }
-
   setFrameIndex(idx, frameIndex) {
     if (idx >= this[_count] || idx < 0) throw new Error('Out of range.');
     const len = this[_textures].length;
     if (len <= 0) throw new Error('No frames');
     this[_buffer].frameIndex[idx] = frameIndex % len;
   }
-
   get amount() {
     return this[_count];
   }
-
   set amount(value) {
     const amount = this[_count];
     if (value === amount) return;
-
     if (value > this[_buffer].bufferSize) {
       this[_buffer] = createBuffer(Math.max(value, this[_buffer].bufferSize + 1000), this[_buffer]);
     }
-
     this[_count] = value;
-
     if (value > amount) {
       this.initBuffer(amount);
     }
   }
-
   get meshData() {
     const {
       attributes,
@@ -11337,13 +11052,11 @@ function createBuffer(buffer, oldBuffer = null) {
       instanceCount: this[_count],
       enableBlend: this.enableBlend
     };
-
     if (frames.length) {
       frames.forEach((frame, i) => {
         meshData.uniforms[`u_texFrame${i}`] = frame;
       });
     }
-
     const {
       transform0,
       transform1,
@@ -11356,14 +11069,13 @@ function createBuffer(buffer, oldBuffer = null) {
       strokeColor,
       frameIndex
     } = this[_buffer];
-
     if (this[_mesh].uniforms.u_texSampler) {
       meshData.attributes.a_frameIndex = {
         data: frameIndex,
         divisor: 1
       };
-    } // console.log(this[_mesh].meshData)
-
+    }
+    // console.log(this[_mesh].meshData)
 
     meshData.attributes.a_transform0 = {
       data: transform0,
@@ -11393,7 +11105,6 @@ function createBuffer(buffer, oldBuffer = null) {
       data: color4,
       divisor: 1
     };
-
     if (this.hasCloudColor) {
       meshData.attributes.a_fillCloudColor = {
         data: fillColor,
@@ -11404,31 +11115,25 @@ function createBuffer(buffer, oldBuffer = null) {
         divisor: 1
       };
     }
-
     return meshData;
   }
-
   setProgram(program) {
     this[_mesh].setProgram(program);
   }
-
   get program() {
     return this[_mesh].program;
   }
-
   transform(idx, m) {
     const transform = this.getTransform(idx);
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(Array.of(0, 0, 0, 0, 0, 0), transform, m);
     this.setTransform(idx, m);
     return this;
   }
-
   translate(idx, [x, y]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [x, y]);
     return this.transform(idx, m);
   }
-
   rotate(idx, rad, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -11436,7 +11141,6 @@ function createBuffer(buffer, oldBuffer = null) {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(idx, m);
   }
-
   scale(idx, [x, y = x], [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -11444,7 +11148,6 @@ function createBuffer(buffer, oldBuffer = null) {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(idx, m);
   }
-
   skew(idx, [x, y = x], [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -11452,21 +11155,17 @@ function createBuffer(buffer, oldBuffer = null) {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(idx, m);
   }
-
   isPointCollision(idx, [x, y], type = 'both') {
     const m = this.getTransform(idx);
     const p = Object(_utils_math__WEBPACK_IMPORTED_MODULE_2__["transformPoint"])([x, y], gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].invert(Array.of(0, 0, 0, 0, 0, 0), m));
     return this[_mesh].isPointCollision(...p, type);
   }
-
   isPointInFill(idx, [x, y]) {
     return this.isPointCollision(idx, [x, y], 'fill');
   }
-
   isPointInStroke(idx, [x, y]) {
     return this.isPointCollision(idx, [x, y], 'stroke');
   }
-
 });
 
 /***/ }),
@@ -11487,40 +11186,35 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _math__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(26);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
-
 function multiply(a, b) {
   const out = [];
   const a00 = a[0],
-        a01 = a[1],
-        a02 = a[2],
-        a03 = a[3],
-        a04 = a[4]; // eslint-disable-line one-var-declaration-per-line
-
+    a01 = a[1],
+    a02 = a[2],
+    a03 = a[3],
+    a04 = a[4]; // eslint-disable-line one-var-declaration-per-line
   const a10 = a[5],
-        a11 = a[6],
-        a12 = a[7],
-        a13 = a[8],
-        a14 = a[9]; // eslint-disable-line one-var-declaration-per-line
-
+    a11 = a[6],
+    a12 = a[7],
+    a13 = a[8],
+    a14 = a[9]; // eslint-disable-line one-var-declaration-per-line
   const a20 = a[10],
-        a21 = a[11],
-        a22 = a[12],
-        a23 = a[13],
-        a24 = a[14]; // eslint-disable-line one-var-declaration-per-line
-
+    a21 = a[11],
+    a22 = a[12],
+    a23 = a[13],
+    a24 = a[14]; // eslint-disable-line one-var-declaration-per-line
   const a30 = a[15],
-        a31 = a[16],
-        a32 = a[17],
-        a33 = a[18],
-        a34 = a[19]; // eslint-disable-line one-var-declaration-per-line
+    a31 = a[16],
+    a32 = a[17],
+    a33 = a[18],
+    a34 = a[19]; // eslint-disable-line one-var-declaration-per-line
+
   // Cache only the current line of the second matrix
-
   let b0 = b[0],
-      b1 = b[1],
-      b2 = b[2],
-      b3 = b[3],
-      b4 = b[4]; // eslint-disable-line one-var-declaration-per-line
-
+    b1 = b[1],
+    b2 = b[2],
+    b3 = b[3],
+    b4 = b[4]; // eslint-disable-line one-var-declaration-per-line
   out[0] = b0 * a00 + b1 * a10 + b2 * a20 + b3 * a30;
   out[1] = b0 * a01 + b1 * a11 + b2 * a21 + b3 * a31;
   out[2] = b0 * a02 + b1 * a12 + b2 * a22 + b3 * a32;
@@ -11557,12 +11251,16 @@ function multiply(a, b) {
   out[18] = b0 * a03 + b1 * a13 + b2 * a23 + b3 * a33;
   out[19] = b0 * a04 + b1 * a14 + b2 * a24 + b3 * a34 + b4;
   return out;
-} // export function transformColor(color, m) {
+}
+
+// export function transformColor(color, m) {
 //   const [r, g, b, a] = color;
+
 //   color[0] = m[0] * r + m[1] * g + m[2] * b + m[3] * a + m[4];
 //   color[1] = m[5] * r + m[6] * g + m[7] * b + m[8] * a + m[9];
 //   color[2] = m[10] * r + m[11] * g + m[12] * b + m[13] * a + m[14];
 //   color[3] = m[15] * r + m[16] * g + m[17] * b + m[18] * a + m[19];
+
 //   return color;
 // }
 
@@ -11600,10 +11298,10 @@ function opacity(p) {
 function hueRotate(deg) {
   const rotation = deg / 180 * Math.PI;
   const cos = Math.cos(rotation),
-        sin = Math.sin(rotation),
-        lumR = 0.2126,
-        lumG = 0.7152,
-        lumB = 0.0722;
+    sin = Math.sin(rotation),
+    lumR = 0.2126,
+    lumG = 0.7152,
+    lumB = 0.0722;
   return [lumR + cos * (1 - lumR) + sin * -lumR, lumG + cos * -lumG + sin * -lumG, lumB + cos * -lumB + sin * (1 - lumB), 0, 0, lumR + cos * -lumR + sin * 0.143, lumG + cos * (1 - lumG) + sin * 0.140, lumB + cos * -lumB + sin * -0.283, 0, 0, lumR + cos * -lumR + sin * -(1 - lumR), lumG + cos * -lumG + sin * lumG, lumB + cos * (1 - lumB) + sin * lumB, 0, 0, 0, 0, 0, 1, 0];
 }
 
@@ -11617,7 +11315,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var color_rgba__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(32);
 /* harmony import */ var color_rgba__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(color_rgba__WEBPACK_IMPORTED_MODULE_0__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 function parseColor(colorStr) {
   const ret = color_rgba__WEBPACK_IMPORTED_MODULE_0___default()(colorStr);
@@ -11635,10 +11332,11 @@ function parseColor(colorStr) {
 
 
 var parse = __webpack_require__(33)
-var hsl = __webpack_require__(37)
-var clamp = __webpack_require__(39)
 
 module.exports = function rgba (color) {
+	// template literals
+	if (Array.isArray(color) && color.raw) color = String.raw.apply(null, arguments)
+
 	var values, i, l
 
 	//attempt to parse non-array arguments
@@ -11646,18 +11344,42 @@ module.exports = function rgba (color) {
 
 	if (!parsed.space) return []
 
+	var min = [0,0,0], max = parsed.space[0] === 'h' ? [360,100,100] : [255,255,255]
+
 	values = Array(3)
-	values[0] = clamp(parsed.values[0], 0, 255)
-	values[1] = clamp(parsed.values[1], 0, 255)
-	values[2] = clamp(parsed.values[2], 0, 255)
+	values[0] = Math.min(Math.max(parsed.values[0], min[0]), max[0])
+	values[1] = Math.min(Math.max(parsed.values[1], min[1]), max[1])
+	values[2] = Math.min(Math.max(parsed.values[2], min[2]), max[2])
 
-	if (parsed.space[0] === 'h') {
-		values = hsl.rgb(values)
-	}
+	if (parsed.space[0] === 'h') values = hsl2rgb(values)
 
-	values.push(clamp(parsed.alpha, 0, 1))
+	values.push(Math.min(Math.max(parsed.alpha, 0), 1))
 
 	return values
+}
+
+
+// excerpt from color-space/hsl
+function hsl2rgb(hsl) {
+	var h = hsl[0]/360, s = hsl[1]/100, l = hsl[2]/100, t1, t2, t3, rgb, val, i=0;
+
+	if (s === 0) return val = l * 255, [val, val, val];
+
+	t2 = l < 0.5 ? l * (1 + s) : l + s - l * s;
+	t1 = 2 * l - t2;
+
+	rgb = [0, 0, 0];
+	for (;i<3;) {
+		t3 = h + 1 / 3 * - (i - 1);
+		t3 < 0 ? t3++ : t3 > 1 && t3--;
+		val = 6 * t3 < 1 ? t1 + (t2 - t1) * 6 * t3 :
+		2 * t3 < 1 ? t2 :
+		3 * t3 < 2 ?  t1 + (t2 - t1) * (2 / 3 - t3) * 6 :
+		t1;
+		rgb[i++] = val * 255;
+	}
+
+	return rgb;
 }
 
 
@@ -11666,15 +11388,13 @@ module.exports = function rgba (color) {
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
-/* WEBPACK VAR INJECTION */(function(global) {/**
+/**
  * @module color-parse
  */
 
 
 
 var names = __webpack_require__(34)
-var isObject = __webpack_require__(35)
-var defined = __webpack_require__(36)
 
 module.exports = parse
 
@@ -11697,10 +11417,12 @@ var baseHues = {
  *
  * @return {Object} A space indicator `space`, an array `values` and `alpha`
  */
-function parse (cstr) {
+function parse(cstr) {
 	var m, parts = [], alpha = 1, space
 
 	if (typeof cstr === 'string') {
+		cstr = cstr.toLowerCase();
+
 		//keyword
 		if (names[cstr]) {
 			parts = names[cstr].slice()
@@ -11711,7 +11433,7 @@ function parse (cstr) {
 		else if (cstr === 'transparent') {
 			alpha = 0
 			space = 'rgb'
-			parts = [0,0,0]
+			parts = [0, 0, 0]
 		}
 
 		//hex
@@ -11757,12 +11479,12 @@ function parse (cstr) {
 			space = base
 			var size = base === 'cmyk' ? 4 : base === 'gray' ? 1 : 3
 			parts = m[2].trim()
-				.split(/\s*,\s*/)
+				.split(/\s*[,\/]\s*|\s+/)
 				.map(function (x, i) {
 					//<percentage>
 					if (/%$/.test(x)) {
 						//alpha
-						if (i === size)	return parseFloat(x) / 100
+						if (i === size) return parseFloat(x) / 100
 						//rgb
 						if (base === 'rgb') return parseFloat(x) * 255 / 100
 						return parseFloat(x)
@@ -11802,37 +11524,35 @@ function parse (cstr) {
 		parts = [cstr >>> 16, (cstr & 0x00ff00) >>> 8, cstr & 0x0000ff]
 	}
 
-	//object case - detects css cases of rgb and hsl
-	else if (isObject(cstr)) {
-		var r = defined(cstr.r, cstr.red, cstr.R, null)
+	//array-like
+	else if (Array.isArray(cstr) || cstr.length) {
+		parts = [cstr[0], cstr[1], cstr[2]]
+		space = 'rgb'
+		alpha = cstr.length === 4 ? cstr[3] : 1
+	}
 
-		if (r !== null) {
+	//object case - detects css cases of rgb and hsl
+	else if (cstr instanceof Object) {
+		if (cstr.r != null || cstr.red != null || cstr.R != null) {
 			space = 'rgb'
 			parts = [
-				r,
-				defined(cstr.g, cstr.green, cstr.G),
-				defined(cstr.b, cstr.blue, cstr.B)
+				cstr.r || cstr.red || cstr.R || 0,
+				cstr.g || cstr.green || cstr.G || 0,
+				cstr.b || cstr.blue || cstr.B || 0
 			]
 		}
 		else {
 			space = 'hsl'
 			parts = [
-				defined(cstr.h, cstr.hue, cstr.H),
-				defined(cstr.s, cstr.saturation, cstr.S),
-				defined(cstr.l, cstr.lightness, cstr.L, cstr.b, cstr.brightness)
+				cstr.h || cstr.hue || cstr.H || 0,
+				cstr.s || cstr.saturation || cstr.S || 0,
+				cstr.l || cstr.lightness || cstr.L || cstr.b || cstr.brightness
 			]
 		}
 
-		alpha = defined(cstr.a, cstr.alpha, cstr.opacity, 1)
+		alpha = cstr.a || cstr.alpha || cstr.opacity || 1
 
 		if (cstr.opacity != null) alpha /= 100
-	}
-
-	//array
-	else if (Array.isArray(cstr) || global.ArrayBuffer && ArrayBuffer.isView && ArrayBuffer.isView(cstr)) {
-		parts = [cstr[0], cstr[1], cstr[2]]
-		space = 'rgb'
-		alpha = cstr.length === 4 ? cstr[3] : 1
 	}
 
 	return {
@@ -11842,7 +11562,6 @@ function parse (cstr) {
 	}
 }
 
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(22)))
 
 /***/ }),
 /* 34 */
@@ -12005,195 +11724,22 @@ module.exports = {
 
 /***/ }),
 /* 35 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-var toString = Object.prototype.toString;
-
-module.exports = function (x) {
-	var prototype;
-	return toString.call(x) === '[object Object]' && (prototype = Object.getPrototypeOf(x), prototype === null || prototype === Object.getPrototypeOf({}));
-};
-
-
-/***/ }),
-/* 36 */
-/***/ (function(module, exports) {
-
-module.exports = function () {
-    for (var i = 0; i < arguments.length; i++) {
-        if (arguments[i] !== undefined) return arguments[i];
-    }
-};
-
-
-/***/ }),
-/* 37 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/**
- * @module color-space/hsl
- */
-
-
-var rgb = __webpack_require__(38);
-
-module.exports = {
-	name: 'hsl',
-	min: [0,0,0],
-	max: [360,100,100],
-	channel: ['hue', 'saturation', 'lightness'],
-	alias: ['HSL'],
-
-	rgb: function(hsl) {
-		var h = hsl[0] / 360,
-				s = hsl[1] / 100,
-				l = hsl[2] / 100,
-				t1, t2, t3, rgb, val;
-
-		if (s === 0) {
-			val = l * 255;
-			return [val, val, val];
-		}
-
-		if (l < 0.5) {
-			t2 = l * (1 + s);
-		}
-		else {
-			t2 = l + s - l * s;
-		}
-		t1 = 2 * l - t2;
-
-		rgb = [0, 0, 0];
-		for (var i = 0; i < 3; i++) {
-			t3 = h + 1 / 3 * - (i - 1);
-			if (t3 < 0) {
-				t3++;
-			}
-			else if (t3 > 1) {
-				t3--;
-			}
-
-			if (6 * t3 < 1) {
-				val = t1 + (t2 - t1) * 6 * t3;
-			}
-			else if (2 * t3 < 1) {
-				val = t2;
-			}
-			else if (3 * t3 < 2) {
-				val = t1 + (t2 - t1) * (2 / 3 - t3) * 6;
-			}
-			else {
-				val = t1;
-			}
-
-			rgb[i] = val * 255;
-		}
-
-		return rgb;
-	}
-};
-
-
-//extend rgb
-rgb.hsl = function(rgb) {
-	var r = rgb[0]/255,
-			g = rgb[1]/255,
-			b = rgb[2]/255,
-			min = Math.min(r, g, b),
-			max = Math.max(r, g, b),
-			delta = max - min,
-			h, s, l;
-
-	if (max === min) {
-		h = 0;
-	}
-	else if (r === max) {
-		h = (g - b) / delta;
-	}
-	else if (g === max) {
-		h = 2 + (b - r) / delta;
-	}
-	else if (b === max) {
-		h = 4 + (r - g)/ delta;
-	}
-
-	h = Math.min(h * 60, 360);
-
-	if (h < 0) {
-		h += 360;
-	}
-
-	l = (min + max) / 2;
-
-	if (max === min) {
-		s = 0;
-	}
-	else if (l <= 0.5) {
-		s = delta / (max + min);
-	}
-	else {
-		s = delta / (2 - max - min);
-	}
-
-	return [h, s * 100, l * 100];
-};
-
-
-/***/ }),
-/* 38 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/**
- * RGB space.
- *
- * @module  color-space/rgb
- */
-
-
-module.exports = {
-	name: 'rgb',
-	min: [0,0,0],
-	max: [255,255,255],
-	channel: ['red', 'green', 'blue'],
-	alias: ['RGB']
-};
-
-
-/***/ }),
-/* 39 */
-/***/ (function(module, exports) {
-
-module.exports = clamp
-
-function clamp(value, min, max) {
-  return min < max
-    ? (value < min ? min : value > max ? max : value)
-    : (value < max ? max : value > min ? min : value)
-}
-
-
-/***/ }),
-/* 40 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Figure2D; });
-/* harmony import */ var parse_svg_path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(41);
+/* harmony import */ var parse_svg_path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(36);
 /* harmony import */ var parse_svg_path__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(parse_svg_path__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(42);
+/* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
 /* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(bound_points__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var abs_svg_path__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(43);
+/* harmony import */ var abs_svg_path__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(38);
 /* harmony import */ var abs_svg_path__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(abs_svg_path__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var _normalize_svg_path__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(44);
-/* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(46);
+/* harmony import */ var _normalize_svg_path__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(39);
+/* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(41);
 /* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_svg_path_contours__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var _utils_contours__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(53);
-/* harmony import */ var _utils_ellipse__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(55);
+/* harmony import */ var _utils_contours__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(48);
+/* harmony import */ var _utils_ellipse__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(50);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
@@ -12202,16 +11748,10 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
-
-
 const _contours = Symbol('contours');
-
 const _path = Symbol('path');
-
 const _simplify = Symbol('simplify');
-
 const _scale = Symbol('scale');
-
 const PI2 = 2 * Math.PI;
 class Figure2D {
   constructor(options = {}) {
@@ -12223,10 +11763,8 @@ class Figure2D {
     this[_simplify] = options.simplify != null ? options.simplify : 0;
     this[_scale] = options.scale != null ? options.scale : 2;
   }
-
   get contours() {
     let ret = null;
-
     if (!this[_contours] && this[_path]) {
       const path = Object(_normalize_svg_path__WEBPACK_IMPORTED_MODULE_3__["default"])(abs_svg_path__WEBPACK_IMPORTED_MODULE_2___default()(this[_path]));
       this[_contours] = _svg_path_contours__WEBPACK_IMPORTED_MODULE_4___default()(path, this[_scale], this[_simplify]);
@@ -12234,116 +11772,87 @@ class Figure2D {
       this[_contours].simplify = this[_simplify];
       this[_contours].scale = this[_scale];
     }
-
     if (this[_contours]) {
       ret = this[_contours].map(c => [...c]);
       ret.path = this[_contours].path;
       ret.simplify = this[_contours].simplify;
       ret.scale = this[_contours].scale;
     }
-
     return ret;
   }
-
   get path() {
     return this[_path];
   }
-
   get simplify() {
     return this[_simplify];
   }
-
   get boundingBox() {
     const contours = this.contours;
-
     if (contours && contours.length) {
       const points = contours.reduce((a, b) => [...a, ...b]);
       return bound_points__WEBPACK_IMPORTED_MODULE_1___default()(points);
     }
-
     return [[0, 0], [0, 0]];
   }
-
   get boundingCenter() {
     const bound = this.boundingBox;
-
     if (bound) {
       return [0.5 * (bound[0][0] + bound[1][0]), 0.5 * (bound[0][1] + bound[1][1])];
     }
-
     return [0, 0];
   }
-
   normalize(x0 = 0, y0 = 0) {
     const path = Object(_normalize_svg_path__WEBPACK_IMPORTED_MODULE_3__["default"])(abs_svg_path__WEBPACK_IMPORTED_MODULE_2___default()(this[_path])).map(([cmd, ...args]) => {
       const transformed = [cmd];
-
       for (let i = 0; i < args.length; i += 2) {
         const x = args[i] - x0,
-              y = args[i + 1] - y0;
+          y = args[i + 1] - y0;
         transformed.push(x, y);
       }
-
       return transformed;
     });
     this.beginPath();
-
     this[_path].push(...path);
-
     return this;
   }
-
   getPointAtLength(length) {
     if (this.contours) {
       return Object(_utils_contours__WEBPACK_IMPORTED_MODULE_5__["getPointAtLength"])(this[_contours], length);
     }
-
     return null;
   }
-
   getTotalLength() {
     if (this.contours) {
       return Object(_utils_contours__WEBPACK_IMPORTED_MODULE_5__["getTotalLength"])(this[_contours]);
     }
-
     return 0;
   }
-
   addPath(path) {
     this[_contours] = null;
     if (typeof path === 'string') path = parse_svg_path__WEBPACK_IMPORTED_MODULE_0___default()(path);
-
     this[_path].push(...path);
   }
-
   beginPath() {
     this[_path] = [];
     this[_contours] = null;
   }
-
   clear() {
     this.beginPath();
   }
-
   ellipse(x, y, radiusX, radiusY, rotation, startAngle, endAngle, anticlockwise = 0) {
     startAngle += rotation;
     endAngle += rotation;
     if (radiusX <= 0 || radiusY <= 0 || endAngle === startAngle) return;
-
     if (endAngle < startAngle) {
       endAngle = startAngle + PI2 + (endAngle - startAngle) % PI2;
     }
-
     if (endAngle - startAngle > PI2) {
       endAngle = startAngle + PI2;
     }
-
     const delta = endAngle - startAngle;
-
     if (delta >= PI2) {
       endAngle -= 1e-3;
     }
-
     let path = this[_path].length > 0 && delta < PI2 ? 'L' : 'M';
     const startPoint = Object(_utils_ellipse__WEBPACK_IMPORTED_MODULE_6__["getPoint"])(x, y, radiusX, radiusY, startAngle);
     const endPoint = Object(_utils_ellipse__WEBPACK_IMPORTED_MODULE_6__["getPoint"])(x, y, radiusX, radiusY, endAngle);
@@ -12352,71 +11861,53 @@ class Figure2D {
     if (anticlockwise) largeArcFlag = 1 - largeArcFlag;
     path += startPoint.join(' ');
     path += `A${radiusX} ${radiusY} 0 ${largeArcFlag} ${sweepFlag} ${endPoint.join(' ')}`;
-
     if (delta >= PI2) {
       path += 'Z';
     }
-
     this.addPath(path);
   }
-
   arc(x, y, radius, startAngle, endAngle, anticlockwise = 0) {
     return this.ellipse(x, y, radius, radius, 0, startAngle, endAngle, anticlockwise);
   }
-
   arcTo(rx, ry, xAxisRotation, largeArcFlag, sweepFlag, x, y) {
     this[_contours] = null;
-
     this[_path].push(['A', rx, ry, xAxisRotation, largeArcFlag, sweepFlag, x, y]);
   }
-
   moveTo(x, y) {
     this[_contours] = null;
-
     this[_path].push(['M', x, y]);
   }
-
   lineTo(x, y) {
     this[_contours] = null;
-
     this[_path].push(['L', x, y]);
   }
-
   bezierCurveTo(x1, y1, x2, y2, x, y) {
     this[_contours] = null;
-
     this[_path].push(['C', x1, y1, x2, y2, x, y]);
   }
-
   quadraticCurveTo(x1, y1, x, y) {
     this[_contours] = null;
-
     this[_path].push(['Q', x1, y1, x, y]);
   }
-
   rect(x, y, width, height) {
     const path = `M${x} ${y}L${x + width} ${y}L${x + width} ${y + height}L${x} ${y + height}Z`;
     this.addPath(path);
   }
-
   closePath() {
     this[_contours] = null;
     let lastPath = [];
     const len = this[_path].length;
-
     if (len > 0) {
       lastPath = this[_path][len - 1];
     }
-
     if (lastPath[0] !== 'Z' && lastPath[0] !== 'z') {
       this[_path].push(['Z']);
     }
   }
-
 }
 
 /***/ }),
-/* 41 */
+/* 36 */
 /***/ (function(module, exports) {
 
 
@@ -12479,7 +11970,7 @@ function parseValues(args) {
 
 
 /***/ }),
-/* 42 */
+/* 37 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -12507,7 +11998,7 @@ function findBounds(points) {
 }
 
 /***/ }),
-/* 43 */
+/* 38 */
 /***/ (function(module, exports) {
 
 
@@ -12580,19 +12071,18 @@ function absolutize(path){
 
 
 /***/ }),
-/* 44 */
+/* 39 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return normalize; });
-/* harmony import */ var _a2c__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(45);
+/* harmony import */ var _a2c__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(40);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // https://github.com/jkroso/normalize-svg-path
 
-/* eslint-disable */
 
+/* eslint-disable */
 function normalize(path) {
   // init state
   var prev;
@@ -12605,17 +12095,14 @@ function normalize(path) {
   var quadY = null;
   var x = 0;
   var y = 0;
-
   for (var i = 0, len = path.length; i < len; i++) {
     var seg = path[i];
     var command = seg[0];
-
     switch (command) {
       case 'M':
         startX = seg[1];
         startY = seg[2];
         break;
-
       case 'A':
         var curves = Object(_a2c__WEBPACK_IMPORTED_MODULE_0__["default"])(x, y, seg[6], seg[7], seg[4], seg[5], seg[1], seg[2], seg[3]);
         if (!curves.length) continue;
@@ -12630,70 +12117,55 @@ function normalize(path) {
             y
           };
         });
-
         for (var j = 0, c; j < curves.length; j++) {
           c = curves[j];
           seg = ['C', c.x1, c.y1, c.x2, c.y2, c.x, c.y];
           if (j < curves.length - 1) result.push(seg);
         }
-
         break;
-
       case 'S':
         // default control point
         var cx = x;
         var cy = y;
-
         if (prev == 'C' || prev == 'S') {
           cx += cx - bezierX; // reflect the previous command's control
-
           cy += cy - bezierY; // point relative to the current point
         }
-
         seg = ['C', cx, cy, seg[1], seg[2], seg[3], seg[4]];
         break;
-
       case 'T':
         if (prev == 'Q' || prev == 'T') {
           quadX = x * 2 - quadX; // as with 'S' reflect previous control point
-
           quadY = y * 2 - quadY;
         } else {
           quadX = x;
           quadY = y;
         }
-
         seg = quadratic(x, y, quadX, quadY, seg[1], seg[2]);
         break;
-
       case 'Q':
         quadX = seg[1];
         quadY = seg[2];
         seg = quadratic(x, y, seg[1], seg[2], seg[3], seg[4]);
         break;
-
       case 'L':
         seg = line(x, y, seg[1], seg[2]);
         break;
-
       case 'H':
         seg = line(x, y, seg[1], y);
         break;
-
       case 'V':
         seg = line(x, y, x, seg[1]);
         break;
-
       case 'Z':
         seg = line(x, y, startX, startY);
         break;
-    } // update state
+    }
 
-
+    // update state
     prev = command;
     x = seg[seg.length - 2];
     y = seg[seg.length - 1];
-
     if (seg.length > 4) {
       bezierX = seg[seg.length - 4];
       bezierY = seg[seg.length - 3];
@@ -12701,65 +12173,62 @@ function normalize(path) {
       bezierX = x;
       bezierY = y;
     }
-
     result.push(seg);
   }
-
   return result;
 }
-
 function line(x1, y1, x2, y2) {
   return ['C', x1, y1, x2, y2, x2, y2];
 }
-
 function quadratic(x1, y1, cx, cy, x2, y2) {
   return ['C', x1 / 3 + 2 / 3 * cx, y1 / 3 + 2 / 3 * cy, x2 / 3 + 2 / 3 * cx, y2 / 3 + 2 / 3 * cy, x2, y2];
 }
 /* eslint-enable */
 
 /***/ }),
-/* 45 */
+/* 40 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return a2c; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // https://github.com/colinmeinke/svg-arc-to-cubic-bezier
 //
 // Convert an arc to a sequence of cubic bézier curves
 //
+
 const TAU = Math.PI * 2;
+
 /* eslint-disable space-infix-ops */
+
 // Calculate an angle between two unit vectors
 //
 // Since we measure angle between radii of circular arcs,
 // we can use simplified math (without length normalization)
 //
-
 function unit_vector_angle(ux, uy, vx, vy) {
   const sign = ux * vy - uy * vx < 0 ? -1 : 1;
-  let dot = ux * vx + uy * vy; // Add this to work with arbitrary vectors:
-  // dot /= Math.sqrt(ux * ux + uy * uy) * Math.sqrt(vx * vx + vy * vy);
-  // rounding errors, e.g. -1.0000000000000002 can screw up this
+  let dot = ux * vx + uy * vy;
 
+  // Add this to work with arbitrary vectors:
+  // dot /= Math.sqrt(ux * ux + uy * uy) * Math.sqrt(vx * vx + vy * vy);
+
+  // rounding errors, e.g. -1.0000000000000002 can screw up this
   if (dot > 1.0) {
     dot = 1.0;
   }
-
   if (dot < -1.0) {
     dot = -1.0;
   }
-
   return sign * Math.acos(dot);
-} // Convert from endpoint to center parameterization,
+}
+
+// Convert from endpoint to center parameterization,
 // see http://www.w3.org/TR/SVG11/implnote.html#ArcImplementationNotes
 //
 // Return [cx, cy, theta1, delta_theta]
 //
-
-
 function get_arc_center(x1, y1, x2, y2, fa, fs, rx, ry, sin_phi, cos_phi) {
   // Step 1.
   //
@@ -12772,56 +12241,54 @@ function get_arc_center(x1, y1, x2, y2, fa, fs, rx, ry, sin_phi, cos_phi) {
   const rx_sq = rx * rx;
   const ry_sq = ry * ry;
   const x1p_sq = x1p * x1p;
-  const y1p_sq = y1p * y1p; // Step 2.
+  const y1p_sq = y1p * y1p;
+
+  // Step 2.
   //
   // Compute coordinates of the centre of this ellipse (cx', cy')
   // in the new coordinate system.
   //
-
   let radicant = rx_sq * ry_sq - rx_sq * y1p_sq - ry_sq * x1p_sq;
-
   if (radicant < 0) {
     // due to rounding errors it might be e.g. -1.3877787807814457e-17
     radicant = 0;
   }
-
   radicant /= rx_sq * y1p_sq + ry_sq * x1p_sq;
   radicant = Math.sqrt(radicant) * (fa === fs ? -1 : 1);
   const cxp = radicant * rx / ry * y1p;
-  const cyp = radicant * -ry / rx * x1p; // Step 3.
+  const cyp = radicant * -ry / rx * x1p;
+
+  // Step 3.
   //
   // Transform back to get centre coordinates (cx, cy) in the original
   // coordinate system.
   //
-
   const cx = cos_phi * cxp - sin_phi * cyp + (x1 + x2) / 2;
-  const cy = sin_phi * cxp + cos_phi * cyp + (y1 + y2) / 2; // Step 4.
+  const cy = sin_phi * cxp + cos_phi * cyp + (y1 + y2) / 2;
+
+  // Step 4.
   //
   // Compute angles (theta1, delta_theta).
   //
-
   const v1x = (x1p - cxp) / rx;
   const v1y = (y1p - cyp) / ry;
   const v2x = (-x1p - cxp) / rx;
   const v2y = (-y1p - cyp) / ry;
   const theta1 = unit_vector_angle(1, 0, v1x, v1y);
   let delta_theta = unit_vector_angle(v1x, v1y, v2x, v2y);
-
   if (fs === 0 && delta_theta > 0) {
     delta_theta -= TAU;
   }
-
   if (fs === 1 && delta_theta < 0) {
     delta_theta += TAU;
   }
-
   return [cx, cy, theta1, delta_theta];
-} //
+}
+
+//
 // Approximate one unit arc segment with bézier curves,
 // see http://math.stackexchange.com/questions/873224
 //
-
-
 function approximate_unit_arc(theta1, delta_theta) {
   const alpha = 4 / 3 * Math.tan(delta_theta / 4);
   const x1 = Math.cos(theta1);
@@ -12830,106 +12297,98 @@ function approximate_unit_arc(theta1, delta_theta) {
   const y2 = Math.sin(theta1 + delta_theta);
   return [x1, y1, x1 - y1 * alpha, y1 + x1 * alpha, x2 + y2 * alpha, y2 - x2 * alpha, x2, y2];
 }
-
 function a2c(x1, y1, x2, y2, fa, fs, rx, ry, phi) {
   const sin_phi = Math.sin(phi * TAU / 360);
-  const cos_phi = Math.cos(phi * TAU / 360); // Make sure radii are valid
-  //
+  const cos_phi = Math.cos(phi * TAU / 360);
 
+  // Make sure radii are valid
+  //
   const x1p = cos_phi * (x1 - x2) / 2 + sin_phi * (y1 - y2) / 2;
   const y1p = -sin_phi * (x1 - x2) / 2 + cos_phi * (y1 - y2) / 2;
-
   if (x1p === 0 && y1p === 0) {
     // we're asked to draw line to itself
     return [];
   }
-
   if (rx === 0 || ry === 0) {
     // one of the radii is zero
     return [];
-  } // Compensate out-of-range radii
+  }
+
+  // Compensate out-of-range radii
   //
-
-
   rx = Math.abs(rx);
   ry = Math.abs(ry);
   const lambda = x1p * x1p / (rx * rx) + y1p * y1p / (ry * ry);
-
   if (lambda > 1) {
     rx *= Math.sqrt(lambda);
     ry *= Math.sqrt(lambda);
-  } // Get center parameters (cx, cy, theta1, delta_theta)
+  }
+
+  // Get center parameters (cx, cy, theta1, delta_theta)
   //
-
-
   const cc = get_arc_center(x1, y1, x2, y2, fa, fs, rx, ry, sin_phi, cos_phi);
   const result = [];
   let theta1 = cc[2];
-  let delta_theta = cc[3]; // Split an arc to multiple segments, so each segment
+  let delta_theta = cc[3];
+
+  // Split an arc to multiple segments, so each segment
   // will be less than τ/4 (= 90°)
   //
-
   const segments = Math.max(Math.ceil(Math.abs(delta_theta) / (TAU / 4)), 1);
   delta_theta /= segments;
-
   for (let i = 0; i < segments; i++) {
     result.push(approximate_unit_arc(theta1, delta_theta));
     theta1 += delta_theta;
-  } // We have a bezier approximation of a unit circle,
+  }
+
+  // We have a bezier approximation of a unit circle,
   // now need to transform back to the original ellipse
   //
-
-
   return result.map(curve => {
     for (let i = 0; i < curve.length; i += 2) {
       let x = curve[i + 0];
-      let y = curve[i + 1]; // scale
+      let y = curve[i + 1];
 
+      // scale
       x *= rx;
-      y *= ry; // rotate
+      y *= ry;
 
+      // rotate
       const xp = cos_phi * x - sin_phi * y;
-      const yp = sin_phi * x + cos_phi * y; // translate
+      const yp = sin_phi * x + cos_phi * y;
 
+      // translate
       curve[i + 0] = xp + cc[0];
       curve[i + 1] = yp + cc[1];
     }
-
     return curve;
   });
 }
 
 /***/ }),
-/* 46 */
+/* 41 */
 /***/ (function(module, exports, __webpack_require__) {
 
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // https://github.com/mattdesl/svg-path-contours
-
 /* eslint-disable */
-var bezier = __webpack_require__(47);
 
+var bezier = __webpack_require__(42);
 var {
   copy
-} = __webpack_require__(49);
-
-var simplify = __webpack_require__(50);
-
+} = __webpack_require__(44);
+var simplify = __webpack_require__(45);
 function set(out, x, y) {
   out[0] = x;
   out[1] = y;
   return out;
 }
-
 var tmp1 = [0, 0],
-    tmp2 = [0, 0],
-    tmp3 = [0, 0];
-
+  tmp2 = [0, 0],
+  tmp3 = [0, 0];
 function bezierTo(points, scale, start, seg) {
   bezier(start, set(tmp1, seg[1], seg[2]), set(tmp2, seg[3], seg[4]), set(tmp3, seg[5], seg[6]), scale, points);
 }
-
 module.exports = function contours(svg, scale, simp) {
   var paths = [];
   var points = [];
@@ -12937,7 +12396,6 @@ module.exports = function contours(svg, scale, simp) {
   svg.forEach(function (segment, i, self) {
     if (segment[0] === 'M') {
       copy(pen, segment.slice(1));
-
       if (points.length > 0) {
         paths.push(points);
         points = [];
@@ -12956,13 +12414,13 @@ module.exports = function contours(svg, scale, simp) {
 };
 
 /***/ }),
-/* 47 */
+/* 42 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(48)()
+module.exports = __webpack_require__(43)()
 
 /***/ }),
-/* 48 */
+/* 43 */
 /***/ (function(module, exports) {
 
 function clone(point) { //TODO: use gl-vec2 for this
@@ -13165,7 +12623,7 @@ module.exports = function createBezierBuilder(opt) {
 
 
 /***/ }),
-/* 49 */
+/* 44 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -13185,16 +12643,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
-
-
 function clone(arr) {
   return [arr[0], arr[1]];
 }
-
 function create() {
   return [0, 0];
 }
-
 const copy = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].copy;
 const scaleAndAdd = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].scaleAndAdd;
 const dot = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].dot;
@@ -13205,25 +12659,24 @@ const add = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].add;
 const normalize = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].normalize;
 const set = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].set;
 const tmp = create();
-
 function computeMiter(tangent, miter, lineA, lineB, halfThick) {
   // get tangent line
   add(tangent, lineA, lineB);
-  normalize(tangent, tangent); // get miter as a unit vector
+  normalize(tangent, tangent);
 
+  // get miter as a unit vector
   set(miter, -tangent[1], tangent[0]);
-  set(tmp, -lineA[1], lineA[0]); // get the necessary length of our miter
+  set(tmp, -lineA[1], lineA[0]);
 
+  // get the necessary length of our miter
   const miterLen = halfThick / dot(miter, tmp);
   return Math.abs(miterLen); // avoid -Infinity
 }
-
 function normal(out, dir) {
   // get perpendicular
   set(out, -dir[1], dir[0]);
   return out;
 }
-
 function direction(out, a, b) {
   // get unit dir of two lines
   sub(out, a, b);
@@ -13232,13 +12685,12 @@ function direction(out, a, b) {
 }
 
 
-
 /***/ }),
-/* 50 */
+/* 45 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var simplifyRadialDist = __webpack_require__(51)
-var simplifyDouglasPeucker = __webpack_require__(52)
+var simplifyRadialDist = __webpack_require__(46)
+var simplifyDouglasPeucker = __webpack_require__(47)
 
 //simplifies using both algorithms
 module.exports = function simplify(points, tolerance) {
@@ -13251,7 +12703,7 @@ module.exports.radialDistance = simplifyRadialDist;
 module.exports.douglasPeucker = simplifyDouglasPeucker;
 
 /***/ }),
-/* 51 */
+/* 46 */
 /***/ (function(module, exports) {
 
 function getSqDist(p1, p2) {
@@ -13287,7 +12739,7 @@ module.exports = function simplifyRadialDist(points, tolerance) {
 }
 
 /***/ }),
-/* 52 */
+/* 47 */
 /***/ (function(module, exports) {
 
 // square distance from a point to a segment
@@ -13355,7 +12807,7 @@ module.exports = function simplifyDouglasPeucker(points, tolerance) {
 
 
 /***/ }),
-/* 53 */
+/* 48 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -13363,16 +12815,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getTotalLength", function() { return getTotalLength; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getPointAtLength", function() { return getPointAtLength; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getDashContours", function() { return getDashContours; });
-/* harmony import */ var _positions__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(54);
+/* harmony import */ var _positions__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(49);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 function getTotalLength(contours) {
   if (contours.totalLength != null) return contours.totalLength;
   let length = 0;
   contours.forEach(points => {
     let s = points[0];
-
     for (let i = 1; i < points.length; i++) {
       const p = points[i];
       length += Object(_positions__WEBPACK_IMPORTED_MODULE_0__["distance"])(s, p);
@@ -13382,20 +12832,15 @@ function getTotalLength(contours) {
   contours.totalLength = length;
   return length;
 }
-
 function splitContours(contours, length, rest = true) {
   length = Number(length);
-
   if (!Number.isFinite(length)) {
     throw new TypeError('Failed to execute \'getPointAtLength\' on figure: The provided float value is non-finite.');
   }
-
   if (length <= 0) {
     throw new TypeError('Length must > 0');
   }
-
   const contoursLength = getTotalLength(contours);
-
   if (length >= contoursLength) {
     const points = contours[contours.length - 1];
     const p0 = points[points.length - 2];
@@ -13410,18 +12855,14 @@ function splitContours(contours, length, rest = true) {
       }
     };
   }
-
   const current = [];
-
   for (let i = 0; i < contours.length; i++) {
     current[i] = [];
     const points = contours[i];
     let p0 = points[0];
-
     for (let j = 1; j < points.length; j++) {
       const p1 = points[j];
       const d = Object(_positions__WEBPACK_IMPORTED_MODULE_0__["distance"])(p0, p1);
-
       if (length < d) {
         const p = length / d;
         const angle = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]);
@@ -13432,55 +12873,44 @@ function splitContours(contours, length, rest = true) {
         };
         current[i].push(p0);
         if (length > 0) current[i].push([point.x, point.y]);
-
         if (!rest) {
           return {
             current,
             point
           };
         }
-
         const restContours = [];
         const o = i;
-
         for (; i < contours.length; i++) {
           restContours[i - o] = [];
           if (i === o) restContours[0].push([point.x, point.y]);
-
           for (; j < points.length; j++) {
             restContours[i - o].push(points[j]);
           }
-
           j = 0;
         }
-
         return {
           current,
           point,
           rest: restContours
         };
       }
-
       length -= d;
       current[i].push(p0);
       p0 = p1;
     }
   }
 }
-
 function getPointAtLength(contours, length) {
   length = Number(length);
-
   if (!Number.isFinite(length)) {
     throw new TypeError('Failed to execute \'getPointAtLength\' on figure: The provided float value is non-finite.');
   }
-
   if (contours.length <= 0) return {
     x: 0,
     y: 0,
     angle: 0
   };
-
   if (length <= 0) {
     const p0 = contours[0][0];
     const p1 = contours[0][1];
@@ -13491,7 +12921,6 @@ function getPointAtLength(contours, length) {
       angle
     };
   }
-
   return splitContours(contours, length, false).point;
 }
 function getDashContours(contours, lineDash, lineDashOffset) {
@@ -13500,31 +12929,26 @@ function getDashContours(contours, lineDash, lineDashOffset) {
   let rest = contours;
   const splitedContours = [];
   const lineDashLen = lineDash.length;
-
   if (lineDashOffset > 0) {
     do {
       lineDashOffset -= lineDash[idx % lineDashLen];
       idx++;
     } while (lineDashOffset > 0);
-
     if (lineDashOffset < 0) {
       dash = -lineDashOffset;
       idx--;
     }
   } else if (lineDashOffset < 0) {
     idx = -1;
-
     do {
       lineDashOffset += lineDash[idx % lineDashLen + lineDashLen - 1];
       idx--;
     } while (lineDashOffset < 0);
-
     if (lineDashOffset >= 0) {
       idx++;
       dash = lineDash[idx % lineDashLen + lineDashLen - 1] - lineDashOffset;
     }
   }
-
   do {
     const splited = splitContours(rest, dash);
     rest = splited.rest;
@@ -13533,12 +12957,11 @@ function getDashContours(contours, lineDash, lineDashOffset) {
     if (dashIndex < 0) dashIndex += lineDashLen;
     dash = lineDash[dashIndex];
   } while (rest);
-
   return splitedContours;
 }
 
 /***/ }),
-/* 54 */
+/* 49 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -13546,16 +12969,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "normalize", function() { return normalize; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "distance", function() { return distance; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function normalize([x, y, z], w, h, d) {
   x = x * 2 / w - 1;
   y = 1 - y * 2 / h;
-
   if (Number.isFinite(d)) {
     z = z * 2 / d - 1;
     return [x, y, z];
   }
-
   return [x, y];
 }
 function distance([x1, y1, z1 = 0], [x2, y2, z2 = 0]) {
@@ -13563,21 +12983,19 @@ function distance([x1, y1, z1 = 0], [x2, y2, z2 = 0]) {
 }
 
 /***/ }),
-/* 55 */
+/* 50 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getPoint", function() { return getPoint; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // 根据椭圆旋转角度求椭圆上的点
 const PI2 = Math.PI * 2;
 function getPoint(x0, y0, a, b, theta) {
   theta %= PI2;
   if (theta < 0) theta += PI2;
   const k = Math.tan(theta);
-
   if (Math.abs(k) < 1e5) {
     // y - y0 = k (x - x0)
     // y = k x + (y0 - k x0)
@@ -13590,44 +13008,39 @@ function getPoint(x0, y0, a, b, theta) {
     const y = k * x + c;
     return [x, y];
   }
-
   if (theta < Math.PI) {
     return [x0, y0 + b];
   }
-
   return [x0, y0 - b];
 }
 
 /***/ }),
-/* 56 */
+/* 51 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Mesh2D; });
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
-/* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(42);
+/* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(37);
 /* harmony import */ var bound_points__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(bound_points__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _extrude_contours__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(57);
+/* harmony import */ var _extrude_contours__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(52);
 /* harmony import */ var _utils_flatten_meshes__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(28);
 /* harmony import */ var _utils_vector_to_rgba__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(24);
 /* harmony import */ var _utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(30);
-/* harmony import */ var _utils_transform__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(59);
-/* harmony import */ var _utils_contours__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(53);
-/* harmony import */ var _triangulate_contours__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(60);
+/* harmony import */ var _utils_transform__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(54);
+/* harmony import */ var _utils_contours__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(48);
+/* harmony import */ var _triangulate_contours__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(55);
 /* harmony import */ var _triangulate_contours__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_triangulate_contours__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(46);
+/* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(41);
 /* harmony import */ var _svg_path_contours__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_svg_path_contours__WEBPACK_IMPORTED_MODULE_9__);
 /* harmony import */ var _utils_parse_color__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(31);
-/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(40);
+/* harmony import */ var _figure2d__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(35);
 /* harmony import */ var _utils_env__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(21);
+const _excluded = ["width", "height"];
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
 
 
 
@@ -13642,50 +13055,30 @@ function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) r
 
 
 const _mesh = Symbol('mesh');
-
 const _contours = Symbol('contours');
-
 const _stroke = Symbol('stroke');
-
 const _fill = Symbol('fill');
-
 const _strokeColor = Symbol('strokeColor');
-
 const _fillColor = Symbol('fillColor');
-
 const _transform = Symbol('transform');
-
 const _invertTransform = Symbol('invertTransform');
-
 const _uniforms = Symbol('uniforms');
-
 const _texOptions = Symbol('texOptions');
-
 const _blend = Symbol('blend');
-
 const _applyTexture = Symbol('applyTexture');
-
 const _applyTransform = Symbol('applyTransform');
-
 const _applyGradientTransform = Symbol('applyGradientTransform');
-
 const _applyProgram = Symbol('applyProgram');
-
 const _gradient = Symbol('gradient');
-
 const _filter = Symbol('filter');
-
 const _opacity = Symbol('opacity');
-
 const _program = Symbol('program');
-
 const _attributes = Symbol('attributes');
-
 const _pass = Symbol('pass');
-
 const _clipContext = Symbol('clipContext');
+const _applyClipPath = Symbol('applyClipPath');
 
-const _applyClipPath = Symbol('applyClipPath'); // function normalizePoints(points, bound) {
+// function normalizePoints(points, bound) {
 //   const [w, h] = bound[1];
 //   for(let i = 0; i < points.length; i++) {
 //     const point = points[i];
@@ -13694,20 +13087,16 @@ const _applyClipPath = Symbol('applyClipPath'); // function normalizePoints(poin
 //   }
 // }
 
-
 function generateUV(bounds, positions) {
   const [w, h] = [bounds[1][0] - bounds[0][0], bounds[1][1] - bounds[0][1]];
   const ret = [];
-
   for (let j = 0; j < positions.length; j++) {
     const p = positions[j];
     const uv = [(p[0] - bounds[0][0]) / w, 1 - (p[1] - bounds[0][1]) / h];
     ret.push(uv);
   }
-
   return ret;
 }
-
 function getTexCoord([x, y], [ox, oy, w, h], {
   scale
 }) {
@@ -13717,10 +13106,8 @@ function getTexCoord([x, y], [ox, oy, w, h], {
     x -= ox;
     y += oy;
   }
-
   return [x, y, 0];
 }
-
 function accurate(path, scale, simplify) {
   const contours = _svg_path_contours__WEBPACK_IMPORTED_MODULE_9___default()(path, scale, simplify);
   contours.path = path;
@@ -13728,7 +13115,6 @@ function accurate(path, scale, simplify) {
   contours.scale = scale;
   return contours;
 }
-
 class Mesh2D {
   constructor(figure) {
     this[_stroke] = null;
@@ -13744,34 +13130,27 @@ class Mesh2D {
     this[_attributes] = {};
     this[_pass] = [];
   }
-
   get contours() {
     return this[_contours];
   }
-
   set contours(contours) {
     this[_mesh] = null;
     this[_contours] = contours;
     const scale = contours.scale;
     const acc = this.transformScale / scale;
-
     if (acc > 1.5) {
       this.accurate(this.transformScale);
     }
   }
-
   setProgram(program) {
     this[_program] = program;
-
     if (this[_mesh]) {
       this[_applyProgram](program);
     }
   }
-
   get program() {
     return this[_program];
   }
-
   setAttribute(key, setter) {
     if (setter == null) {
       delete this[_attributes][key];
@@ -13779,58 +13158,44 @@ class Mesh2D {
       this[_attributes][key] = setter;
     }
   }
-
   getOpacity() {
     return this[_opacity];
   }
-
   setOpacity(value) {
     if (value < 0 || value > 1.0) throw new TypeError('Invalid opacity value.');
-
     if (this[_mesh]) {
       this[_mesh].positions.forEach(p => {
         p[2] = 1 / p[2] > 0 ? value : -value;
       });
     }
-
     this[_opacity] = value;
   }
-
   setClipPath(path) {
     this.clipPath = path;
-
     if (this[_uniforms].u_clipSampler) {
       this[_uniforms].u_clipSampler.delete();
     }
-
     this.setUniforms({
       u_clipSampler: null
     });
-
     if (this[_mesh]) {
       delete this[_mesh].attributes.a_clipUV;
     }
-
     if (path && this[_mesh]) {
       this[_applyClipPath]();
     }
   }
-
   [_applyClipPath]() {
     if (this.clipPath) {
       if (!this[_clipContext]) {
         this[_clipContext] = _utils_env__WEBPACK_IMPORTED_MODULE_12__["default"].createCanvas(1, 1);
       }
-
       const [[x, y], [w, h]] = this.boundingBox;
-
       if (w && h) {
         this[_clipContext].width = w - x;
         this[_clipContext].height = h - y;
       }
-
       const context = this[_clipContext].getContext('2d');
-
       const path = new Path2D(this.clipPath);
       context.clearRect(0, 0, this[_clipContext].width, this[_clipContext].height);
       context.save();
@@ -13843,123 +13208,93 @@ class Mesh2D {
       this[_mesh].attributes.a_clipUV = uv;
     }
   }
-
   getPointAtLength(length) {
     return Object(_utils_contours__WEBPACK_IMPORTED_MODULE_7__["getPointAtLength"])(this[_contours], length);
   }
-
   getTotalLength() {
     return Object(_utils_contours__WEBPACK_IMPORTED_MODULE_7__["getTotalLength"])(this[_contours]);
   }
-
   get blend() {
     return this[_blend] == null ? 'auto' : this[_blend];
   }
-
   set blend(blend) {
     this[_blend] = blend;
     if (this[_mesh]) this[_mesh].enableBlend = this.enableBlend;
   }
-
   get boundingBox() {
     if (this[_mesh] && this[_mesh].boundingBox) return this[_mesh].boundingBox;
     const meshData = this.meshData;
-
     if (meshData) {
       const positions = meshData.position0;
       if (positions.length) meshData.boundingBox = bound_points__WEBPACK_IMPORTED_MODULE_1___default()(positions);else return [[0, 0], [0, 0]];
       return meshData.boundingBox;
     }
-
     return [[0, 0], [0, 0]];
   }
-
   get boundingCenter() {
     const bound = this.boundingBox;
-
     if (bound) {
       return [0.5 * (bound[0][0] + bound[1][0]), 0.5 * (bound[0][1] + bound[1][1])];
     }
-
     return [0, 0];
   }
-
   get fillRule() {
     if (this[_fill]) {
       return this[_fill].rule;
     }
-
     return 'nonzero';
   }
-
   get lineWidth() {
     if (this[_stroke]) {
       return this[_stroke].lineWidth;
     }
-
     return 0;
   }
-
   get lineCap() {
     if (this[_stroke]) {
       return this[_stroke].lineCap;
     }
-
     return '';
   }
-
   get lineJoin() {
     if (this[_stroke]) {
       return this[_stroke].lineJoin;
     }
-
     return '';
   }
-
   get miterLimit() {
     if (this[_stroke]) {
       return this[_stroke].miterLimit;
     }
-
     return 0;
   }
-
   get strokeStyle() {
     if (this[_strokeColor] && this[_strokeColor][3] !== 0) {
       return Object(_utils_vector_to_rgba__WEBPACK_IMPORTED_MODULE_4__["default"])(this[_strokeColor]);
     }
-
     return '';
   }
-
   get lineDash() {
     if (this[_stroke]) {
       return this[_stroke].lineDash;
     }
-
     return null;
   }
-
   get lineDashOffset() {
     if (this[_stroke]) {
       return this[_stroke].lineDashOffset;
     }
-
     return 0;
   }
-
   get fillStyle() {
     if (this[_fillColor] && this[_fillColor][3] !== 0) {
       return Object(_utils_vector_to_rgba__WEBPACK_IMPORTED_MODULE_4__["default"])(this[_fillColor]);
     }
-
     return '';
   }
-
   get gradient() {
     return this[_gradient];
   }
-
   get texture() {
     if (this[_uniforms].u_texSampler) {
       return {
@@ -13967,95 +13302,76 @@ class Mesh2D {
         options: this[_texOptions]
       };
     }
-
     return null;
   }
-
   get enableBlend() {
     if (this[_blend] === true || this[_blend] === false) return this[_blend];
     return this[_opacity] < 1.0 || this[_strokeColor] != null && this[_strokeColor][3] < 1.0 || this[_fillColor] != null && this[_fillColor][3] < 1.0 || this[_uniforms].u_colorMatrix != null && this[_uniforms].u_colorMatrix[18] < 1.0 || this[_uniforms].u_radialGradientVector != null || this.beforeRender || this.afterRender;
   }
-
   get filterCanvas() {
     return /blur|drop-shadow|url/.test(this.filter);
   }
-
   get filter() {
     return this[_filter].join(' ');
   }
-
   get transformMatrix() {
     return this[_transform];
   }
-
   get invertMatrix() {
     if (!this[_invertTransform]) {
       const m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].invert(Array.of(0, 0, 0, 0, 0, 0), this[_transform]);
       this[_invertTransform] = m;
     }
-
     return this[_invertTransform];
   }
-
   get transformScale() {
     const m = this[_transform];
     return Math.max(Math.hypot(m[0], m[1]), Math.hypot(m[2], m[3]));
   }
-
   get uniforms() {
     return this[_uniforms];
   }
-
   get pass() {
     return this[_pass];
   }
-
   [_applyProgram](program) {
     const attributes = this[_attributes];
     const positions = this[_mesh].position0;
     const attribs = Object.entries(program._attribute);
-
     for (let i = 0; i < attribs.length; i++) {
       const [name, opts] = attribs[i];
-
       if (name !== 'a_color' && name !== 'a_sourceRect' && opts !== 'ignored') {
-        const setter = attributes[name]; // console.log(opts.size);
-
+        const setter = attributes[name];
+        // console.log(opts.size);
         if (name === 'uv' && !setter) {
           const bounds = this[_mesh].boundingBox || bound_points__WEBPACK_IMPORTED_MODULE_1___default()(positions);
           this[_mesh].attributes[name] = generateUV(bounds, positions);
         } else {
           this[_mesh].attributes[name] = [];
-
           for (let j = 0; j < positions.length; j++) {
             const p = positions[j];
-
             this[_mesh].attributes[name].push(setter ? setter(p, i, positions) : Array(opts.size).fill(0));
           }
         }
       }
     }
-  } // {stroke, fill}
+  }
 
-
+  // {stroke, fill}
   get meshData() {
     // eslint-disable-line complexity
     if (this._updateMatrix) {
       const acc = this.transformScale / this.contours.scale;
-
       if (acc > 1.5) {
         this.accurate(this.transformScale);
       }
     }
-
     if (!this[_mesh]) {
       if (!this[_fill] && !this[_stroke]) {
         this.setFill();
       }
-
       const contours = this[_contours];
       const meshes = {};
-
       if (contours && contours.length) {
         if (this[_fill]) {
           try {
@@ -14067,31 +13383,26 @@ class Mesh2D {
             mesh.attributes = {
               a_color: Array.from({
                 length: mesh.positions.length
-              }).map(() => this[_fillColor].map(c => Math.round(255 * c))) // a_sourceRect: Array.from({length: mesh.positions.length}).map(() => [0, 0, 0, 0]),
-
+              }).map(() => this[_fillColor].map(c => Math.round(255 * c)))
+              // a_sourceRect: Array.from({length: mesh.positions.length}).map(() => [0, 0, 0, 0]),
             };
             meshes.fill = mesh;
-          } catch (ex) {// ignore this[_fill]
+          } catch (ex) {
+            // ignore this[_fill]
           }
         }
-
         if (this[_stroke]) {
           const lineDash = this[_stroke].lineDash;
           let strokeContours = contours;
-
           if (lineDash) {
             const lineDashOffset = this[_stroke].lineDashOffset;
             strokeContours = Object(_utils_contours__WEBPACK_IMPORTED_MODULE_7__["getDashContours"])(contours, lineDash, lineDashOffset);
           }
-
           const _meshes = strokeContours.map((lines, i) => {
             const closed = lines.length > 1 && gl_matrix__WEBPACK_IMPORTED_MODULE_0__["vec2"].equals(lines[0], lines[lines.length - 1]);
-
             const points = this[_stroke].build(lines, closed);
-
             return _triangulate_contours__WEBPACK_IMPORTED_MODULE_8___default()([points]);
           });
-
           _meshes.forEach(mesh => {
             mesh.positions = mesh.positions.map(p => {
               p.push(-this[_opacity]);
@@ -14103,71 +13414,55 @@ class Mesh2D {
               }).map(() => this[_strokeColor].map(c => Math.round(255 * c)))
             };
           });
-
           meshes.stroke = Object(_utils_flatten_meshes__WEBPACK_IMPORTED_MODULE_3__["default"])(_meshes);
         }
       }
-
       const mesh = Object(_utils_flatten_meshes__WEBPACK_IMPORTED_MODULE_3__["default"])([meshes.fill, meshes.stroke]);
       mesh.fillPointCount = meshes.fill ? meshes.fill.positions.length : 0;
       mesh.enableBlend = this.enableBlend;
       mesh.position0 = mesh.positions.map(([x, y, z]) => [x, y, z]);
-      mesh.uniforms = this[_uniforms]; // if(!mesh.uniforms.u_filterFlag) mesh.uniforms.u_filterFlag = 0;
+      mesh.uniforms = this[_uniforms];
+      // if(!mesh.uniforms.u_filterFlag) mesh.uniforms.u_filterFlag = 0;
       // if(!mesh.uniforms.u_radialGradientVector) mesh.uniforms.u_radialGradientVector = [0, 0, 0, 0, 0, 0];
-
       this[_mesh] = mesh;
-
-      if (!this[_uniforms].u_texSampler) {// mesh.textureCoord = mesh.positions.map(() => [0, 0]);
+      if (!this[_uniforms].u_texSampler) {
+        // mesh.textureCoord = mesh.positions.map(() => [0, 0]);
       } else {
         this[_applyTexture](mesh, this[_texOptions]);
       }
-
       const transform = this[_transform];
-
       if (!Object(_utils_transform__WEBPACK_IMPORTED_MODULE_6__["isUnitTransform"])(transform)) {
         this[_applyTransform](mesh, transform);
-
         if (this[_uniforms].u_radialGradientVector) this[_applyGradientTransform]();
       }
-
       if (this.clipPath) {
         this[_applyClipPath]();
       }
-
       if (this[_program]) this[_applyProgram](this[_program]);
     }
-
     if (this._updateMatrix) {
       this[_mesh].matrix = this[_transform];
-
       this[_applyTransform](this[_mesh], this[_transform]);
-
       if (this[_uniforms].u_radialGradientVector) this[_applyGradientTransform]();
     }
-
     return this[_mesh];
   }
-
   [_applyTransform](mesh, m) {
     const {
       positions,
       position0: p
     } = mesh;
-
     for (let i = 0; i < positions.length; i++) {
       const [x, y] = p[i];
       const position = positions[i];
       position[0] = x * m[0] + y * m[2] + m[4];
       position[1] = x * m[1] + y * m[3] + m[5];
     }
-
     this._updateMatrix = false;
   }
-
   [_applyGradientTransform]() {
     const m = this[_transform];
     const vector = [...this._radialGradientVector];
-
     if (vector) {
       const [x1, y1,, x2, y2] = vector;
       vector[0] = x1 * m[0] + y1 * m[2] + m[4];
@@ -14177,14 +13472,12 @@ class Mesh2D {
       this[_uniforms].u_radialGradientVector = vector;
     }
   }
-
   [_applyTexture](mesh, options) {
     function compareRect(r1, r2) {
       if (r1 == null && r2 == null) return true;
       if (r1 == null || r2 == null) return false;
       return r1[0] === r2[0] && r1[1] === r2[1] && r1[2] === r2[2] && r1[3] === r2[3];
     }
-
     const texture = this[_uniforms].u_texSampler;
     if (!texture) return;
     const {
@@ -14193,24 +13486,19 @@ class Mesh2D {
     } = texture._img;
     const srcRect = options.srcRect;
     let rect = options.rect || [0, 0];
-
     if (options.rotated) {
       rect = [-rect[1], rect[0], rect[3], rect[2]];
     }
-
     if (rect[2] == null) rect[2] = srcRect ? srcRect[2] : imgWidth;
     if (rect[3] == null) rect[3] = srcRect ? srcRect[3] : imgHeight;
-
     if (options.hidden) {
       mesh.textureCoord = mesh.positions.map(() => [-1, -1, -1]);
     } else if (!mesh.textureCoord || !compareRect(this[_texOptions].rect, options.rect) || this[_texOptions].hidden !== options.hidden || this[_texOptions].rotated !== options.rotated) {
       let m = null;
-
       if (options.rotated) {
         m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].rotate(Array.of(0, 0, 0, 0, 0, 0), gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].fromValues(1, 0, 0, 1, 0, 0), 0.5 * Math.PI);
         m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [0, -rect[2]]);
       }
-
       mesh.textureCoord = mesh.position0.map(([x, y, z]) => {
         if (1 / z > 0) {
           // fillTag
@@ -14219,16 +13507,13 @@ class Mesh2D {
             const y0 = x * m[1] + y * m[3] + m[5];
             [x, y] = [x0, y0];
           }
-
           const texCoord = getTexCoord([x, y], [rect[0] / rect[2], rect[1] / rect[3], rect[2], rect[3]], options);
           if (options.repeat) texCoord[2] = 1;
           return texCoord;
         }
-
         return [-1, -1, -1];
       });
     }
-
     if (srcRect) {
       const sRect = [srcRect[0] / imgWidth, srcRect[1] / imgHeight, srcRect[2] / imgWidth, srcRect[3] / imgHeight];
       mesh.attributes.a_sourceRect = mesh.positions.map(() => [...sRect]);
@@ -14236,11 +13521,9 @@ class Mesh2D {
       mesh.attributes.a_sourceRect = mesh.positions.map(() => [0, 0, 0, 0]);
     }
   }
-
   accurate(scale) {
     if (!this.contours) return;
     const path = this.contours.path;
-
     if (path) {
       const simplify = this.contours.simplify;
       const contours = accurate(this.contours.path, 2 * scale, simplify);
@@ -14248,19 +13531,18 @@ class Mesh2D {
       this[_contours] = contours;
     }
   }
-
   canIgnore() {
     const noStroke = this[_stroke] == null || this[_stroke].lineWidth === 0 || this[_strokeColor][3] === 0;
     const noFill = this[_fill] == null || this[_fillColor][3] === 0;
     const noGradient = this[_uniforms].u_radialGradientVector == null;
     const noTexture = this[_uniforms].u_texSampler == null;
     return this[_opacity] === 0 || this[_program] == null && noStroke && noFill && noGradient && noTexture && !this.beforeRender && !this.afterRender;
-  } // join: 'miter' or 'bevel'
+  }
+
+  // join: 'miter' or 'bevel'
   // cap: 'butt' or 'square'
   // lineDash: null
   // lineDashOffset: 0
-
-
   setStroke({
     thickness = 1,
     cap = 'butt',
@@ -14285,7 +13567,6 @@ class Mesh2D {
     this[_stroke].lineDashOffset = lineDashOffset;
     return this;
   }
-
   setFill({
     rule = this.fillRule,
     color = [0, 0, 0, 0]
@@ -14298,6 +13579,7 @@ class Mesh2D {
     this[_fillColor] = color;
     return this;
   }
+
   /**
     options: {
       scale: false,
@@ -14308,8 +13590,6 @@ class Mesh2D {
       hidden: false,
     }
    */
-
-
   setTexture(texture, options = {}) {
     if (texture && texture.image) {
       const {
@@ -14317,32 +13597,25 @@ class Mesh2D {
         rect
       } = texture;
       texture = image;
-
       if (options.rect) {
         for (let i = 0; i < options.rect.length; i++) {
           rect[i] = options.rect[i];
         }
       }
-
       options.rect = rect;
     }
-
     if (!this[_fill]) {
       this.setFill();
     }
-
     this.setUniforms({
       u_texSampler: texture
     });
-
     if (this[_mesh]) {
       this[_applyTexture](this[_mesh], options);
     }
-
     this[_texOptions] = options;
     return this;
   }
-
   setCircularGradient({
     vector,
     colors: gradientColors,
@@ -14355,7 +13628,6 @@ class Mesh2D {
       type
     });
   }
-
   setLinearGradient({
     vector,
     colors: gradientColors,
@@ -14368,7 +13640,6 @@ class Mesh2D {
       type
     });
   }
-
   setRadialGradient({
     vector,
     colors: gradientColors,
@@ -14381,12 +13652,11 @@ class Mesh2D {
       type
     });
   }
+
   /**
     vector: [x0, y0, r0, x1, y1, r1],
     colors: [{offset:0, color}, {offset:1, color}, ...],
    */
-
-
   setGradient({
     vector,
     colors: gradientColors,
@@ -14417,44 +13687,34 @@ class Mesh2D {
     }) => {
       colorSteps.push(offset, ...color);
     });
-
     let _vector;
-
     if (vector.length === 4) {
       // linear gradient;
       _vector = [vector[0], vector[1], 0, vector[2], vector[3], 0];
     } else {
       _vector = [...vector];
     }
-
     if (colorSteps.length < 40) colorSteps.push(-1);
     if (colorSteps.length > 40) throw new Error('Too many colors, should be less than 8 colors');
     this._radialGradientVector = _vector;
     this[_uniforms].u_colorSteps = colorSteps;
     if (type === 'fill') this[_uniforms].u_gradientType = 1;else this[_uniforms].u_gradientType = 0;
-
     this[_applyGradientTransform]();
-
     return this;
   }
-
   setUniforms(uniforms = {}) {
     Object.assign(this[_uniforms], uniforms);
     return this;
   }
-
   setTransform(...m) {
     const transform = this[_transform];
-
     if (!gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].equals(m, transform)) {
       this[_transform] = m;
       delete this[_invertTransform];
       this._updateMatrix = true;
     }
-
     return this;
   }
-
   transform(...m) {
     const transform = this[_transform];
     this[_transform] = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(Array.of(0, 0, 0, 0, 0, 0), transform, m);
@@ -14462,13 +13722,11 @@ class Mesh2D {
     this._updateMatrix = true;
     return this;
   }
-
   translate(x, y) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [x, y]);
     return this.transform(...m);
   }
-
   rotate(rad, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -14476,7 +13734,6 @@ class Mesh2D {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(...m);
   }
-
   scale(x, y = x, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -14484,7 +13741,6 @@ class Mesh2D {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(...m);
   }
-
   skew(x, y = x, [ox, oy] = [0, 0]) {
     let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].create();
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
@@ -14492,13 +13748,11 @@ class Mesh2D {
     m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
     return this.transform(...m);
   }
-
   clearFilter() {
     this.setColorTransform(null);
     this[_filter].length = 0;
     return this;
   }
-
   setColorTransform(...m) {
     if (m[0] === null) {
       this.setUniforms({
@@ -14511,93 +13765,67 @@ class Mesh2D {
         u_colorMatrix: m
       });
     }
-
     return this;
-  } // apply linear color transform
+  }
 
-
+  // apply linear color transform
   transformColor(...m) {
     let transform = this.uniforms.u_colorMatrix;
-
     if (transform) {
       transform = Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["multiply"])(transform, m);
     } else {
       transform = m;
     }
-
     this.setColorTransform(...transform);
     return this;
   }
-
   blur(length) {
     this[_filter].push(`blur(${length}px)`);
-
     return this;
   }
-
   brightness(p = 1.0) {
     this[_filter].push(`brightness(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["brightness"])(p));
   }
-
   contrast(p = 1.0) {
     this[_filter].push(`contrast(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["contrast"])(p));
   }
-
   dropShadow(offsetX, offsetY, blurRadius = 0, color = [0, 0, 0, 1]) {
     if (Array.isArray(color)) color = Object(_utils_vector_to_rgba__WEBPACK_IMPORTED_MODULE_4__["default"])(color);
-
     this[_filter].push(`drop-shadow(${offsetX}px ${offsetY}px ${blurRadius}px ${color})`);
-
     return this;
   }
-
   grayscale(p = 1.0) {
     this[_filter].push(`grayscale(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["grayscale"])(p));
-  } // https://github.com/phoboslab/WebGLImageFilter/blob/master/webgl-image-filter.js#L371
+  }
 
-
+  // https://github.com/phoboslab/WebGLImageFilter/blob/master/webgl-image-filter.js#L371
   hueRotate(deg = 0) {
     this[_filter].push(`hue-rotate(${deg}deg)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["hueRotate"])(deg));
   }
-
   invert(p = 1.0) {
     this[_filter].push(`invert(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["invert"])(p));
   }
-
   opacity(p = 1.0) {
     this[_filter].push(`opacity(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["opacity"])(p));
   }
-
   saturate(p = 1.0) {
     this[_filter].push(`saturate(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["saturate"])(p));
   }
-
   sepia(p = 1.0) {
     this[_filter].push(`sepia(${100 * p}%)`);
-
     return this.transformColor(...Object(_utils_color_matrix__WEBPACK_IMPORTED_MODULE_5__["sepia"])(p));
   }
-
   url(svgFilter) {
     this[_filter].push(`url(${svgFilter})`);
-
     return this;
   }
-
   isPointCollision(x, y, type = 'both') {
     const meshData = this.meshData;
     const {
@@ -14608,65 +13836,50 @@ class Mesh2D {
     const x0 = m[0] * x + m[2] * y + m[4];
     const y0 = m[1] * x + m[3] * y + m[5];
     const box = this.boundingBox;
-
     if (x0 < box[0][0] || x0 > box[1][0] || y0 < box[0][1] || y0 > box[1][1]) {
       return false;
     }
-
     function projectionOn([x0, y0], [x1, y1], [x2, y2]) {
       const v2x = x2 - x1;
       const v2y = y2 - y1;
       const p = ((x0 - x1) * v2x + (y0 - y1) * v2y) / (v2x ** 2 + v2y ** 2);
       return p >= 0 && p <= 1;
     }
-
     for (let i = 0; i < cells.length; i++) {
       const cell = cells[i];
       if (type === 'fill' && cell[0] >= meshData.fillPointCount) break;
       if (type === 'stroke' && cell[0] < meshData.fillPointCount) continue; // eslint-disable-line no-continue
-
       const [[x1, y1], [x2, y2], [x3, y3]] = cell.map(idx => positions[idx]);
       const s1 = Math.sign((x - x1) * (y2 - y1) - (x2 - x1) * (y - y1));
-
       if (s1 === 0 && projectionOn([x, y], [x1, y1], [x2, y2])) {
         return true;
       }
-
       const s2 = Math.sign((x - x2) * (y3 - y2) - (x3 - x2) * (y - y2));
-
       if (s2 === 0 && projectionOn([x, y], [x2, y2], [x3, y3])) {
         return true;
       }
-
       const s3 = Math.sign((x - x3) * (y1 - y3) - (x1 - x3) * (y - y3));
-
       if (s3 === 0 && projectionOn([x, y], [x3, y3], [x1, y1])) {
         return true;
       }
-
       if (s1 === 1 && s2 === 1 && s3 === 1 || s1 === -1 && s2 === -1 && s3 === -1) {
         return true;
       }
     }
-
     return false;
   }
-
   isPointInFill(x, y) {
     return this.isPointCollision(x, y, 'fill');
   }
-
   isPointInStroke(x, y) {
     return this.isPointCollision(x, y, 'stroke');
   }
-
   addPass(program, _ref = {}) {
     let {
-      width,
-      height
-    } = _ref,
-        uniforms = _objectWithoutProperties(_ref, ["width", "height"]);
-
+        width,
+        height
+      } = _ref,
+      uniforms = _objectWithoutProperties(_ref, _excluded);
     const figure = new _figure2d__WEBPACK_IMPORTED_MODULE_11__["default"]();
     figure.rect(0, 0, width, height);
     const mesh = new Mesh2D(figure, {
@@ -14675,34 +13888,30 @@ class Mesh2D {
     });
     mesh.setUniforms(uniforms);
     mesh.setProgram(program);
-
     this[_pass].push(mesh);
   }
-
 }
 
 /***/ }),
-/* 57 */
+/* 52 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _stroke__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(58);
+/* harmony import */ var _stroke__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(53);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 /* harmony default export */ __webpack_exports__["default"] = (_stroke__WEBPACK_IMPORTED_MODULE_0__["Stroke"]);
 
 /***/ }),
-/* 58 */
+/* 53 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Stroke", function() { return Stroke; });
-/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(49);
+/* harmony import */ var _utils__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(44);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 const tmp = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["create"])();
 const lineA = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["create"])();
@@ -14726,22 +13935,19 @@ class Stroke {
     this.roundSegments = roundSegments;
     this._normal = null;
   }
-
   build(points, closed = false) {
     let total = points.length;
     points = [...points];
     if (total < 2) return points;
-
     if (closed) {
       if (points[0][0] !== points[total - 1][0] || points[0][1] !== points[total - 1][1]) {
         points.push([...points[0]]);
       }
-
       points.push([...points[1]]);
     }
+    total = points.length;
 
-    total = points.length; // clear flags
-
+    // clear flags
     this._normal = null;
     const contours = {
       left: [],
@@ -14749,53 +13955,47 @@ class Stroke {
     };
     const halfThick = this.lineWidth / 2;
     const cap = this.lineCap;
-
     if (!closed && cap === 'square') {
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineA, points[0], points[1]);
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(points[0], points[0], lineA, halfThick);
       const idx = points.length - 1;
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineA, points[idx], points[idx - 1]);
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(points[idx], points[idx], lineA, halfThick);
-    } // join each segment
+    }
 
-
+    // join each segment
     for (let i = 1; i < total; i++) {
       const last = points[i - 1];
       const cur = points[i];
       const next = points[i + 1];
-
       this._seg(contours, last, cur, next, halfThick, closed);
     }
-
     if (!closed && cap === 'round') {
       capRound(contours, this.roundSegments);
     }
-
     const ret = [...contours.left, ...contours.right.reverse()];
     return ret;
   }
-
   _seg(contours, last, cur, next, halfThick, closed) {
     const joinBevel = this.lineJoin === 'bevel';
-    const joinRound = this.lineJoin === 'round'; // get unit direction of line
+    const joinRound = this.lineJoin === 'round';
 
-    Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineA, cur, last); // if we don't yet have a normal from previous join,
+    // get unit direction of line
+    Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineA, cur, last);
+
+    // if we don't yet have a normal from previous join,
     // compute based on line start - end
-
     if (!this._normal) {
       this._normal = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["create"])();
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["normal"])(this._normal, lineA);
     }
-
     if (!contours.left.length) {
       // start
       extrusions(contours, last, this._normal, halfThick);
     }
-
     if (!next) {
       // no next segment, simple extrusion
       Object(_utils__WEBPACK_IMPORTED_MODULE_0__["normal"])(this._normal, lineA);
-
       if (!closed) {
         extrusions(contours, cur, this._normal, halfThick);
       } else {
@@ -14804,50 +14004,45 @@ class Stroke {
     } else {
       // we have a next segment, start with miter
       // get unit dir of next line
-      Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineB, next, cur); // stores tangent & miter
+      Object(_utils__WEBPACK_IMPORTED_MODULE_0__["direction"])(lineB, next, cur);
 
-      let miterLen = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["computeMiter"])(tangent, miter, lineA, lineB, halfThick); // infinity * 0 cause NaN, fix #7
+      // stores tangent & miter
+      let miterLen = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["computeMiter"])(tangent, miter, lineA, lineB, halfThick);
+      // infinity * 0 cause NaN, fix #7
+      miterLen = Math.min(miterLen, MAX_MITER_VALUE);
 
-      miterLen = Math.min(miterLen, MAX_MITER_VALUE); // get orientation
-
+      // get orientation
       const flip = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["dot"])(tangent, this._normal) < 0 ? -1 : 1;
       let bevel = joinBevel || joinRound;
-
       if (!bevel && this.lineJoin === 'miter') {
         const limit = miterLen / halfThick;
-
         if (limit > this.miterLimit) {
           // miterLen = this.miterLimit * halfThick;
           bevel = true;
         }
-      } // let len = Infinity;
-      // if(next && !nextnext) len = Math.hypot(next[0] - cur[0], next[1] - cur[1]);
+      }
 
+      // let len = Infinity;
+      // if(next && !nextnext) len = Math.hypot(next[0] - cur[0], next[1] - cur[1]);
 
       if (bevel) {
         // next two points in our first segment
         Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(tmp, cur, this._normal, -halfThick * flip);
         addPoint(contours, tmp, flip);
         let maxLen = Infinity;
-
         if (last) {
           maxLen = Math.min(maxLen, Math.hypot(cur[0] - last[0], cur[1] - last[1]));
         }
-
         if (next) {
           maxLen = Math.min(maxLen, Math.hypot(next[0] - cur[0], next[1] - cur[1]));
         }
-
         const len = Math.max(halfThick, Math.min(miterLen, maxLen));
         Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(tmp, cur, miter, len * flip);
         addPoint(contours, tmp, -flip);
-
         if (next) {
           Object(_utils__WEBPACK_IMPORTED_MODULE_0__["normal"])(tmp, lineB);
           Object(_utils__WEBPACK_IMPORTED_MODULE_0__["copy"])(this._normal, tmp); // store normal for next round
-
           Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(tmp, cur, tmp, -halfThick * flip);
-
           if (joinRound) {
             const pEnd = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["clone"])(tmp);
             const pStart = flip > 0 ? contours.left[contours.left.length - 1] : contours.right[contours.right.length - 1];
@@ -14855,19 +14050,15 @@ class Stroke {
             const p1 = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["sub"])(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["create"])(), pStart, o);
             const p2 = Object(_utils__WEBPACK_IMPORTED_MODULE_0__["sub"])(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["create"])(), pEnd, o);
             const delta = Math.PI / this.roundSegments;
-
             for (let i = 0; i < this.roundSegments; i++) {
               Object(_utils__WEBPACK_IMPORTED_MODULE_0__["rotate"])(p1, p1, [0, 0], flip * delta);
-
               if (Math.sign(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["cross"])(tmp, p1, p2)[2]) !== flip) {
                 break;
               } else {
                 Object(_utils__WEBPACK_IMPORTED_MODULE_0__["add"])(tmp, p1, o);
               }
-
               addPoint(contours, tmp, flip);
             }
-
             addPoint(contours, pEnd, flip);
           } else {
             addPoint(contours, tmp, flip);
@@ -14879,9 +14070,7 @@ class Stroke {
       }
     }
   }
-
 }
-
 function addPoint(contours, point, flip) {
   if (flip > 0) {
     contours.left.push(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["clone"])(point));
@@ -14889,7 +14078,6 @@ function addPoint(contours, point, flip) {
     contours.right.push(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["clone"])(point));
   }
 }
-
 function extrusions(contours, point, normal, scale, flip = -1) {
   // next two points to end our segment
   Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(tmp, point, normal, -scale);
@@ -14897,7 +14085,6 @@ function extrusions(contours, point, normal, scale, flip = -1) {
   Object(_utils__WEBPACK_IMPORTED_MODULE_0__["scaleAndAdd"])(tmp, point, normal, scale);
   addPoint(contours, tmp, flip);
 }
-
 function capRound({
   left,
   right
@@ -14908,19 +14095,16 @@ function capRound({
   let pEnd = right[0];
   let center = [0.5 * (pStart[0] + pEnd[0]), 0.5 * (pStart[1] + pEnd[1])];
   Object(_utils__WEBPACK_IMPORTED_MODULE_0__["sub"])(normal, pStart, center);
-
   for (let i = 1; i <= roundSegments; i++) {
     const rad = -1 * Math.PI * i / roundSegments;
     Object(_utils__WEBPACK_IMPORTED_MODULE_0__["rotate"])(t, normal, [0, 0], rad);
     Object(_utils__WEBPACK_IMPORTED_MODULE_0__["add"])(tmp, center, t);
     left.unshift(Object(_utils__WEBPACK_IMPORTED_MODULE_0__["clone"])(tmp));
   }
-
   pStart = right[right.length - 1];
   pEnd = left[left.length - 1];
   center = [0.5 * (pStart[0] + pEnd[0]), 0.5 * (pStart[1] + pEnd[1])];
   Object(_utils__WEBPACK_IMPORTED_MODULE_0__["sub"])(normal, pStart, center);
-
   for (let i = 1; i <= roundSegments; i++) {
     const rad = -1 * Math.PI * i / roundSegments;
     Object(_utils__WEBPACK_IMPORTED_MODULE_0__["rotate"])(t, normal, [0, 0], rad);
@@ -14930,53 +14114,48 @@ function capRound({
 }
 
 /***/ }),
-/* 59 */
+/* 54 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isUnitTransform", function() { return isUnitTransform; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function isUnitTransform(m) {
   return m[0] === 1 && m[1] === 0 && m[2] === 0 && m[3] === 1 && m[4] === 0 && m[5] === 0;
 }
 
 /***/ }),
-/* 60 */
+/* 55 */
 /***/ (function(module, exports, __webpack_require__) {
 
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // https://github.com/mattdesl/triangulate-contours
-
 /* eslint-disable */
-var Tess2 = __webpack_require__(61);
-
-var xtend = __webpack_require__(62);
-
+var Tess2 = __webpack_require__(56);
+var xtend = __webpack_require__(57);
 module.exports = function (contours, opt) {
   opt = opt || {};
   contours = contours.filter(function (c) {
     return c.length > 2;
   });
-
   if (contours.length === 0) {
     return {
       positions: [],
       cells: []
     };
   }
+  if (typeof opt.vertexSize !== 'number') opt.vertexSize = contours[0][0].length;
 
-  if (typeof opt.vertexSize !== 'number') opt.vertexSize = contours[0][0].length; //flatten for tess2.js
-
+  //flatten for tess2.js
   contours = contours.map(function (c) {
     return c.reduce(function (a, b) {
       return a.concat(b);
     });
   });
-  const windingRule = opt.rule === 'evenodd' ? Tess2.WINDING_ODD : Tess2.WINDING_NONZERO; // Tesselate
+  const windingRule = opt.rule === 'evenodd' ? Tess2.WINDING_ODD : Tess2.WINDING_NONZERO;
 
+  // Tesselate
   var res = Tess2.tesselate(xtend({
     contours: contours,
     windingRule,
@@ -14985,22 +14164,19 @@ module.exports = function (contours, opt) {
     vertexSize: 2
   }, opt));
   var positions = [];
-
   for (var i = 0; i < res.vertices.length; i += opt.vertexSize) {
     var pos = res.vertices.slice(i, i + opt.vertexSize);
     positions.push(pos);
   }
-
   var cells = [];
-
   for (i = 0; i < res.elements.length; i += 3) {
     var a = res.elements[i],
-        b = res.elements[i + 1],
-        c = res.elements[i + 2];
+      b = res.elements[i + 1],
+      c = res.elements[i + 2];
     cells.push([a, b, c]);
-  } //return a simplicial complex
+  }
 
-
+  //return a simplicial complex
   return {
     positions: positions,
     cells: cells
@@ -15008,12 +14184,11 @@ module.exports = function (contours, opt) {
 };
 
 /***/ }),
-/* 61 */
+/* 56 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 /* eslint-disabled */
-
 /*
 ** SGI FREE SOFTWARE LICENSE B (Version 2.0, Sept. 18, 2008) 
 ** Copyright (C) [dates of first publication] Silicon Graphics, Inc.
@@ -15041,16 +14216,15 @@ module.exports = function (contours, opt) {
 ** be used in advertising or otherwise to promote the sale, use or other dealings in
 ** this Software without prior written authorization from Silicon Graphics, Inc.
 */
-
 /*
 ** Author: Mikko Mononen, Aug 2013.
 ** The code is based on GLU libtess by Eric Veach, July 1994
 */
 
+
+
 /* Public API */
-
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 var Tess2 = {};
 var Geom = {};
 module.exports = Tess2;
@@ -15062,15 +14236,12 @@ Tess2.WINDING_ABS_GEQ_TWO = 4;
 Tess2.POLYGONS = 0;
 Tess2.CONNECTED_POLYGONS = 1;
 Tess2.BOUNDARY_CONTOURS = 2;
-
 Tess2.tesselate = function (opts) {
   var debug = opts.debug || false;
   var tess = new Tesselator();
-
   for (var i = 0; i < opts.contours.length; i++) {
     tess.addContour(opts.vertexSize || 2, opts.contours[i]);
   }
-
   tess.tesselate(opts.windingRule || Tess2.WINDING_ODD, opts.elementType || Tess2.POLYGONS, opts.polySize || 3, opts.vertexSize || 2, opts.normal || [0, 0, 1]);
   return {
     vertices: tess.vertices,
@@ -15081,14 +14252,15 @@ Tess2.tesselate = function (opts) {
     mesh: debug ? tess.mesh : undefined
   };
 };
-/* Internal */
 
+/* Internal */
 
 var assert = function (cond) {
   if (!cond) {
     throw "Assertion Failed!";
   }
 };
+
 /* The mesh structure is similar in spirit, notation, and operations
 * to the "quad-edge" structure (see L. Guibas and J. Stolfi, Primitives
 * for the manipulation of general subdivisions and the computation of
@@ -15155,175 +14327,99 @@ var assert = function (cond) {
 * a region which is not part of the output polygon.
 */
 
-
 function TESSvertex() {
-  this.next = null;
-  /* next vertex (never NULL) */
-
-  this.prev = null;
-  /* previous vertex (never NULL) */
-
-  this.anEdge = null;
-  /* a half-edge with this origin */
+  this.next = null; /* next vertex (never NULL) */
+  this.prev = null; /* previous vertex (never NULL) */
+  this.anEdge = null; /* a half-edge with this origin */
 
   /* Internal data (keep hidden) */
-
-  this.coords = [0, 0, 0];
-  /* vertex location in 3D */
-
+  this.coords = [0, 0, 0]; /* vertex location in 3D */
   this.s = 0.0;
-  this.t = 0.0;
-  /* projection onto the sweep plane */
-
-  this.pqHandle = 0;
-  /* to allow deletion from priority queue */
-
-  this.n = 0;
-  /* to allow identify unique vertices */
-
-  this.idx = 0;
-  /* to allow map result to original verts */
+  this.t = 0.0; /* projection onto the sweep plane */
+  this.pqHandle = 0; /* to allow deletion from priority queue */
+  this.n = 0; /* to allow identify unique vertices */
+  this.idx = 0; /* to allow map result to original verts */
 }
-
 function TESSface() {
-  this.next = null;
-  /* next face (never NULL) */
-
-  this.prev = null;
-  /* previous face (never NULL) */
-
-  this.anEdge = null;
-  /* a half edge with this left face */
+  this.next = null; /* next face (never NULL) */
+  this.prev = null; /* previous face (never NULL) */
+  this.anEdge = null; /* a half edge with this left face */
 
   /* Internal data (keep hidden) */
-
-  this.trail = null;
-  /* "stack" for conversion to strips */
-
-  this.n = 0;
-  /* to allow identiy unique faces */
-
-  this.marked = false;
-  /* flag for conversion to strips */
-
-  this.inside = false;
-  /* this face is in the polygon interior */
+  this.trail = null; /* "stack" for conversion to strips */
+  this.n = 0; /* to allow identiy unique faces */
+  this.marked = false; /* flag for conversion to strips */
+  this.inside = false; /* this face is in the polygon interior */
 }
-
 ;
-
 function TESShalfEdge(side) {
-  this.next = null;
-  /* doubly-linked list (prev==Sym->next) */
-
-  this.Sym = null;
-  /* same edge, opposite direction */
-
-  this.Onext = null;
-  /* next edge CCW around origin */
-
-  this.Lnext = null;
-  /* next edge CCW around left face */
-
-  this.Org = null;
-  /* origin vertex (Overtex too long) */
-
-  this.Lface = null;
-  /* left face */
+  this.next = null; /* doubly-linked list (prev==Sym->next) */
+  this.Sym = null; /* same edge, opposite direction */
+  this.Onext = null; /* next edge CCW around origin */
+  this.Lnext = null; /* next edge CCW around left face */
+  this.Org = null; /* origin vertex (Overtex too long) */
+  this.Lface = null; /* left face */
 
   /* Internal data (keep hidden) */
-
-  this.activeRegion = null;
-  /* a region with this upper edge (sweep.c) */
-
-  this.winding = 0;
-  /* change in winding number when crossing
-  from the right face to the left face */
-
+  this.activeRegion = null; /* a region with this upper edge (sweep.c) */
+  this.winding = 0; /* change in winding number when crossing
+                    from the right face to the left face */
   this.side = side;
 }
-
 ;
 TESShalfEdge.prototype = {
   get Rface() {
     return this.Sym.Lface;
   },
-
   set Rface(v) {
     this.Sym.Lface = v;
   },
-
   get Dst() {
     return this.Sym.Org;
   },
-
   set Dst(v) {
     this.Sym.Org = v;
   },
-
   get Oprev() {
     return this.Sym.Lnext;
   },
-
   set Oprev(v) {
     this.Sym.Lnext = v;
   },
-
   get Lprev() {
     return this.Onext.Sym;
   },
-
   set Lprev(v) {
     this.Onext.Sym = v;
   },
-
   get Dprev() {
     return this.Lnext.Sym;
   },
-
   set Dprev(v) {
     this.Lnext.Sym = v;
   },
-
   get Rprev() {
     return this.Sym.Onext;
   },
-
   set Rprev(v) {
     this.Sym.Onext = v;
   },
-
   get Dnext() {
-    return (
-      /*this.Rprev*/
-      this.Sym.Onext.Sym
-    );
+    return /*this.Rprev*/this.Sym.Onext.Sym;
   },
-
   /* 3 pointers */
   set Dnext(v) {
-    /*this.Rprev*/
-    this.Sym.Onext.Sym = v;
+    /*this.Rprev*/this.Sym.Onext.Sym = v;
   },
-
   /* 3 pointers */
   get Rnext() {
-    return (
-      /*this.Oprev*/
-      this.Sym.Lnext.Sym
-    );
+    return /*this.Oprev*/this.Sym.Lnext.Sym;
   },
-
   /* 3 pointers */
   set Rnext(v) {
-    /*this.Oprev*/
-    this.Sym.Lnext.Sym = v;
-  }
-  /* 3 pointers */
-
-
+    /*this.Oprev*/this.Sym.Lnext.Sym = v;
+  } /* 3 pointers */
 };
-
 function TESSmesh() {
   var v = new TESSvertex();
   var f = new TESSface();
@@ -15352,20 +14448,13 @@ function TESSmesh() {
   eSym.Lface = null;
   eSym.winding = 0;
   eSym.activeRegion = null;
-  this.vHead = v;
-  /* dummy header for vertex list */
-
-  this.fHead = f;
-  /* dummy header for face list */
-
-  this.eHead = e;
-  /* dummy header for edge list */
-
-  this.eHeadSym = eSym;
-  /* and its symmetric counterpart */
+  this.vHead = v; /* dummy header for vertex list */
+  this.fHead = f; /* dummy header for face list */
+  this.eHead = e; /* dummy header for edge list */
+  this.eHeadSym = eSym; /* and its symmetric counterpart */
 }
-
 ;
+
 /* The mesh operations below have three motivations: completeness,
 * convenience, and efficiency.  The basic mesh operations are MakeEdge,
 * Splice, and Delete.  All the other edge operations can be implemented
@@ -15452,16 +14541,15 @@ TESSmesh.prototype = {
   makeEdge_: function (eNext) {
     var e = new TESShalfEdge(0);
     var eSym = new TESShalfEdge(1);
-    /* Make sure eNext points to the first edge of the edge pair */
 
+    /* Make sure eNext points to the first edge of the edge pair */
     if (eNext.Sym.side < eNext.side) {
       eNext = eNext.Sym;
     }
+
     /* Insert in circular doubly-linked list before eNext.
     * Note that the prev pointer is stored in Sym->next.
     */
-
-
     var ePrev = eNext.Sym.next;
     eSym.next = ePrev;
     ePrev.Sym.next = e;
@@ -15483,7 +14571,6 @@ TESSmesh.prototype = {
     eSym.activeRegion = null;
     return e;
   },
-
   /* Splice( a, b ) is best described by the Guibas/Stolfi paper or the
   * CS348a notes (see mesh.h).  Basically it modifies the mesh so that
   * a->Onext and b->Onext are exchanged.  This can have various effects
@@ -15499,7 +14586,6 @@ TESSmesh.prototype = {
     a.Onext = bOnext;
     b.Onext = aOnext;
   },
-
   /* MakeVertex( newVertex, eOrig, vNext ) attaches a new vertex and makes it the
   * origin of all edges in the vertex loop to which eOrig belongs. "vNext" gives
   * a place to insert the new vertex in the global vertex list.  We insert
@@ -15510,8 +14596,8 @@ TESSmesh.prototype = {
   makeVertex_: function (newVertex, eOrig, vNext) {
     var vNew = newVertex;
     assert(vNew !== null);
-    /* insert in circular doubly-linked list before vNext */
 
+    /* insert in circular doubly-linked list before vNext */
     var vPrev = vNext.prev;
     vNew.prev = vPrev;
     vPrev.next = vNew;
@@ -15521,15 +14607,12 @@ TESSmesh.prototype = {
     /* leave coords, s, t undefined */
 
     /* fix other edges on this vertex loop */
-
     var e = eOrig;
-
     do {
       e.Org = vNew;
       e = e.Onext;
     } while (e !== eOrig);
   },
-
   /* MakeFace( newFace, eOrig, fNext ) attaches a new face and makes it the left
   * face of all edges in the face loop to which eOrig belongs.  "fNext" gives
   * a place to insert the new face in the global face list.  We insert
@@ -15540,8 +14623,8 @@ TESSmesh.prototype = {
   makeFace_: function (newFace, eOrig, fNext) {
     var fNew = newFace;
     assert(fNew !== null);
-    /* insert in circular doubly-linked list before fNext */
 
+    /* insert in circular doubly-linked list before fNext */
     var fPrev = fNext.prev;
     fNew.prev = fPrev;
     fPrev.next = fNew;
@@ -15550,21 +14633,19 @@ TESSmesh.prototype = {
     fNew.anEdge = eOrig;
     fNew.trail = null;
     fNew.marked = false;
+
     /* The new face is marked "inside" if the old one was.  This is a
     * convenience for the common case where a face has been split in two.
     */
-
     fNew.inside = fNext.inside;
+
     /* fix other edges on this face loop */
-
     var e = eOrig;
-
     do {
       e.Lface = fNew;
       e = e.Lnext;
     } while (e !== eOrig);
   },
-
   /* KillEdge( eDel ) destroys an edge (the half-edges eDel and eDel->Sym),
   * and removes from the global edge list.
   */
@@ -15574,15 +14655,13 @@ TESSmesh.prototype = {
     if (eDel.Sym.side < eDel.side) {
       eDel = eDel.Sym;
     }
+
     /* delete from circular doubly-linked list */
-
-
     var eNext = eDel.next;
     var ePrev = eDel.Sym.next;
     eNext.Sym.next = ePrev;
     ePrev.Sym.next = eNext;
   },
-
   /* KillVertex( vDel ) destroys a vertex and removes it from the global
   * vertex list.  It updates the vertex loop to point to a given new vertex.
   */
@@ -15590,45 +14669,38 @@ TESSmesh.prototype = {
   killVertex_: function (vDel, newOrg) {
     var eStart = vDel.anEdge;
     /* change the origin of all affected edges */
-
     var e = eStart;
-
     do {
       e.Org = newOrg;
       e = e.Onext;
     } while (e !== eStart);
+
     /* delete from circular doubly-linked list */
-
-
     var vPrev = vDel.prev;
     var vNext = vDel.next;
     vNext.prev = vPrev;
     vPrev.next = vNext;
   },
-
   /* KillFace( fDel ) destroys a face and removes it from the global face
   * list.  It updates the face loop to point to a given new face.
   */
   //static void KillFace( TESSmesh *mesh, TESSface *fDel, TESSface *newLface )
   killFace_: function (fDel, newLface) {
     var eStart = fDel.anEdge;
+
     /* change the left face of all affected edges */
-
     var e = eStart;
-
     do {
       e.Lface = newLface;
       e = e.Lnext;
     } while (e !== eStart);
+
     /* delete from circular doubly-linked list */
-
-
     var fPrev = fDel.prev;
     var fNext = fDel.next;
     fNext.prev = fPrev;
     fPrev.next = fNext;
   },
-
   /****************** Basic Edge Operations **********************/
 
   /* tessMeshMakeEdge creates one edge, two vertices, and a loop (face).
@@ -15645,7 +14717,6 @@ TESSmesh.prototype = {
     this.makeFace_(newFace, e, this.fHead);
     return e;
   },
-
   /* tessMeshSplice( eOrg, eDst ) is the basic operation for changing the
   * mesh connectivity and topology.  It changes the mesh so that
   *	eOrg->Onext <- OLD( eDst->Onext )
@@ -15674,44 +14745,38 @@ TESSmesh.prototype = {
     var joiningLoops = false;
     var joiningVertices = false;
     if (eOrg === eDst) return;
-
     if (eDst.Org !== eOrg.Org) {
       /* We are merging two disjoint vertices -- destroy eDst->Org */
       joiningVertices = true;
       this.killVertex_(eDst.Org, eOrg.Org);
     }
-
     if (eDst.Lface !== eOrg.Lface) {
       /* We are connecting two disjoint loops -- destroy eDst->Lface */
       joiningLoops = true;
       this.killFace_(eDst.Lface, eOrg.Lface);
     }
+
     /* Change the edge structure */
-
-
     this.splice_(eDst, eOrg);
-
     if (!joiningVertices) {
       var newVertex = new TESSvertex();
+
       /* We split one vertex into two -- the new vertex is eDst->Org.
       * Make sure the old vertex points to a valid half-edge.
       */
-
       this.makeVertex_(newVertex, eDst, eOrg.Org);
       eOrg.Org.anEdge = eOrg;
     }
-
     if (!joiningLoops) {
       var newFace = new TESSface();
+
       /* We split one loop into two -- the new loop is eDst->Lface.
       * Make sure the old face points to a valid half-edge.
       */
-
       this.makeFace_(newFace, eDst, eOrg.Lface);
       eOrg.Lface.anEdge = eOrg;
     }
   },
-
   /* tessMeshDelete( eDel ) removes the edge eDel.  There are several cases:
   * if (eDel->Lface != eDel->Rface), we join two loops into one; the loop
   * eDel->Lface is deleted.  Otherwise, we are splitting one loop into two;
@@ -15726,16 +14791,15 @@ TESSmesh.prototype = {
   delete: function (eDel) {
     var eDelSym = eDel.Sym;
     var joiningLoops = false;
+
     /* First step: disconnect the origin vertex eDel->Org.  We make all
     * changes to get a consistent mesh in this "intermediate" state.
     */
-
     if (eDel.Lface !== eDel.Rface) {
       /* We are joining two loops into one -- remove the left face */
       joiningLoops = true;
       this.killFace_(eDel.Lface, eDel.Rface);
     }
-
     if (eDel.Onext === eDel) {
       this.killVertex_(eDel.Org, null);
     } else {
@@ -15743,19 +14807,17 @@ TESSmesh.prototype = {
       eDel.Rface.anEdge = eDel.Oprev;
       eDel.Org.anEdge = eDel.Onext;
       this.splice_(eDel, eDel.Oprev);
-
       if (!joiningLoops) {
         var newFace = new TESSface();
-        /* We are splitting one loop into two -- create a new loop for eDel. */
 
+        /* We are splitting one loop into two -- create a new loop for eDel. */
         this.makeFace_(newFace, eDel, eDel.Lface);
       }
     }
+
     /* Claim: the mesh is now in a consistent state, except that eDel->Org
     * may have been deleted.  Now we disconnect eDel->Dst.
     */
-
-
     if (eDelSym.Onext === eDelSym) {
       this.killVertex_(eDelSym.Org, null);
       this.killFace_(eDelSym.Lface, null);
@@ -15765,12 +14827,10 @@ TESSmesh.prototype = {
       eDelSym.Org.anEdge = eDelSym.Onext;
       this.splice_(eDelSym, eDelSym.Oprev);
     }
+
     /* Any isolated vertices or faces have already been freed. */
-
-
     this.killEdge_(eDel);
   },
-
   /******************** Other Edge Operations **********************/
 
   /* All these routines can be implemented with the basic edge
@@ -15785,18 +14845,17 @@ TESSmesh.prototype = {
   addEdgeVertex: function (eOrg) {
     var eNew = this.makeEdge_(eOrg);
     var eNewSym = eNew.Sym;
+
     /* Connect the new edge appropriately */
-
     this.splice_(eNew, eOrg.Lnext);
-    /* Set the vertex and face information */
 
+    /* Set the vertex and face information */
     eNew.Org = eOrg.Dst;
     var newVertex = new TESSvertex();
     this.makeVertex_(newVertex, eNewSym, eNew.Org);
     eNew.Lface = eNewSym.Lface = eOrg.Lface;
     return eNew;
   },
-
   /* tessMeshSplitEdge( eOrg ) splits eOrg into two edges eOrg and eNew,
   * such that eNew == eOrg->Lnext.  The new vertex is eOrg->Dst == eNew->Org.
   * eOrg and eNew will have the same left face.
@@ -15805,24 +14864,19 @@ TESSmesh.prototype = {
   splitEdge: function (eOrg, eDst) {
     var tempHalfEdge = this.addEdgeVertex(eOrg);
     var eNew = tempHalfEdge.Sym;
-    /* Disconnect eOrg from eOrg->Dst and connect it to eNew->Org */
 
+    /* Disconnect eOrg from eOrg->Dst and connect it to eNew->Org */
     this.splice_(eOrg.Sym, eOrg.Sym.Oprev);
     this.splice_(eOrg.Sym, eNew);
+
     /* Set the vertex and face information */
-
     eOrg.Dst = eNew.Org;
-    eNew.Dst.anEdge = eNew.Sym;
-    /* may have pointed to eOrg->Sym */
-
+    eNew.Dst.anEdge = eNew.Sym; /* may have pointed to eOrg->Sym */
     eNew.Rface = eOrg.Rface;
-    eNew.winding = eOrg.winding;
-    /* copy old winding information */
-
+    eNew.winding = eOrg.winding; /* copy old winding information */
     eNew.Sym.winding = eOrg.Sym.winding;
     return eNew;
   },
-
   /* tessMeshConnect( eOrg, eDst ) creates a new edge from eOrg->Dst
   * to eDst->Org, and returns the corresponding half-edge eNew.
   * If eOrg->Lface == eDst->Lface, this splits one loop into two,
@@ -15833,41 +14887,36 @@ TESSmesh.prototype = {
   * If (eOrg->Lnext == eDst), the old face is reduced to a single edge.
   * If (eOrg->Lnext->Lnext == eDst), the old face is reduced to two edges.
   */
+
   // TESShalfEdge *tessMeshConnect( TESSmesh *mesh, TESShalfEdge *eOrg, TESShalfEdge *eDst );
   connect: function (eOrg, eDst) {
     var joiningLoops = false;
     var eNew = this.makeEdge_(eOrg);
     var eNewSym = eNew.Sym;
-
     if (eDst.Lface !== eOrg.Lface) {
       /* We are connecting two disjoint loops -- destroy eDst->Lface */
       joiningLoops = true;
       this.killFace_(eDst.Lface, eOrg.Lface);
     }
+
     /* Connect the new edge appropriately */
-
-
     this.splice_(eNew, eOrg.Lnext);
     this.splice_(eNewSym, eDst);
-    /* Set the vertex and face information */
 
+    /* Set the vertex and face information */
     eNew.Org = eOrg.Dst;
     eNewSym.Org = eDst.Org;
     eNew.Lface = eNewSym.Lface = eOrg.Lface;
+
     /* Make sure the old face points to a valid half-edge */
-
     eOrg.Lface.anEdge = eNewSym;
-
     if (!joiningLoops) {
       var newFace = new TESSface();
       /* We split one loop into two -- the new loop is eNew->Lface */
-
       this.makeFace_(newFace, eNew, eOrg.Lface);
     }
-
     return eNew;
   },
-
   /* tessMeshZapFace( fZap ) destroys a face and removes it from the
   * global face list.  All edges of fZap will have a NULL pointer as their
   * left face.  Any edges which also have a NULL pointer as their right face
@@ -15879,17 +14928,16 @@ TESSmesh.prototype = {
     var eStart = fZap.anEdge;
     var e, eNext, eSym;
     var fPrev, fNext;
+
     /* walk around face, deleting edges whose right face is also NULL */
-
     eNext = eStart.Lnext;
-
     do {
       e = eNext;
       eNext = e.Lnext;
       e.Lface = null;
-
       if (e.Rface === null) {
         /* delete the edge -- see TESSmeshDelete above */
+
         if (e.Onext === e) {
           this.killVertex_(e.Org, null);
         } else {
@@ -15897,9 +14945,7 @@ TESSmesh.prototype = {
           e.Org.anEdge = e.Onext;
           this.splice_(e, e.Oprev);
         }
-
         eSym = e.Sym;
-
         if (eSym.Onext === eSym) {
           this.killVertex_(eSym.Org, null);
         } else {
@@ -15907,13 +14953,11 @@ TESSmesh.prototype = {
           eSym.Org.anEdge = eSym.Onext;
           this.splice_(eSym, eSym.Oprev);
         }
-
         this.killEdge_(e);
       }
     } while (e != eStart);
+
     /* delete from circular doubly-linked list */
-
-
     fPrev = fZap.prev;
     fNext = fZap.next;
     fNext.prev = fPrev;
@@ -15922,12 +14966,10 @@ TESSmesh.prototype = {
   countFaceVerts_: function (f) {
     var eCur = f.anEdge;
     var n = 0;
-
     do {
       n++;
       eCur = eCur.Lnext;
     } while (eCur !== f.anEdge);
-
     return n;
   },
   //int tessMeshMergeConvexFaces( TESSmesh *mesh, int maxVertsPerFace )
@@ -15936,23 +14978,21 @@ TESSmesh.prototype = {
     var eCur, eNext, eSym;
     var vStart;
     var curNv, symNv;
-
     for (f = this.fHead.next; f !== this.fHead; f = f.next) {
       // Skip faces which are outside the result.
       if (!f.inside) continue;
       eCur = f.anEdge;
       vStart = eCur.Org;
-
       while (true) {
         eNext = eCur.Lnext;
-        eSym = eCur.Sym; // Try to merge if the neighbour face is valid.
+        eSym = eCur.Sym;
 
+        // Try to merge if the neighbour face is valid.
         if (eSym && eSym.Lface && eSym.Lface.inside) {
           // Try to merge the neighbour faces if the resulting polygons
           // does not exceed maximum number of vertices.
           curNv = this.countFaceVerts_(f);
           symNv = this.countFaceVerts_(eSym.Lface);
-
           if (curNv + symNv - 2 <= maxVertsPerFace) {
             // Merge if the resulting poly is convex.
             if (Geom.vertCCW(eCur.Lprev.Org, eCur.Org, eSym.Lnext.Lnext.Org) && Geom.vertCCW(eSym.Lprev.Org, eSym.Org, eCur.Lnext.Lnext.Org)) {
@@ -15963,16 +15003,14 @@ TESSmesh.prototype = {
             }
           }
         }
+        if (eCur && eCur.Lnext.Org === vStart) break;
 
-        if (eCur && eCur.Lnext.Org === vStart) break; // Continue to next edge.
-
+        // Continue to next edge.
         eCur = eNext;
       }
     }
-
     return true;
   },
-
   /* tessMeshCheckMesh( mesh ) checks a mesh for self-consistency.
   */
   check: function () {
@@ -15981,11 +15019,9 @@ TESSmesh.prototype = {
     var eHead = this.eHead;
     var f, fPrev, v, vPrev, e, ePrev;
     fPrev = fHead;
-
     for (fPrev = fHead; (f = fPrev.next) !== fHead; fPrev = f) {
       assert(f.prev === fPrev);
       e = f.anEdge;
-
       do {
         assert(e.Sym !== e);
         assert(e.Sym.Sym === e);
@@ -15995,14 +15031,11 @@ TESSmesh.prototype = {
         e = e.Lnext;
       } while (e !== f.anEdge);
     }
-
     assert(f.prev === fPrev && f.anEdge === null);
     vPrev = vHead;
-
     for (vPrev = vHead; (v = vPrev.next) !== vHead; vPrev = v) {
       assert(v.prev === vPrev);
       e = v.anEdge;
-
       do {
         assert(e.Sym !== e);
         assert(e.Sym.Sym === e);
@@ -16012,10 +15045,8 @@ TESSmesh.prototype = {
         e = e.Onext;
       } while (e !== v.anEdge);
     }
-
     assert(v.prev === vPrev && v.anEdge === null);
     ePrev = eHead;
-
     for (ePrev = eHead; (e = ePrev.next) !== eHead; ePrev = e) {
       assert(e.Sym.next === ePrev.Sym);
       assert(e.Sym !== e);
@@ -16025,40 +15056,33 @@ TESSmesh.prototype = {
       assert(e.Lnext.Onext.Sym === e);
       assert(e.Onext.Sym.Lnext === e);
     }
-
     assert(e.Sym.next === ePrev.Sym && e.Sym === this.eHeadSym && e.Sym.Sym === e && e.Org === null && e.Dst === null && e.Lface === null && e.Rface === null);
   }
 };
-
 Geom.vertEq = function (u, v) {
   return u.s === v.s && u.t === v.t;
 };
+
 /* Returns TRUE if u is lexicographically <= v. */
-
-
 Geom.vertLeq = function (u, v) {
   return u.s < v.s || u.s === v.s && u.t <= v.t;
 };
+
 /* Versions of VertLeq, EdgeSign, EdgeEval with s and t transposed. */
-
-
 Geom.transLeq = function (u, v) {
   return u.t < v.t || u.t === v.t && u.s <= v.s;
 };
-
 Geom.edgeGoesLeft = function (e) {
   return Geom.vertLeq(e.Dst, e.Org);
 };
-
 Geom.edgeGoesRight = function (e) {
   return Geom.vertLeq(e.Org, e.Dst);
 };
-
 Geom.vertL1dist = function (u, v) {
   return Math.abs(u.s - v.s) + Math.abs(u.t - v.t);
-}; //TESSreal tesedgeEval( TESSvertex *u, TESSvertex *v, TESSvertex *w )
+};
 
-
+//TESSreal tesedgeEval( TESSvertex *u, TESSvertex *v, TESSvertex *w )
 Geom.edgeEval = function (u, v, w) {
   /* Given three vertices u,v,w such that VertLeq(u,v) && VertLeq(v,w),
   * evaluates the t-coord of the edge uw at the s-coord of the vertex v.
@@ -16073,7 +15097,6 @@ Geom.edgeEval = function (u, v, w) {
   assert(Geom.vertLeq(u, v) && Geom.vertLeq(v, w));
   var gapL = v.s - u.s;
   var gapR = w.s - v.s;
-
   if (gapL + gapR > 0.0) {
     if (gapL < gapR) {
       return v.t - u.t + (u.t - w.t) * (gapL / (gapL + gapR));
@@ -16082,12 +15105,10 @@ Geom.edgeEval = function (u, v, w) {
     }
   }
   /* vertical line */
-
-
   return 0.0;
-}; //TESSreal tesedgeSign( TESSvertex *u, TESSvertex *v, TESSvertex *w )
+};
 
-
+//TESSreal tesedgeSign( TESSvertex *u, TESSvertex *v, TESSvertex *w )
 Geom.edgeSign = function (u, v, w) {
   /* Returns a number whose sign matches EdgeEval(u,v,w) but which
   * is cheaper to evaluate.  Returns > 0, == 0 , or < 0
@@ -16096,21 +15117,18 @@ Geom.edgeSign = function (u, v, w) {
   assert(Geom.vertLeq(u, v) && Geom.vertLeq(v, w));
   var gapL = v.s - u.s;
   var gapR = w.s - v.s;
-
   if (gapL + gapR > 0.0) {
     return (v.t - w.t) * gapL + (v.t - u.t) * gapR;
   }
   /* vertical line */
-
-
   return 0.0;
 };
+
 /***********************************************************************
 * Define versions of EdgeSign, EdgeEval with s and t transposed.
 */
+
 //TESSreal testransEval( TESSvertex *u, TESSvertex *v, TESSvertex *w )
-
-
 Geom.transEval = function (u, v, w) {
   /* Given three vertices u,v,w such that TransLeq(u,v) && TransLeq(v,w),
   * evaluates the t-coord of the edge uw at the s-coord of the vertex v.
@@ -16125,7 +15143,6 @@ Geom.transEval = function (u, v, w) {
   assert(Geom.transLeq(u, v) && Geom.transLeq(v, w));
   var gapL = v.t - u.t;
   var gapR = w.t - v.t;
-
   if (gapL + gapR > 0.0) {
     if (gapL < gapR) {
       return v.s - u.s + (u.s - w.s) * (gapL / (gapL + gapR));
@@ -16134,12 +15151,10 @@ Geom.transEval = function (u, v, w) {
     }
   }
   /* vertical line */
-
-
   return 0.0;
-}; //TESSreal testransSign( TESSvertex *u, TESSvertex *v, TESSvertex *w )
+};
 
-
+//TESSreal testransSign( TESSvertex *u, TESSvertex *v, TESSvertex *w )
 Geom.transSign = function (u, v, w) {
   /* Returns a number whose sign matches TransEval(u,v,w) but which
   * is cheaper to evaluate.  Returns > 0, == 0 , or < 0
@@ -16148,17 +15163,14 @@ Geom.transSign = function (u, v, w) {
   assert(Geom.transLeq(u, v) && Geom.transLeq(v, w));
   var gapL = v.t - u.t;
   var gapR = w.t - v.t;
-
   if (gapL + gapR > 0.0) {
     return (v.s - w.s) * gapL + (v.s - u.s) * gapR;
   }
   /* vertical line */
-
-
   return 0.0;
-}; //int tesvertCCW( TESSvertex *u, TESSvertex *v, TESSvertex *w )
+};
 
-
+//int tesvertCCW( TESSvertex *u, TESSvertex *v, TESSvertex *w )
 Geom.vertCCW = function (u, v, w) {
   /* For almost-degenerate situations, the results are not reliable.
   * Unless the floating-point arithmetic can be performed without
@@ -16168,6 +15180,7 @@ Geom.vertCCW = function (u, v, w) {
   */
   return u.s * (v.t - w.t) + v.s * (w.t - u.t) + w.s * (u.t - v.t) >= 0.0;
 };
+
 /* Given parameters a,x,b,y returns the value (b*x+a*y)/(a+b),
 * or (x+y)/2 if a==b==0.  It requires that a,b >= 0, and enforces
 * this in the rare case that one argument is slightly negative.
@@ -16176,11 +15189,10 @@ Geom.vertCCW = function (u, v, w) {
 * MIN(x,y) <= r <= MAX(x,y), and the results are very accurate
 * even when a and b differ greatly in magnitude.
 */
-
-
 Geom.interpolate = function (a, x, b, y) {
   return a = a < 0 ? 0 : a, b = b < 0 ? 0 : b, a <= b ? b === 0 ? (x + y) / 2 : x + (y - x) * (a / (a + b)) : y + (x - y) * (b / (a + b));
 };
+
 /*
 #ifndef FOR_TRITE_TEST_PROGRAM
 #define Interpolate(a,x,b,y)	RealInterpolate(a,x,b,y)
@@ -16203,7 +15215,6 @@ double Interpolate( double a, double x, double b, double y)
 }
 #endif*/
 
-
 Geom.intersect = function (o1, d1, o2, d2, v) {
   /* Given edges (o1,d1) and (o2,d2), compute their point of intersection.
   * The computed point is guaranteed to lie in the intersection of the
@@ -16211,6 +15222,7 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
   */
   var z1, z2;
   var t;
+
   /* This is certainly not the most efficient way to find the intersection
   * of two line segments, but it is very numerically stable.
   *
@@ -16224,15 +15236,11 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
     o1 = d1;
     d1 = t;
   } //swap( o1, d1 ); }
-
-
   if (!Geom.vertLeq(o2, d2)) {
     t = o2;
     o2 = d2;
     d2 = t;
   } //swap( o2, d2 ); }
-
-
   if (!Geom.vertLeq(o1, o2)) {
     t = o1;
     o1 = o2;
@@ -16242,7 +15250,6 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
     d2 = t;
   } //swap( o1, o2 ); swap( d1, d2 ); }
 
-
   if (!Geom.vertLeq(o2, d1)) {
     /* Technically, no intersection -- do our best */
     v.s = (o2.s + d1.s) / 2;
@@ -16250,42 +15257,34 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
     /* Interpolate between o2 and d1 */
     z1 = Geom.edgeEval(o1, o2, d1);
     z2 = Geom.edgeEval(o2, d1, d2);
-
     if (z1 + z2 < 0) {
       z1 = -z1;
       z2 = -z2;
     }
-
     v.s = Geom.interpolate(z1, o2.s, z2, d1.s);
   } else {
     /* Interpolate between o2 and d2 */
     z1 = Geom.edgeSign(o1, o2, d1);
     z2 = -Geom.edgeSign(o1, d2, d1);
-
     if (z1 + z2 < 0) {
       z1 = -z1;
       z2 = -z2;
     }
-
     v.s = Geom.interpolate(z1, o2.s, z2, d2.s);
   }
-  /* Now repeat the process for t */
 
+  /* Now repeat the process for t */
 
   if (!Geom.transLeq(o1, d1)) {
     t = o1;
     o1 = d1;
     d1 = t;
   } //swap( o1, d1 ); }
-
-
   if (!Geom.transLeq(o2, d2)) {
     t = o2;
     o2 = d2;
     d2 = t;
   } //swap( o2, d2 ); }
-
-
   if (!Geom.transLeq(o1, o2)) {
     t = o1;
     o1 = o2;
@@ -16295,7 +15294,6 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
     d2 = t;
   } //swap( o1, o2 ); swap( d1, d2 ); }
 
-
   if (!Geom.transLeq(o2, d1)) {
     /* Technically, no intersection -- do our best */
     v.t = (o2.t + d1.t) / 2;
@@ -16303,35 +15301,28 @@ Geom.intersect = function (o1, d1, o2, d2, v) {
     /* Interpolate between o2 and d1 */
     z1 = Geom.transEval(o1, o2, d1);
     z2 = Geom.transEval(o2, d1, d2);
-
     if (z1 + z2 < 0) {
       z1 = -z1;
       z2 = -z2;
     }
-
     v.t = Geom.interpolate(z1, o2.t, z2, d1.t);
   } else {
     /* Interpolate between o2 and d2 */
     z1 = Geom.transSign(o1, o2, d1);
     z2 = -Geom.transSign(o1, d2, d1);
-
     if (z1 + z2 < 0) {
       z1 = -z1;
       z2 = -z2;
     }
-
     v.t = Geom.interpolate(z1, o2.t, z2, d2.t);
   }
 };
-
 function DictNode() {
   this.key = null;
   this.next = null;
   this.prev = null;
 }
-
 ;
-
 function Dict(frame, leq) {
   this.head = new DictNode();
   this.head.next = this.head;
@@ -16339,7 +15330,6 @@ function Dict(frame, leq) {
   this.frame = frame;
   this.leq = leq;
 }
-
 ;
 Dict.prototype = {
   min: function () {
@@ -16357,18 +15347,15 @@ Dict.prototype = {
     * key is NULL.  Similarly, Succ(Max(d)) has a NULL key, etc.
     */
     var node = this.head;
-
     do {
       node = node.next;
     } while (node.key !== null && !this.leq(this.frame, key, node.key));
-
     return node;
   },
   insertBefore: function (node, key) {
     do {
       node = node.prev;
     } while (node.key !== null && !this.leq(this.frame, node.key, key));
-
     var newNode = new DictNode();
     newNode.key = key;
     newNode.next = node.next;
@@ -16382,39 +15369,29 @@ Dict.prototype = {
     node.prev.next = node.next;
   }
 };
-
 function PQnode() {
   this.handle = null;
 }
-
 function PQhandleElem() {
   this.key = null;
   this.node = null;
 }
-
 function PriorityQ(size, leq) {
   this.size = 0;
   this.max = size;
   this.nodes = [];
   this.nodes.length = size + 1;
   var i;
-
   for (i = 0; i < this.nodes.length; i++) this.nodes[i] = new PQnode();
-
   this.handles = [];
   this.handles.length = size + 1;
-
   for (i = 0; i < this.handles.length; i++) this.handles[i] = new PQhandleElem();
-
   this.initialized = false;
   this.freeList = 0;
   this.leq = leq;
-  this.nodes[1].handle = 1;
-  /* so that Minimum() returns NULL */
-
+  this.nodes[1].handle = 1; /* so that Minimum() returns NULL */
   this.handles[1].key = null;
 }
-
 ;
 PriorityQ.prototype = {
   floatDown_: function (curr) {
@@ -16423,23 +15400,18 @@ PriorityQ.prototype = {
     var hCurr, hChild;
     var child;
     hCurr = n[curr].handle;
-
     for (;;) {
       child = curr << 1;
-
       if (child < this.size && this.leq(h[n[child + 1].handle].key, h[n[child].handle].key)) {
         ++child;
       }
-
       assert(child <= this.max);
       hChild = n[child].handle;
-
       if (child > this.size || this.leq(h[hCurr].key, h[hChild].key)) {
         n[curr].handle = hCurr;
         h[hCurr].node = curr;
         break;
       }
-
       n[curr].handle = hChild;
       h[hChild].node = curr;
       curr = child;
@@ -16451,17 +15423,14 @@ PriorityQ.prototype = {
     var hCurr, hParent;
     var parent;
     hCurr = n[curr].handle;
-
     for (;;) {
       parent = curr >> 1;
       hParent = n[parent].handle;
-
       if (parent === 0 || this.leq(h[hParent].key, h[hCurr].key)) {
         n[curr].handle = hCurr;
         h[hCurr].node = curr;
         break;
       }
-
       n[curr].handle = hParent;
       h[hParent].node = curr;
       curr = parent;
@@ -16472,52 +15441,41 @@ PriorityQ.prototype = {
     for (var i = this.size; i >= 1; --i) {
       this.floatDown_(i);
     }
-
     this.initialized = true;
   },
   min: function () {
     return this.handles[this.nodes[1].handle].key;
   },
-
   /* really pqHeapInsert */
-
   /* returns INV_HANDLE iff out of memory */
   //PQhandle pqHeapInsert( TESSalloc* alloc, PriorityQHeap *pq, PQkey keyNew )
   insert: function (keyNew) {
     var curr;
     var free;
     curr = ++this.size;
-
     if (curr * 2 > this.max) {
       this.max *= 2;
       var i;
       var s;
       s = this.nodes.length;
       this.nodes.length = this.max + 1;
-
       for (i = s; i < this.nodes.length; i++) this.nodes[i] = new PQnode();
-
       s = this.handles.length;
       this.handles.length = this.max + 1;
-
       for (i = s; i < this.handles.length; i++) this.handles[i] = new PQhandleElem();
     }
-
     if (this.freeList === 0) {
       free = curr;
     } else {
       free = this.freeList;
       this.freeList = this.handles[free].node;
     }
-
     this.nodes[curr].handle = free;
     this.handles[free].node = curr;
     this.handles[free].key = keyNew;
-
     if (this.initialized) {
       this.floatUp_(curr);
     }
-
     return free;
   },
   //PQkey pqHeapExtractMin( PriorityQHeap *pq )
@@ -16526,7 +15484,6 @@ PriorityQ.prototype = {
     var h = this.handles;
     var hMin = n[1].handle;
     var min = h[hMin].key;
-
     if (this.size > 0) {
       n[1].handle = n[this.size].handle;
       h[n[1].handle].node = 1;
@@ -16534,12 +15491,10 @@ PriorityQ.prototype = {
       h[hMin].node = this.freeList;
       this.freeList = hMin;
       --this.size;
-
       if (this.size > 0) {
         this.floatDown_(1);
       }
     }
-
     return min;
   },
   delete: function (hCurr) {
@@ -16551,7 +15506,6 @@ PriorityQ.prototype = {
     n[curr].handle = n[this.size].handle;
     h[n[curr].handle].node = curr;
     --this.size;
-
     if (curr <= this.size) {
       if (curr <= 1 || this.leq(h[n[curr >> 1].handle].key, h[n[curr].handle].key)) {
         this.floatDown_(curr);
@@ -16559,12 +15513,12 @@ PriorityQ.prototype = {
         this.floatUp_(curr);
       }
     }
-
     h[hCurr].key = null;
     h[hCurr].node = this.freeList;
     this.freeList = hCurr;
   }
 };
+
 /* For each pair of adjacent edges crossing the sweep line, there is
 * an ActiveRegion to represent the region between them.  The active
 * regions are kept in sorted order in a dynamic dictionary.  As the
@@ -16572,46 +15526,31 @@ PriorityQ.prototype = {
 */
 
 function ActiveRegion() {
-  this.eUp = null;
-  /* upper edge, directed right to left */
-
-  this.nodeUp = null;
-  /* dictionary node corresponding to eUp */
-
-  this.windingNumber = 0;
-  /* used to determine which regions are
-  * inside the polygon */
-
-  this.inside = false;
-  /* is this region inside the polygon? */
-
-  this.sentinel = false;
-  /* marks fake edges at t = +/-infinity */
-
-  this.dirty = false;
-  /* marks regions where the upper or lower
-  * edge has changed, but we haven't checked
-  * whether they intersect yet */
-
-  this.fixUpperEdge = false;
-  /* marks temporary edges introduced when
-  * we process a "right vertex" (one without
-  * any edges leaving to the right) */
+  this.eUp = null; /* upper edge, directed right to left */
+  this.nodeUp = null; /* dictionary node corresponding to eUp */
+  this.windingNumber = 0; /* used to determine which regions are
+                          * inside the polygon */
+  this.inside = false; /* is this region inside the polygon? */
+  this.sentinel = false; /* marks fake edges at t = +/-infinity */
+  this.dirty = false; /* marks regions where the upper or lower
+                      * edge has changed, but we haven't checked
+                      * whether they intersect yet */
+  this.fixUpperEdge = false; /* marks temporary edges introduced when
+                             * we process a "right vertex" (one without
+                             * any edges leaving to the right) */
 }
-
 ;
 var Sweep = {};
-
 Sweep.regionBelow = function (r) {
   return r.nodeUp.prev.key;
 };
-
 Sweep.regionAbove = function (r) {
   return r.nodeUp.next.key;
 };
-
-Sweep.debugEvent = function (tess) {// empty
+Sweep.debugEvent = function (tess) {
+  // empty
 };
+
 /*
 * Invariants for the Edge Dictionary.
 * - each pair of adjacent edges e2=Succ(e1) satisfies EdgeLeq(e1,e2)
@@ -16645,14 +15584,12 @@ Sweep.debugEvent = function (tess) {// empty
 /* When we merge two edges into one, we need to compute the combined
 * winding of the new edge.
 */
-
-
 Sweep.addWinding = function (eDst, eSrc) {
   eDst.winding += eSrc.winding;
   eDst.Sym.winding += eSrc.Sym.winding;
-}; //static int EdgeLeq( TESStesselator *tess, ActiveRegion *reg1, ActiveRegion *reg2 )
+};
 
-
+//static int EdgeLeq( TESStesselator *tess, ActiveRegion *reg1, ActiveRegion *reg2 )
 Sweep.edgeLeq = function (tess, reg1, reg2) {
   /*
   * Both edges must be directed from right to left (this is the canonical
@@ -16669,7 +15606,6 @@ Sweep.edgeLeq = function (tess, reg1, reg2) {
   var t1, t2;
   var e1 = reg1.eUp;
   var e2 = reg2.eUp;
-
   if (e1.Dst === ev) {
     if (e2.Dst === ev) {
       /* Two edges right of the sweep line which meet at the sweep event.
@@ -16678,25 +15614,21 @@ Sweep.edgeLeq = function (tess, reg1, reg2) {
       if (Geom.vertLeq(e1.Org, e2.Org)) {
         return Geom.edgeSign(e2.Dst, e1.Org, e2.Org) <= 0;
       }
-
       return Geom.edgeSign(e1.Dst, e2.Org, e1.Org) >= 0;
     }
-
     return Geom.edgeSign(e2.Dst, ev, e2.Org) <= 0;
   }
-
   if (e2.Dst === ev) {
     return Geom.edgeSign(e1.Dst, ev, e1.Org) >= 0;
   }
+
   /* General case - compute signed distance *from* e1, e2 to event */
-
-
   var t1 = Geom.edgeEval(e1.Dst, ev, e1.Org);
   var t2 = Geom.edgeEval(e2.Dst, ev, e2.Org);
   return t1 >= t2;
-}; //static void DeleteRegion( TESStesselator *tess, ActiveRegion *reg )
+};
 
-
+//static void DeleteRegion( TESStesselator *tess, ActiveRegion *reg )
 Sweep.deleteRegion = function (tess, reg) {
   if (reg.fixUpperEdge) {
     /* It was created with zero winding number, so it better be
@@ -16705,12 +15637,11 @@ Sweep.deleteRegion = function (tess, reg) {
     */
     assert(reg.eUp.winding === 0);
   }
-
   reg.eUp.activeRegion = null;
   tess.dict.delete(reg.nodeUp);
-}; //static int FixUpperEdge( TESStesselator *tess, ActiveRegion *reg, TESShalfEdge *newEdge )
+};
 
-
+//static int FixUpperEdge( TESStesselator *tess, ActiveRegion *reg, TESShalfEdge *newEdge )
 Sweep.fixUpperEdge = function (tess, reg, newEdge) {
   /*
   * Replace an upper edge which needs fixing (see ConnectRightVertex).
@@ -16720,45 +15651,41 @@ Sweep.fixUpperEdge = function (tess, reg, newEdge) {
   reg.fixUpperEdge = false;
   reg.eUp = newEdge;
   newEdge.activeRegion = reg;
-}; //static ActiveRegion *TopLeftRegion( TESStesselator *tess, ActiveRegion *reg )
+};
 
-
+//static ActiveRegion *TopLeftRegion( TESStesselator *tess, ActiveRegion *reg )
 Sweep.topLeftRegion = function (tess, reg) {
   var org = reg.eUp.Org;
   var e;
-  /* Find the region above the uppermost edge with the same origin */
 
+  /* Find the region above the uppermost edge with the same origin */
   do {
     reg = Sweep.regionAbove(reg);
   } while (reg.eUp.Org === org);
+
   /* If the edge above was a temporary edge introduced by ConnectRightVertex,
   * now is the time to fix it.
   */
-
-
   if (reg.fixUpperEdge) {
     e = tess.mesh.connect(Sweep.regionBelow(reg).eUp.Sym, reg.eUp.Lnext);
     if (e === null) return null;
     Sweep.fixUpperEdge(tess, reg, e);
     reg = Sweep.regionAbove(reg);
   }
-
   return reg;
-}; //static ActiveRegion *TopRightRegion( ActiveRegion *reg )
+};
 
-
+//static ActiveRegion *TopRightRegion( ActiveRegion *reg )
 Sweep.topRightRegion = function (reg) {
   var dst = reg.eUp.Dst;
   /* Find the region above the uppermost edge with the same destination */
-
   do {
     reg = Sweep.regionAbove(reg);
   } while (reg.eUp.Dst === dst);
-
   return reg;
-}; //static ActiveRegion *AddRegionBelow( TESStesselator *tess, ActiveRegion *regAbove, TESShalfEdge *eNewUp )
+};
 
-
+//static ActiveRegion *AddRegionBelow( TESStesselator *tess, ActiveRegion *regAbove, TESShalfEdge *eNewUp )
 Sweep.addRegionBelow = function (tess, regAbove, eNewUp) {
   /*
   * Add a new active region to the sweep line, *somewhere* below "regAbove"
@@ -16768,45 +15695,40 @@ Sweep.addRegionBelow = function (tess, regAbove, eNewUp) {
   */
   var regNew = new ActiveRegion();
   regNew.eUp = eNewUp;
-  regNew.nodeUp = tess.dict.insertBefore(regAbove.nodeUp, regNew); //	if (regNew->nodeUp == NULL) longjmp(tess->env,1);
-
+  regNew.nodeUp = tess.dict.insertBefore(regAbove.nodeUp, regNew);
+  //	if (regNew->nodeUp == NULL) longjmp(tess->env,1);
   regNew.fixUpperEdge = false;
   regNew.sentinel = false;
   regNew.dirty = false;
   eNewUp.activeRegion = regNew;
   return regNew;
-}; //static int IsWindingInside( TESStesselator *tess, int n )
+};
 
-
+//static int IsWindingInside( TESStesselator *tess, int n )
 Sweep.isWindingInside = function (tess, n) {
   switch (tess.windingRule) {
     case Tess2.WINDING_ODD:
       return (n & 1) !== 0;
-
     case Tess2.WINDING_NONZERO:
       return n !== 0;
-
     case Tess2.WINDING_POSITIVE:
       return n > 0;
-
     case Tess2.WINDING_NEGATIVE:
       return n < 0;
-
     case Tess2.WINDING_ABS_GEQ_TWO:
       return n >= 2 || n <= -2;
   }
-
   assert(false);
   return false;
-}; //static void ComputeWinding( TESStesselator *tess, ActiveRegion *reg )
+};
 
-
+//static void ComputeWinding( TESStesselator *tess, ActiveRegion *reg )
 Sweep.computeWinding = function (tess, reg) {
   reg.windingNumber = Sweep.regionAbove(reg).windingNumber + reg.eUp.winding;
   reg.inside = Sweep.isWindingInside(tess, reg.windingNumber);
-}; //static void FinishRegion( TESStesselator *tess, ActiveRegion *reg )
+};
 
-
+//static void FinishRegion( TESStesselator *tess, ActiveRegion *reg )
 Sweep.finishRegion = function (tess, reg) {
   /*
   * Delete a region from the sweep line.  This happens when the upper
@@ -16818,13 +15740,11 @@ Sweep.finishRegion = function (tess, reg) {
   var e = reg.eUp;
   var f = e.Lface;
   f.inside = reg.inside;
-  f.anEdge = e;
-  /* optimization for tessMeshTessellateMonoRegion() */
-
+  f.anEdge = e; /* optimization for tessMeshTessellateMonoRegion() */
   Sweep.deleteRegion(tess, reg);
-}; //static TESShalfEdge *FinishLeftRegions( TESStesselator *tess, ActiveRegion *regFirst, ActiveRegion *regLast )
+};
 
-
+//static TESShalfEdge *FinishLeftRegions( TESStesselator *tess, ActiveRegion *regFirst, ActiveRegion *regLast )
 Sweep.finishLeftRegions = function (tess, regFirst, regLast) {
   /*
   * We are given a vertex with one or more left-going edges.  All affected
@@ -16842,14 +15762,10 @@ Sweep.finishLeftRegions = function (tess, regFirst, regLast) {
   var reg = null;
   var regPrev = regFirst;
   var ePrev = regFirst.eUp;
-
   while (regPrev !== regLast) {
-    regPrev.fixUpperEdge = false;
-    /* placement was OK */
-
+    regPrev.fixUpperEdge = false; /* placement was OK */
     reg = Sweep.regionBelow(regPrev);
     e = reg.eUp;
-
     if (e.Org != ePrev.Org) {
       if (!reg.fixUpperEdge) {
         /* Remove the last left-going edge.  Even though there are no further
@@ -16864,31 +15780,24 @@ Sweep.finishLeftRegions = function (tess, regFirst, regLast) {
       /* If the edge below was a temporary edge introduced by
       * ConnectRightVertex, now is the time to fix it.
       */
-
-
-      e = tess.mesh.connect(ePrev.Lprev, e.Sym); //			if (e == NULL) longjmp(tess->env,1);
-
+      e = tess.mesh.connect(ePrev.Lprev, e.Sym);
+      //			if (e == NULL) longjmp(tess->env,1);
       Sweep.fixUpperEdge(tess, reg, e);
     }
+
     /* Relink edges so that ePrev->Onext == e */
-
-
     if (ePrev.Onext !== e) {
       tess.mesh.splice(e.Oprev, e);
       tess.mesh.splice(ePrev, e);
     }
-
-    Sweep.finishRegion(tess, regPrev);
-    /* may change reg->eUp */
-
+    Sweep.finishRegion(tess, regPrev); /* may change reg->eUp */
     ePrev = reg.eUp;
     regPrev = reg;
   }
-
   return ePrev;
-}; //static void AddRightEdges( TESStesselator *tess, ActiveRegion *regUp, TESShalfEdge *eFirst, TESShalfEdge *eLast, TESShalfEdge *eTopLeft, int cleanUp )
+};
 
-
+//static void AddRightEdges( TESStesselator *tess, ActiveRegion *regUp, TESShalfEdge *eFirst, TESShalfEdge *eLast, TESShalfEdge *eTopLeft, int cleanUp )
 Sweep.addRightEdges = function (tess, regUp, eFirst, eLast, eTopLeft, cleanUp) {
   /*
   * Purpose: insert right-going edges into the edge dictionary, and update
@@ -16903,79 +15812,68 @@ Sweep.addRightEdges = function (tess, regUp, eFirst, eLast, eTopLeft, cleanUp) {
   var reg, regPrev;
   var e, ePrev;
   var firstTime = true;
+
   /* Insert the new right-going edges in the dictionary */
-
   e = eFirst;
-
   do {
     assert(Geom.vertLeq(e.Org, e.Dst));
     Sweep.addRegionBelow(tess, regUp, e.Sym);
     e = e.Onext;
   } while (e !== eLast);
+
   /* Walk *all* right-going edges from e->Org, in the dictionary order,
   * updating the winding numbers of each region, and re-linking the mesh
   * edges to match the dictionary ordering (if necessary).
   */
-
-
   if (eTopLeft === null) {
     eTopLeft = Sweep.regionBelow(regUp).eUp.Rprev;
   }
-
   regPrev = regUp;
   ePrev = eTopLeft;
-
   for (;;) {
     reg = Sweep.regionBelow(regPrev);
     e = reg.eUp.Sym;
     if (e.Org !== ePrev.Org) break;
-
     if (e.Onext !== ePrev) {
       /* Unlink e from its current position, and relink below ePrev */
       tess.mesh.splice(e.Oprev, e);
       tess.mesh.splice(ePrev.Oprev, e);
     }
     /* Compute the winding number and "inside" flag for the new regions */
-
-
     reg.windingNumber = regPrev.windingNumber - e.winding;
     reg.inside = Sweep.isWindingInside(tess, reg.windingNumber);
+
     /* Check for two outgoing edges with same slope -- process these
     * before any intersection tests (see example in tessComputeInterior).
     */
-
     regPrev.dirty = true;
-
     if (!firstTime && Sweep.checkForRightSplice(tess, regPrev)) {
       Sweep.addWinding(e, ePrev);
       Sweep.deleteRegion(tess, regPrev);
       tess.mesh.delete(ePrev);
     }
-
     firstTime = false;
     regPrev = reg;
     ePrev = e;
   }
-
   regPrev.dirty = true;
   assert(regPrev.windingNumber - e.winding === reg.windingNumber);
-
   if (cleanUp) {
     /* Check for intersections between newly adjacent edges. */
     Sweep.walkDirtyRegions(tess, regPrev);
   }
-}; //static void SpliceMergeVertices( TESStesselator *tess, TESShalfEdge *e1, TESShalfEdge *e2 )
+};
 
-
+//static void SpliceMergeVertices( TESStesselator *tess, TESShalfEdge *e1, TESShalfEdge *e2 )
 Sweep.spliceMergeVertices = function (tess, e1, e2) {
   /*
   * Two vertices with idential coordinates are combined into one.
   * e1->Org is kept, while e2->Org is discarded.
   */
   tess.mesh.splice(e1, e2);
-}; //static void VertexWeights( TESSvertex *isect, TESSvertex *org, TESSvertex *dst, TESSreal *weights )
+};
 
-
+//static void VertexWeights( TESSvertex *isect, TESSvertex *org, TESSvertex *dst, TESSreal *weights )
 Sweep.vertexWeights = function (isect, org, dst) {
   /*
   * Find some weights which describe how the intersection vertex is
@@ -16991,9 +15889,9 @@ Sweep.vertexWeights = function (isect, org, dst) {
   isect.coords[0] += w0 * org.coords[0] + w1 * dst.coords[0];
   isect.coords[1] += w0 * org.coords[1] + w1 * dst.coords[1];
   isect.coords[2] += w0 * org.coords[2] + w1 * dst.coords[2];
-}; //static void GetIntersectData( TESStesselator *tess, TESSvertex *isect, TESSvertex *orgUp, TESSvertex *dstUp, TESSvertex *orgLo, TESSvertex *dstLo )
+};
 
-
+//static void GetIntersectData( TESStesselator *tess, TESSvertex *isect, TESSvertex *orgUp, TESSvertex *dstUp, TESSvertex *orgLo, TESSvertex *dstLo )
 Sweep.getIntersectData = function (tess, isect, orgUp, dstUp, orgLo, dstLo) {
   /*
   * We've computed a new intersection point, now we need a "data" pointer
@@ -17004,9 +15902,9 @@ Sweep.getIntersectData = function (tess, isect, orgUp, dstUp, orgLo, dstLo) {
   isect.idx = -1;
   Sweep.vertexWeights(isect, orgUp, dstUp);
   Sweep.vertexWeights(isect, orgLo, dstLo);
-}; //static int CheckForRightSplice( TESStesselator *tess, ActiveRegion *regUp )
+};
 
-
+//static int CheckForRightSplice( TESStesselator *tess, ActiveRegion *regUp )
 Sweep.checkForRightSplice = function (tess, regUp) {
   /*
   * Check the upper and lower edge of "regUp", to make sure that the
@@ -17036,11 +15934,10 @@ Sweep.checkForRightSplice = function (tess, regUp) {
   var regLo = Sweep.regionBelow(regUp);
   var eUp = regUp.eUp;
   var eLo = regLo.eUp;
-
   if (Geom.vertLeq(eUp.Org, eLo.Org)) {
     if (Geom.edgeSign(eLo.Dst, eUp.Org, eLo.Org) > 0) return false;
-    /* eUp->Org appears to be below eLo */
 
+    /* eUp->Org appears to be below eLo */
     if (!Geom.vertEq(eUp.Org, eLo.Org)) {
       /* Splice eUp->Org into eLo */
       tess.mesh.splitEdge(eLo.Sym);
@@ -17053,17 +15950,16 @@ Sweep.checkForRightSplice = function (tess, regUp) {
     }
   } else {
     if (Geom.edgeSign(eUp.Dst, eLo.Org, eUp.Org) < 0) return false;
-    /* eLo->Org appears to be above eUp, so splice eLo->Org into eUp */
 
+    /* eLo->Org appears to be above eUp, so splice eLo->Org into eUp */
     Sweep.regionAbove(regUp).dirty = regUp.dirty = true;
     tess.mesh.splitEdge(eUp.Sym);
     tess.mesh.splice(eLo.Oprev, eUp);
   }
-
   return true;
-}; //static int CheckForLeftSplice( TESStesselator *tess, ActiveRegion *regUp )
+};
 
-
+//static int CheckForLeftSplice( TESStesselator *tess, ActiveRegion *regUp )
 Sweep.checkForLeftSplice = function (tess, regUp) {
   /*
   * Check the upper and lower edge of "regUp", to make sure that the
@@ -17088,29 +15984,27 @@ Sweep.checkForLeftSplice = function (tess, regUp) {
   var eLo = regLo.eUp;
   var e;
   assert(!Geom.vertEq(eUp.Dst, eLo.Dst));
-
   if (Geom.vertLeq(eUp.Dst, eLo.Dst)) {
     if (Geom.edgeSign(eUp.Dst, eLo.Dst, eUp.Org) < 0) return false;
-    /* eLo->Dst is above eUp, so splice eLo->Dst into eUp */
 
+    /* eLo->Dst is above eUp, so splice eLo->Dst into eUp */
     Sweep.regionAbove(regUp).dirty = regUp.dirty = true;
     e = tess.mesh.splitEdge(eUp);
     tess.mesh.splice(eLo.Sym, e);
     e.Lface.inside = regUp.inside;
   } else {
     if (Geom.edgeSign(eLo.Dst, eUp.Dst, eLo.Org) > 0) return false;
-    /* eUp->Dst is below eLo, so splice eUp->Dst into eLo */
 
+    /* eUp->Dst is below eLo, so splice eUp->Dst into eLo */
     regUp.dirty = regLo.dirty = true;
     e = tess.mesh.splitEdge(eLo);
     tess.mesh.splice(eUp.Lnext, eLo.Sym);
     e.Rface.inside = regUp.inside;
   }
-
   return true;
-}; //static int CheckForIntersect( TESStesselator *tess, ActiveRegion *regUp )
+};
 
-
+//static int CheckForIntersect( TESStesselator *tess, ActiveRegion *regUp )
 Sweep.checkForIntersect = function (tess, regUp) {
   /*
   * Check the upper and lower edges of the given region to see if
@@ -17130,38 +16024,33 @@ Sweep.checkForIntersect = function (tess, regUp) {
   var dstLo = eLo.Dst;
   var tMinUp, tMaxLo;
   var isect = new TESSvertex(),
-      orgMin;
+    orgMin;
   var e;
   assert(!Geom.vertEq(dstLo, dstUp));
   assert(Geom.edgeSign(dstUp, tess.event, orgUp) <= 0);
   assert(Geom.edgeSign(dstLo, tess.event, orgLo) >= 0);
   assert(orgUp !== tess.event && orgLo !== tess.event);
   assert(!regUp.fixUpperEdge && !regLo.fixUpperEdge);
-  if (orgUp === orgLo) return false;
-  /* right endpoints are the same */
+  if (orgUp === orgLo) return false; /* right endpoints are the same */
 
   tMinUp = Math.min(orgUp.t, dstUp.t);
   tMaxLo = Math.max(orgLo.t, dstLo.t);
-  if (tMinUp > tMaxLo) return false;
-  /* t ranges do not overlap */
+  if (tMinUp > tMaxLo) return false; /* t ranges do not overlap */
 
   if (Geom.vertLeq(orgUp, orgLo)) {
     if (Geom.edgeSign(dstLo, orgUp, orgLo) > 0) return false;
   } else {
     if (Geom.edgeSign(dstUp, orgLo, orgUp) < 0) return false;
   }
+
   /* At this point the edges intersect, at least marginally */
-
-
   Sweep.debugEvent(tess);
   Geom.intersect(dstUp, orgUp, dstLo, orgLo, isect);
   /* The following properties are guaranteed: */
-
   assert(Math.min(orgUp.t, dstUp.t) <= isect.t);
   assert(isect.t <= Math.max(orgLo.t, dstLo.t));
   assert(Math.min(dstLo.s, dstUp.s) <= isect.s);
   assert(isect.s <= Math.max(orgLo.s, orgUp.s));
-
   if (Geom.vertLeq(isect, tess.event)) {
     /* The intersection point lies slightly to the left of the sweep line,
     * so move it until it''s slightly to the right of the sweep line.
@@ -17178,21 +16067,16 @@ Sweep.checkForIntersect = function (tess, regUp) {
   * (If you have the test program, try running test54.d with the
   * "X zoom" option turned on).
   */
-
-
   orgMin = Geom.vertLeq(orgUp, orgLo) ? orgUp : orgLo;
-
   if (Geom.vertLeq(orgMin, isect)) {
     isect.s = orgMin.s;
     isect.t = orgMin.t;
   }
-
   if (Geom.vertEq(isect, orgUp) || Geom.vertEq(isect, orgLo)) {
     /* Easy case -- intersection at one of the right endpoints */
     Sweep.checkForRightSplice(tess, regUp);
     return false;
   }
-
   if (!Geom.vertEq(dstUp, tess.event) && Geom.edgeSign(dstUp, tess.event, isect) >= 0 || !Geom.vertEq(dstLo, tess.event) && Geom.edgeSign(dstLo, tess.event, isect) <= 0) {
     /* Very unusual -- the new upper or lower edge would pass on the
     * wrong side of the sweep event, or through it.  This can happen
@@ -17202,14 +16086,13 @@ Sweep.checkForIntersect = function (tess, regUp) {
       /* Splice dstLo into eUp, and process the new region(s) */
       tess.mesh.splitEdge(eUp.Sym);
       tess.mesh.splice(eLo.Sym, eUp);
-      regUp = Sweep.topLeftRegion(tess, regUp); //			if (regUp == NULL) longjmp(tess->env,1);
-
+      regUp = Sweep.topLeftRegion(tess, regUp);
+      //			if (regUp == NULL) longjmp(tess->env,1);
       eUp = Sweep.regionBelow(regUp).eUp;
       Sweep.finishLeftRegions(tess, Sweep.regionBelow(regUp), regLo);
       Sweep.addRightEdges(tess, regUp, eUp.Oprev, eUp, eUp, true);
       return true;
     }
-
     if (dstUp === tess.event) {
       /* Splice dstUp into eLo, and process the new region(s) */
       tess.mesh.splitEdge(eLo.Sym);
@@ -17226,15 +16109,12 @@ Sweep.checkForIntersect = function (tess, regUp) {
     * edge passes on the wrong side of tess->event, split it
     * (and wait for ConnectRightVertex to splice it appropriately).
     */
-
-
     if (Geom.edgeSign(dstUp, tess.event, isect) >= 0) {
       Sweep.regionAbove(regUp).dirty = regUp.dirty = true;
       tess.mesh.splitEdge(eUp.Sym);
       eUp.Org.s = tess.event.s;
       eUp.Org.t = tess.event.t;
     }
-
     if (Geom.edgeSign(dstLo, tess.event, isect) <= 0) {
       regUp.dirty = regLo.dirty = true;
       tess.mesh.splitEdge(eLo.Sym);
@@ -17242,10 +16122,9 @@ Sweep.checkForIntersect = function (tess, regUp) {
       eLo.Org.t = tess.event.t;
     }
     /* leave the rest for ConnectRightVertex */
-
-
     return false;
   }
+
   /* General case -- split both edges, splice into new vertex.
   * When we do the splice operation, the order of the arguments is
   * arbitrary as far as correctness goes.  However, when the operation
@@ -17254,8 +16133,6 @@ Sweep.checkForIntersect = function (tess, regUp) {
   * the mesh (ie. eUp->Lface) to be smaller than the faces in the
   * unprocessed original contours (which will be eLo->Oprev->Lface).
   */
-
-
   tess.mesh.splitEdge(eUp.Sym);
   tess.mesh.splitEdge(eLo.Sym);
   tess.mesh.splice(eLo.Oprev, eUp);
@@ -17265,9 +16142,9 @@ Sweep.checkForIntersect = function (tess, regUp) {
   Sweep.getIntersectData(tess, eUp.Org, orgUp, dstUp, orgLo, dstLo);
   Sweep.regionAbove(regUp).dirty = regUp.dirty = regLo.dirty = true;
   return false;
-}; //static void WalkDirtyRegions( TESStesselator *tess, ActiveRegion *regUp )
+};
 
-
+//static void WalkDirtyRegions( TESStesselator *tess, ActiveRegion *regUp )
 Sweep.walkDirtyRegions = function (tess, regUp) {
   /*
   * When the upper or lower edge of any region changes, the region is
@@ -17279,28 +16156,23 @@ Sweep.walkDirtyRegions = function (tess, regUp) {
   */
   var regLo = Sweep.regionBelow(regUp);
   var eUp, eLo;
-
   for (;;) {
     /* Find the lowest dirty region (we walk from the bottom up). */
     while (regLo.dirty) {
       regUp = regLo;
       regLo = Sweep.regionBelow(regLo);
     }
-
     if (!regUp.dirty) {
       regLo = regUp;
       regUp = Sweep.regionAbove(regUp);
-
       if (regUp === null || !regUp.dirty) {
         /* We've walked all the dirty regions */
         return;
       }
     }
-
     regUp.dirty = false;
     eUp = regUp.eUp;
     eLo = regLo.eUp;
-
     if (eUp.Dst !== eLo.Dst) {
       /* Check that the edge ordering is obeyed at the Dst vertices. */
       if (Sweep.checkForLeftSplice(tess, regUp)) {
@@ -17321,7 +16193,6 @@ Sweep.walkDirtyRegions = function (tess, regUp) {
         }
       }
     }
-
     if (eUp.Org !== eLo.Org) {
       if (eUp.Dst !== eLo.Dst && !regUp.fixUpperEdge && !regLo.fixUpperEdge && (eUp.Dst === tess.event || eLo.Dst === tess.event)) {
         /* When all else fails in CheckForIntersect(), it uses tess->event
@@ -17343,7 +16214,6 @@ Sweep.walkDirtyRegions = function (tess, regUp) {
         Sweep.checkForRightSplice(tess, regUp);
       }
     }
-
     if (eUp.Org === eLo.Org && eUp.Dst === eLo.Dst) {
       /* A degenerate loop consisting of only two edges -- delete it. */
       Sweep.addWinding(eLo, eUp);
@@ -17352,9 +16222,9 @@ Sweep.walkDirtyRegions = function (tess, regUp) {
       regUp = Sweep.regionAbove(regLo);
     }
   }
-}; //static void ConnectRightVertex( TESStesselator *tess, ActiveRegion *regUp, TESShalfEdge *eBottomLeft )
+};
 
-
+//static void ConnectRightVertex( TESStesselator *tess, ActiveRegion *regUp, TESShalfEdge *eBottomLeft )
 Sweep.connectRightVertex = function (tess, regUp, eBottomLeft) {
   /*
   * Purpose: connect a "right" vertex vEvent (one where all edges go left)
@@ -17393,15 +16263,13 @@ Sweep.connectRightVertex = function (tess, regUp, eBottomLeft) {
   var eUp = regUp.eUp;
   var eLo = regLo.eUp;
   var degenerate = false;
-
   if (eUp.Dst !== eLo.Dst) {
     Sweep.checkForIntersect(tess, regUp);
   }
+
   /* Possible new degeneracies: upper or lower edge of regUp may pass
   * through vEvent, or may coincide with new intersection vertex
   */
-
-
   if (Geom.vertEq(eUp.Org, tess.event)) {
     tess.mesh.splice(eTopLeft.Oprev, eUp);
     regUp = Sweep.topLeftRegion(tess, regUp);
@@ -17409,37 +16277,34 @@ Sweep.connectRightVertex = function (tess, regUp, eBottomLeft) {
     Sweep.finishLeftRegions(tess, Sweep.regionBelow(regUp), regLo);
     degenerate = true;
   }
-
   if (Geom.vertEq(eLo.Org, tess.event)) {
     tess.mesh.splice(eBottomLeft, eLo.Oprev);
     eBottomLeft = Sweep.finishLeftRegions(tess, regLo, null);
     degenerate = true;
   }
-
   if (degenerate) {
     Sweep.addRightEdges(tess, regUp, eBottomLeft.Onext, eTopLeft, eTopLeft, true);
     return;
   }
+
   /* Non-degenerate situation -- need to add a temporary, fixable edge.
   * Connect to the closer of eLo->Org, eUp->Org.
   */
-
-
   if (Geom.vertLeq(eLo.Org, eUp.Org)) {
     eNew = eLo.Oprev;
   } else {
     eNew = eUp;
   }
-
   eNew = tess.mesh.connect(eBottomLeft.Lprev, eNew);
+
   /* Prevent cleanup, otherwise eNew might disappear before we've even
   * had a chance to mark it as a temporary edge.
   */
-
   Sweep.addRightEdges(tess, regUp, eNew, eNew.Onext, eNew.Onext, false);
   eNew.Sym.activeRegion.fixUpperEdge = true;
   Sweep.walkDirtyRegions(tess, regUp);
 };
+
 /* Because vertices at exactly the same location are merged together
 * before we process the sweep event, some degenerate cases can't occur.
 * However if someone eventually makes the modifications required to
@@ -17448,9 +16313,8 @@ Sweep.connectRightVertex = function (tess, regUp, eBottomLeft) {
 * code to merge identical vertices in the main loop was added.
 */
 //#define TOLERANCE_NONZERO	FALSE
+
 //static void ConnectLeftDegenerate( TESStesselator *tess, ActiveRegion *regUp, TESSvertex *vEvent )
-
-
 Sweep.connectLeftDegenerate = function (tess, regUp, vEvent) {
   /*
   * The event vertex lies exacty on an already-processed edge or vertex.
@@ -17460,70 +16324,53 @@ Sweep.connectLeftDegenerate = function (tess, regUp, vEvent) {
   var e, eTopLeft, eTopRight, eLast;
   var reg;
   e = regUp.eUp;
-
   if (Geom.vertEq(e.Org, vEvent)) {
     /* e->Org is an unprocessed vertex - just combine them, and wait
     * for e->Org to be pulled from the queue
     */
-    assert(false
-    /*TOLERANCE_NONZERO*/
-    );
+    assert(false /*TOLERANCE_NONZERO*/);
     Sweep.spliceMergeVertices(tess, e, vEvent.anEdge);
     return;
   }
-
   if (!Geom.vertEq(e.Dst, vEvent)) {
     /* General case -- splice vEvent into edge e which passes through it */
     tess.mesh.splitEdge(e.Sym);
-
     if (regUp.fixUpperEdge) {
       /* This edge was fixable -- delete unused portion of original edge */
       tess.mesh.delete(e.Onext);
       regUp.fixUpperEdge = false;
     }
-
     tess.mesh.splice(vEvent.anEdge, e);
-    Sweep.sweepEvent(tess, vEvent);
-    /* recurse */
-
+    Sweep.sweepEvent(tess, vEvent); /* recurse */
     return;
   }
+
   /* vEvent coincides with e->Dst, which has already been processed.
   * Splice in the additional right-going edges.
   */
-
-
-  assert(false
-  /*TOLERANCE_NONZERO*/
-  );
+  assert(false /*TOLERANCE_NONZERO*/);
   regUp = Sweep.topRightRegion(regUp);
   reg = Sweep.regionBelow(regUp);
   eTopRight = reg.eUp.Sym;
   eTopLeft = eLast = eTopRight.Onext;
-
   if (reg.fixUpperEdge) {
     /* Here e->Dst has only a single fixable edge going right.
     * We can delete it since now we have some real right-going edges.
     */
-    assert(eTopLeft !== eTopRight);
-    /* there are some left edges too */
-
+    assert(eTopLeft !== eTopRight); /* there are some left edges too */
     Sweep.deleteRegion(tess, reg);
     tess.mesh.delete(eTopRight);
     eTopRight = eTopLeft.Oprev;
   }
-
   tess.mesh.splice(vEvent.anEdge, eTopRight);
-
   if (!Geom.edgeGoesLeft(eTopLeft)) {
     /* e->Dst had no left-going edges -- indicate this to AddRightEdges() */
     eTopLeft = null;
   }
-
   Sweep.addRightEdges(tess, regUp, eTopRight.Onext, eLast, eTopLeft, true);
-}; //static void ConnectLeftVertex( TESStesselator *tess, TESSvertex *vEvent )
+};
 
-
+//static void ConnectLeftVertex( TESStesselator *tess, TESSvertex *vEvent )
 Sweep.connectLeftVertex = function (tess, vEvent) {
   /*
   * Purpose: connect a "left" vertex (one where both edges go right)
@@ -17543,38 +16390,31 @@ Sweep.connectLeftVertex = function (tess, vEvent) {
   var regUp, regLo, reg;
   var eUp, eLo, eNew;
   var tmp = new ActiveRegion();
+
   /* assert( vEvent->anEdge->Onext->Onext == vEvent->anEdge ); */
 
   /* Get a pointer to the active region containing vEvent */
-
   tmp.eUp = vEvent.anEdge.Sym;
-  /* __GL_DICTLISTKEY */
-
-  /* tessDictListSearch */
-
+  /* __GL_DICTLISTKEY */ /* tessDictListSearch */
   regUp = tess.dict.search(tmp).key;
   regLo = Sweep.regionBelow(regUp);
-
   if (!regLo) {
     // This may happen if the input polygon is coplanar.
     return;
   }
-
   eUp = regUp.eUp;
   eLo = regLo.eUp;
-  /* Try merging with U or L first */
 
+  /* Try merging with U or L first */
   if (Geom.edgeSign(eUp.Dst, vEvent, eUp.Org) === 0.0) {
     Sweep.connectLeftDegenerate(tess, regUp, vEvent);
     return;
   }
+
   /* Connect vEvent to rightmost processed vertex of either chain.
   * e->Dst is the vertex that we will connect to vEvent.
   */
-
-
   reg = Geom.vertLeq(eLo.Dst, eUp.Dst) ? regUp : regLo;
-
   if (regUp.inside || reg.fixUpperEdge) {
     if (reg === regUp) {
       eNew = tess.mesh.connect(vEvent.anEdge.Sym, eUp.Lnext);
@@ -17582,13 +16422,11 @@ Sweep.connectLeftVertex = function (tess, vEvent) {
       var tempHalfEdge = tess.mesh.connect(eLo.Dnext, vEvent.anEdge);
       eNew = tempHalfEdge.Sym;
     }
-
     if (reg.fixUpperEdge) {
       Sweep.fixUpperEdge(tess, reg, eNew);
     } else {
       Sweep.computeWinding(tess, Sweep.addRegionBelow(tess, regUp, eNew));
     }
-
     Sweep.sweepEvent(tess, vEvent);
   } else {
     /* The new vertex is in a region which does not belong to the polygon.
@@ -17596,34 +16434,32 @@ Sweep.connectLeftVertex = function (tess, vEvent) {
     */
     Sweep.addRightEdges(tess, regUp, vEvent.anEdge, vEvent.anEdge, null, true);
   }
-}; //static void SweepEvent( TESStesselator *tess, TESSvertex *vEvent )
+};
 
-
+//static void SweepEvent( TESStesselator *tess, TESSvertex *vEvent )
 Sweep.sweepEvent = function (tess, vEvent) {
   /*
   * Does everything necessary when the sweep line crosses a vertex.
   * Updates the mesh and the edge dictionary.
   */
-  tess.event = vEvent;
-  /* for access in EdgeLeq() */
 
+  tess.event = vEvent; /* for access in EdgeLeq() */
   Sweep.debugEvent(tess);
+
   /* Check if this vertex is the right endpoint of an edge that is
   * already in the dictionary.  In this case we don't need to waste
   * time searching for the location to insert new edges.
   */
-
   var e = vEvent.anEdge;
-
   while (e.activeRegion === null) {
     e = e.Onext;
-
     if (e === vEvent.anEdge) {
       /* All edges go right -- not incident to any processed edges */
       Sweep.connectLeftVertex(tess, vEvent);
       return;
     }
   }
+
   /* Processing consists of two phases: first we "finish" all the
   * active regions where both the upper and lower edges terminate
   * at vEvent (ie. vEvent is closing off these regions).
@@ -17631,20 +16467,18 @@ Sweep.sweepEvent = function (tess, vEvent) {
   * to their winding number, and delete the edges from the dictionary.
   * This takes care of all the left-going edges from vEvent.
   */
-
-
   var regUp = Sweep.topLeftRegion(tess, e.activeRegion);
-  assert(regUp !== null); //	if (regUp == NULL) longjmp(tess->env,1);
-
+  assert(regUp !== null);
+  //	if (regUp == NULL) longjmp(tess->env,1);
   var reg = Sweep.regionBelow(regUp);
   var eTopLeft = reg.eUp;
   var eBottomLeft = Sweep.finishLeftRegions(tess, reg, null);
+
   /* Next we process all the right-going edges from vEvent.  This
   * involves adding the edges to the dictionary, and creating the
   * associated "active regions" which record information about the
   * regions between adjacent dictionary edges.
   */
-
   if (eBottomLeft.Onext === eTopLeft) {
     /* No right-going edges -- add a temporary "fixable" edge */
     Sweep.connectRightVertex(tess, regUp, eBottomLeft);
@@ -17652,26 +16486,26 @@ Sweep.sweepEvent = function (tess, vEvent) {
     Sweep.addRightEdges(tess, regUp, eBottomLeft.Onext, eTopLeft, eTopLeft, true);
   }
 };
+
 /* Make the sentinel coordinates big enough that they will never be
 * merged with real input features.
 */
+
 //static void AddSentinel( TESStesselator *tess, TESSreal smin, TESSreal smax, TESSreal t )
-
-
 Sweep.addSentinel = function (tess, smin, smax, t) {
   /*
   * We add two sentinel edges above and below all other edges,
   * to avoid special cases at the top and bottom.
   */
   var reg = new ActiveRegion();
-  var e = tess.mesh.makeEdge(); //	if (e == NULL) longjmp(tess->env,1);
+  var e = tess.mesh.makeEdge();
+  //	if (e == NULL) longjmp(tess->env,1);
 
   e.Org.s = smax;
   e.Org.t = t;
   e.Dst.s = smin;
   e.Dst.t = t;
-  tess.event = e.Dst;
-  /* initialize it */
+  tess.event = e.Dst; /* initialize it */
 
   reg.eUp = e;
   reg.windingNumber = 0;
@@ -17679,16 +16513,18 @@ Sweep.addSentinel = function (tess, smin, smax, t) {
   reg.fixUpperEdge = false;
   reg.sentinel = true;
   reg.dirty = false;
-  reg.nodeUp = tess.dict.insert(reg); //	if (reg->nodeUp == NULL) longjmp(tess->env,1);
-}; //static void InitEdgeDict( TESStesselator *tess )
+  reg.nodeUp = tess.dict.insert(reg);
+  //	if (reg->nodeUp == NULL) longjmp(tess->env,1);
+};
 
-
+//static void InitEdgeDict( TESStesselator *tess )
 Sweep.initEdgeDict = function (tess) {
   /*
   * We maintain an ordering of edge intersections with the sweep line.
   * This order is maintained in a dynamic dictionary.
   */
-  tess.dict = new Dict(tess, Sweep.edgeLeq); //	if (tess->dict == NULL) longjmp(tess->env,1);
+  tess.dict = new Dict(tess, Sweep.edgeLeq);
+  //	if (tess->dict == NULL) longjmp(tess->env,1);
 
   var w = tess.bmax[0] - tess.bmin[0];
   var h = tess.bmax[1] - tess.bmin[1];
@@ -17699,11 +16535,9 @@ Sweep.initEdgeDict = function (tess) {
   Sweep.addSentinel(tess, smin, smax, tmin);
   Sweep.addSentinel(tess, smin, smax, tmax);
 };
-
 Sweep.doneEdgeDict = function (tess) {
   var reg;
   var fixedEdges = 0;
-
   while ((reg = tess.dict.min().key) !== null) {
     /*
     * At the end of all processing, the dictionary should contain
@@ -17714,57 +16548,45 @@ Sweep.doneEdgeDict = function (tess) {
       assert(reg.fixUpperEdge);
       assert(++fixedEdges === 1);
     }
-
     assert(reg.windingNumber === 0);
     Sweep.deleteRegion(tess, reg);
     /*    tessMeshDelete( reg->eUp );*/
-  } //	dictDeleteDict( &tess->alloc, tess->dict );
-
+  }
+  //	dictDeleteDict( &tess->alloc, tess->dict );
 };
-
 Sweep.removeDegenerateEdges = function (tess) {
   /*
   * Remove zero-length edges, and contours with fewer than 3 vertices.
   */
   var e, eNext, eLnext;
   var eHead = tess.mesh.eHead;
-  /*LINTED*/
 
+  /*LINTED*/
   for (e = eHead.next; e !== eHead; e = eNext) {
     eNext = e.next;
     eLnext = e.Lnext;
-
     if (Geom.vertEq(e.Org, e.Dst) && e.Lnext.Lnext !== e) {
       /* Zero-length edge, contour has at least 3 edges */
-      Sweep.spliceMergeVertices(tess, eLnext, e);
-      /* deletes e->Org */
-
-      tess.mesh.delete(e);
-      /* e is a self-loop */
-
+      Sweep.spliceMergeVertices(tess, eLnext, e); /* deletes e->Org */
+      tess.mesh.delete(e); /* e is a self-loop */
       e = eLnext;
       eLnext = e.Lnext;
     }
-
     if (eLnext.Lnext === e) {
       /* Degenerate contour (one or two edges) */
       if (eLnext !== e) {
         if (eLnext === eNext || eLnext === eNext.Sym) {
           eNext = eNext.next;
         }
-
         tess.mesh.delete(eLnext);
       }
-
       if (e === eNext || e === eNext.Sym) {
         eNext = eNext.next;
       }
-
       tess.mesh.delete(e);
     }
   }
 };
-
 Sweep.initPriorityQ = function (tess) {
   /*
   * Insert all vertices into the priority queue which determines the
@@ -17774,36 +16596,30 @@ Sweep.initPriorityQ = function (tess) {
   var v, vHead;
   var vertexCount = 0;
   vHead = tess.mesh.vHead;
-
   for (v = vHead.next; v !== vHead; v = v.next) {
     vertexCount++;
   }
   /* Make sure there is enough space for sentinels. */
-
-
   vertexCount += 8; //MAX( 8, tess->alloc.extraVertices );
 
-  pq = tess.pq = new PriorityQ(vertexCount, Geom.vertLeq); //	if (pq == NULL) return 0;
+  pq = tess.pq = new PriorityQ(vertexCount, Geom.vertLeq);
+  //	if (pq == NULL) return 0;
 
   vHead = tess.mesh.vHead;
-
   for (v = vHead.next; v !== vHead; v = v.next) {
-    v.pqHandle = pq.insert(v); //		if (v.pqHandle == INV_HANDLE)
+    v.pqHandle = pq.insert(v);
+    //		if (v.pqHandle == INV_HANDLE)
     //			break;
   }
-
   if (v !== vHead) {
     return false;
   }
-
   pq.init();
   return true;
 };
-
 Sweep.donePriorityQ = function (tess) {
   tess.pq = null;
 };
-
 Sweep.removeDegenerateFaces = function (tess, mesh) {
   /*
   * Delete any degenerate faces with only two edges.  WalkDirtyRegions()
@@ -17821,23 +16637,20 @@ Sweep.removeDegenerateFaces = function (tess, mesh) {
   */
   var f, fNext;
   var e;
-  /*LINTED*/
 
+  /*LINTED*/
   for (f = mesh.fHead.next; f !== mesh.fHead; f = fNext) {
     fNext = f.next;
     e = f.anEdge;
     assert(e.Lnext !== e);
-
     if (e.Lnext.Lnext === e) {
       /* A face with only two edges */
       Sweep.addWinding(e.Onext, e);
       tess.mesh.delete(e);
     }
   }
-
   return true;
 };
-
 Sweep.computeInterior = function (tess) {
   /*
   * tessComputeInterior( tess ) computes the planar arrangement specified
@@ -17847,23 +16660,21 @@ Sweep.computeInterior = function (tess) {
   * Each interior region is guaranteed be monotone.
   */
   var v, vNext;
+
   /* Each vertex defines an event for our sweep line.  Start by inserting
   * all the vertices in a priority queue.  Events are processed in
   * lexicographic order, ie.
   *
   *	e1 < e2  iff  e1.x < e2.x || (e1.x == e2.x && e1.y < e2.y)
   */
-
   Sweep.removeDegenerateEdges(tess);
-  if (!Sweep.initPriorityQ(tess)) return false;
-  /* if error */
-
+  if (!Sweep.initPriorityQ(tess)) return false; /* if error */
   Sweep.initEdgeDict(tess);
-
   while ((v = tess.pq.extractMin()) !== null) {
     for (;;) {
       vNext = tess.pq.min();
       if (vNext === null || !Geom.vertEq(vNext, v)) break;
+
       /* Merge together all vertices at exactly the same location.
       * This is more efficient than processing them one at a time,
       * simplifies the code (see ConnectLeftDegenerate), and is also
@@ -17878,16 +16689,13 @@ Sweep.computeInterior = function (tess) {
       * gap between them.  This kind of error is especially obvious
       * when using boundary extraction (TESS_BOUNDARY_ONLY).
       */
-
       vNext = tess.pq.extractMin();
       Sweep.spliceMergeVertices(tess, v.anEdge, vNext.anEdge);
     }
-
     Sweep.sweepEvent(tess, v);
   }
+
   /* Set tess->event for debugging purposes */
-
-
   tess.event = tess.dict.min().key.eUp.Org;
   Sweep.debugEvent(tess);
   Sweep.doneEdgeDict(tess);
@@ -17896,39 +16704,26 @@ Sweep.computeInterior = function (tess) {
   tess.mesh.check();
   return true;
 };
-
 function Tesselator() {
   /*** state needed for collecting the input data ***/
-  this.mesh = null;
-  /* stores the input contours, and eventually
-  the tessellation itself */
+  this.mesh = null; /* stores the input contours, and eventually
+                    the tessellation itself */
 
   /*** state needed for projecting onto the sweep plane ***/
 
-  this.normal = [0.0, 0.0, 0.0];
-  /* user-specified normal (if provided) */
-
-  this.sUnit = [0.0, 0.0, 0.0];
-  /* unit vector in s-direction (debugging) */
-
-  this.tUnit = [0.0, 0.0, 0.0];
-  /* unit vector in t-direction (debugging) */
+  this.normal = [0.0, 0.0, 0.0]; /* user-specified normal (if provided) */
+  this.sUnit = [0.0, 0.0, 0.0]; /* unit vector in s-direction (debugging) */
+  this.tUnit = [0.0, 0.0, 0.0]; /* unit vector in t-direction (debugging) */
 
   this.bmin = [0.0, 0.0];
   this.bmax = [0.0, 0.0];
+
   /*** state needed for the line sweep ***/
+  this.windingRule = Tess2.WINDING_ODD; /* rule for determining polygon interior */
 
-  this.windingRule = Tess2.WINDING_ODD;
-  /* rule for determining polygon interior */
-
-  this.dict = null;
-  /* edge dictionary for sweep line */
-
-  this.pq = null;
-  /* priority queue of vertex events */
-
-  this.event = null;
-  /* current sweep event being processed */
+  this.dict = null; /* edge dictionary for sweep line */
+  this.pq = null; /* priority queue of vertex events */
+  this.event = null; /* current sweep event being processed */
 
   this.vertexIndexCounter = 0;
   this.vertices = [];
@@ -17937,7 +16732,6 @@ function Tesselator() {
   this.elements = [];
   this.elementCount = 0;
 }
-
 ;
 Tesselator.prototype = {
   dot_: function (u, v) {
@@ -17953,31 +16747,27 @@ Tesselator.prototype = {
   },
   longAxis_: function (v) {
     var i = 0;
-
     if (Math.abs(v[1]) > Math.abs(v[0])) {
       i = 1;
     }
-
     if (Math.abs(v[2]) > Math.abs(v[i])) {
       i = 2;
     }
-
     return i;
   },
   computeNormal_: function (norm) {
     var v, v1, v2;
     var c, tLen2, maxLen2;
     var maxVal = [0, 0, 0],
-        minVal = [0, 0, 0],
-        d1 = [0, 0, 0],
-        d2 = [0, 0, 0],
-        tNorm = [0, 0, 0];
+      minVal = [0, 0, 0],
+      d1 = [0, 0, 0],
+      d2 = [0, 0, 0],
+      tNorm = [0, 0, 0];
     var maxVert = [null, null, null],
-        minVert = [null, null, null];
+      minVert = [null, null, null];
     var vHead = this.mesh.vHead;
     var i;
     v = vHead.next;
-
     for (i = 0; i < 3; ++i) {
       c = v.coords[i];
       minVal[i] = c;
@@ -17985,37 +16775,30 @@ Tesselator.prototype = {
       maxVal[i] = c;
       maxVert[i] = v;
     }
-
     for (v = vHead.next; v !== vHead; v = v.next) {
       for (i = 0; i < 3; ++i) {
         c = v.coords[i];
-
         if (c < minVal[i]) {
           minVal[i] = c;
           minVert[i] = v;
         }
-
         if (c > maxVal[i]) {
           maxVal[i] = c;
           maxVert[i] = v;
         }
       }
     }
+
     /* Find two vertices separated by at least 1/sqrt(3) of the maximum
     * distance between any two vertices
     */
-
-
     i = 0;
-
     if (maxVal[1] - minVal[1] > maxVal[0] - minVal[0]) {
       i = 1;
     }
-
     if (maxVal[2] - minVal[2] > maxVal[i] - minVal[i]) {
       i = 2;
     }
-
     if (minVal[i] >= maxVal[i]) {
       /* All vertices are the same -- normal doesn't matter */
       norm[0] = 0;
@@ -18023,18 +16806,16 @@ Tesselator.prototype = {
       norm[2] = 1;
       return;
     }
+
     /* Look for a third vertex which forms the triangle with maximum area
     * (Length of normal == twice the triangle area)
     */
-
-
     maxLen2 = 0;
     v1 = minVert[i];
     v2 = maxVert[i];
     d1[0] = v1.coords[0] - v2.coords[0];
     d1[1] = v1.coords[1] - v2.coords[1];
     d1[2] = v1.coords[2] - v2.coords[2];
-
     for (v = vHead.next; v !== vHead; v = v.next) {
       d2[0] = v.coords[0] - v2.coords[0];
       d2[1] = v.coords[1] - v2.coords[1];
@@ -18043,7 +16824,6 @@ Tesselator.prototype = {
       tNorm[1] = d1[2] * d2[0] - d1[0] * d2[2];
       tNorm[2] = d1[0] * d2[1] - d1[1] * d2[0];
       tLen2 = tNorm[0] * tNorm[0] + tNorm[1] * tNorm[1] + tNorm[2] * tNorm[2];
-
       if (tLen2 > maxLen2) {
         maxLen2 = tLen2;
         norm[0] = tNorm[0];
@@ -18051,7 +16831,6 @@ Tesselator.prototype = {
         norm[2] = tNorm[2];
       }
     }
-
     if (maxLen2 <= 0) {
       /* All points lie on a single line -- any decent normal will do */
       norm[0] = norm[1] = norm[2] = 0;
@@ -18061,38 +16840,33 @@ Tesselator.prototype = {
   checkOrientation_: function () {
     var area;
     var f,
-        fHead = this.mesh.fHead;
+      fHead = this.mesh.fHead;
     var v,
-        vHead = this.mesh.vHead;
+      vHead = this.mesh.vHead;
     var e;
+
     /* When we compute the normal automatically, we choose the orientation
     * so that the the sum of the signed areas of all contours is non-negative.
     */
-
     area = 0;
-
     for (f = fHead.next; f !== fHead; f = f.next) {
       e = f.anEdge;
       if (e.winding <= 0) continue;
-
       do {
         area += (e.Org.s - e.Dst.s) * (e.Org.t + e.Dst.t);
         e = e.Lnext;
       } while (e !== f.anEdge);
     }
-
     if (area < 0) {
       /* Reverse the orientation by flipping all the t-coordinates */
       for (v = vHead.next; v !== vHead; v = v.next) {
         v.t = -v.t;
       }
-
       this.tUnit[0] = -this.tUnit[0];
       this.tUnit[1] = -this.tUnit[1];
       this.tUnit[2] = -this.tUnit[2];
     }
   },
-
   /*	#ifdef FOR_TRITE_TEST_PROGRAM
     #include <stdlib.h>
     extern int RandomSweep;
@@ -18100,7 +16874,6 @@ Tesselator.prototype = {
     #define S_UNIT_Y	(RandomSweep ? (2*drand48()-1) : 0.0)
     #else
     #if defined(SLANTED_SWEEP) */
-
   /* The "feature merging" is not intended to be complete.  There are
   * special cases where edges are nearly parallel to the sweep line
   * which are not implemented.  The algorithm should still behave
@@ -18110,7 +16883,6 @@ Tesselator.prototype = {
   * direction to be something unusual (ie. not parallel to one of the
   * coordinate axes).
   */
-
   /*	#define S_UNIT_X	(TESSreal)0.50941539564955385	// Pre-normalized
     #define S_UNIT_Y	(TESSreal)0.86052074622010633
     #else
@@ -18124,24 +16896,23 @@ Tesselator.prototype = {
   */
   projectPolygon_: function () {
     var v,
-        vHead = this.mesh.vHead;
+      vHead = this.mesh.vHead;
     var norm = [0, 0, 0];
     var sUnit, tUnit;
     var i,
-        first,
-        computedNormal = false;
+      first,
+      computedNormal = false;
     norm[0] = this.normal[0];
     norm[1] = this.normal[1];
     norm[2] = this.normal[2];
-
     if (norm[0] === 0.0 && norm[1] === 0.0 && norm[2] === 0.0) {
       this.computeNormal_(norm);
       computedNormal = true;
     }
-
     sUnit = this.sUnit;
     tUnit = this.tUnit;
     i = this.longAxis_(norm);
+
     /*	#if defined(FOR_TRITE_TEST_PROGRAM) || defined(TRUE_PROJECT)
         // Choose the initial sUnit vector to be approximately perpendicular
         // to the normal.
@@ -18165,31 +16936,26 @@ Tesselator.prototype = {
         tUnit[2] = norm[0]*sUnit[1] - norm[1]*sUnit[0];
         Normalize( tUnit );
       #else*/
-
     /* Project perpendicular to a coordinate axis -- better numerically */
-
     sUnit[i] = 0;
     sUnit[(i + 1) % 3] = 1.0;
     sUnit[(i + 2) % 3] = 0.0;
     tUnit[i] = 0;
     tUnit[(i + 1) % 3] = 0.0;
-    tUnit[(i + 2) % 3] = norm[i] > 0 ? 1.0 : -1.0; //	#endif
+    tUnit[(i + 2) % 3] = norm[i] > 0 ? 1.0 : -1.0;
+    //	#endif
 
     /* Project the vertices onto the sweep plane */
-
     for (v = vHead.next; v !== vHead; v = v.next) {
       v.s = this.dot_(v.coords, sUnit);
       v.t = this.dot_(v.coords, tUnit);
     }
-
     if (computedNormal) {
       this.checkOrientation_();
     }
+
     /* Compute ST bounds. */
-
-
     first = true;
-
     for (v = vHead.next; v !== vHead; v = v.next) {
       if (first) {
         this.bmin[0] = this.bmax[0] = v.s;
@@ -18207,7 +16973,6 @@ Tesselator.prototype = {
     eDst.winding += eSrc.winding;
     eDst.Sym.winding += eSrc.Sym.winding;
   },
-
   /* tessMeshTessellateMonoRegion( face ) tessellates a monotone region
   * (what else would it do??)  The region must consist of a single
   * loop of half-edges (see mesh.h) oriented CCW.  "Monotone" in this
@@ -18238,21 +17003,17 @@ Tesselator.prototype = {
   //	int tessMeshTessellateMonoRegion( TESSmesh *mesh, TESSface *face )
   tessellateMonoRegion_: function (mesh, face) {
     var up, lo;
+
     /* All edges are oriented CCW around the boundary of the region.
     * First, find the half-edge whose origin vertex is rightmost.
     * Since the sweep goes from left to right, face->anEdge should
     * be close to the edge we want.
     */
-
     up = face.anEdge;
     assert(up.Lnext !== up && up.Lnext.Lnext !== up);
-
     for (; Geom.vertLeq(up.Dst, up.Org); up = up.Lprev);
-
     for (; Geom.vertLeq(up.Org, up.Dst); up = up.Lnext);
-
     lo = up.Lprev;
-
     while (up.Lnext !== lo) {
       if (Geom.vertLeq(up.Dst, lo.Org)) {
         /* up->Dst is on the left.  It is safe to form triangles from lo->Org.
@@ -18260,39 +17021,33 @@ Tesselator.prototype = {
         * are CW, given that the upper and lower chains are truly monotone.
         */
         while (lo.Lnext !== up && (Geom.edgeGoesLeft(lo.Lnext) || Geom.edgeSign(lo.Org, lo.Dst, lo.Lnext.Dst) <= 0.0)) {
-          var tempHalfEdge = mesh.connect(lo.Lnext, lo); //if (tempHalfEdge == NULL) return 0;
-
+          var tempHalfEdge = mesh.connect(lo.Lnext, lo);
+          //if (tempHalfEdge == NULL) return 0;
           lo = tempHalfEdge.Sym;
         }
-
         lo = lo.Lprev;
       } else {
         /* lo->Org is on the left.  We can make CCW triangles from up->Dst. */
         while (lo.Lnext !== up && (Geom.edgeGoesRight(up.Lprev) || Geom.edgeSign(up.Dst, up.Org, up.Lprev.Org) >= 0.0)) {
-          var tempHalfEdge = mesh.connect(up, up.Lprev); //if (tempHalfEdge == NULL) return 0;
-
+          var tempHalfEdge = mesh.connect(up, up.Lprev);
+          //if (tempHalfEdge == NULL) return 0;
           up = tempHalfEdge.Sym;
         }
-
         up = up.Lnext;
       }
     }
+
     /* Now lo->Org == up->Dst == the leftmost vertex.  The remaining region
     * can be tessellated in a fan from this leftmost vertex.
     */
-
-
     assert(lo.Lnext !== up);
-
     while (lo.Lnext.Lnext !== up) {
-      var tempHalfEdge = mesh.connect(lo.Lnext, lo); //if (tempHalfEdge == NULL) return 0;
-
+      var tempHalfEdge = mesh.connect(lo.Lnext, lo);
+      //if (tempHalfEdge == NULL) return 0;
       lo = tempHalfEdge.Sym;
     }
-
     return true;
   },
-
   /* tessMeshTessellateInterior( mesh ) tessellates each region of
   * the mesh which is marked "inside" the polygon.  Each such region
   * must be monotone.
@@ -18300,20 +17055,17 @@ Tesselator.prototype = {
   //int tessMeshTessellateInterior( TESSmesh *mesh )
   tessellateInterior_: function (mesh) {
     var f, next;
-    /*LINTED*/
 
+    /*LINTED*/
     for (f = mesh.fHead.next; f !== mesh.fHead; f = next) {
       /* Make sure we don''t try to tessellate the new triangles. */
       next = f.next;
-
       if (f.inside) {
         if (!this.tessellateMonoRegion_(mesh, f)) return false;
       }
     }
-
     return true;
   },
-
   /* tessMeshDiscardExterior( mesh ) zaps (ie. sets to NULL) all faces
   * which are not marked "inside" the polygon.  Since further mesh operations
   * on NULL faces are not allowed, the main purpose is to clean up the
@@ -18322,18 +17074,16 @@ Tesselator.prototype = {
   //void tessMeshDiscardExterior( TESSmesh *mesh )
   discardExterior_: function (mesh) {
     var f, next;
-    /*LINTED*/
 
+    /*LINTED*/
     for (f = mesh.fHead.next; f !== mesh.fHead; f = next) {
       /* Since f will be destroyed, save its next pointer. */
       next = f.next;
-
       if (!f.inside) {
         mesh.zapFace(f);
       }
     }
   },
-
   /* tessMeshSetWindingNumber( mesh, value, keepOnlyBoundary ) resets the
   * winding numbers on all edges so that regions marked "inside" the
   * polygon have a winding number of "value", and regions outside
@@ -18345,10 +17095,8 @@ Tesselator.prototype = {
   //	int tessMeshSetWindingNumber( TESSmesh *mesh, int value, int keepOnlyBoundary )
   setWindingNumber_: function (mesh, value, keepOnlyBoundary) {
     var e, eNext;
-
     for (e = mesh.eHead.next; e !== mesh.eHead; e = eNext) {
       eNext = e.next;
-
       if (e.Rface.inside !== e.Lface.inside) {
         /* This is a boundary edge (one side is interior, one is exterior). */
         e.winding = e.Lface.inside ? value : -value;
@@ -18375,40 +17123,36 @@ Tesselator.prototype = {
     var maxVertexCount = 0;
     var faceVerts, i;
     var elements = 0;
-    var vert; // Assume that the input data is triangles now.
-    // Try to merge as many polygons as possible
+    var vert;
 
+    // Assume that the input data is triangles now.
+    // Try to merge as many polygons as possible
     if (polySize > 3) {
       mesh.mergeConvexFaces(polySize);
-    } // Mark unused
+    }
 
+    // Mark unused
+    for (v = mesh.vHead.next; v !== mesh.vHead; v = v.next) v.n = -1;
 
-    for (v = mesh.vHead.next; v !== mesh.vHead; v = v.next) v.n = -1; // Create unique IDs for all vertices and faces.
-
-
+    // Create unique IDs for all vertices and faces.
     for (f = mesh.fHead.next; f !== mesh.fHead; f = f.next) {
       f.n = -1;
       if (!f.inside) continue;
       edge = f.anEdge;
       faceVerts = 0;
-
       do {
         v = edge.Org;
-
         if (v.n === -1) {
           v.n = maxVertexCount;
           maxVertexCount++;
         }
-
         faceVerts++;
         edge = edge.Lnext;
       } while (edge !== f.anEdge);
-
       assert(faceVerts <= polySize);
       f.n = maxFaceCount;
       ++maxFaceCount;
     }
-
     this.elementCount = maxFaceCount;
     if (elementType === Tess2.CONNECTED_POLYGONS) maxFaceCount *= 2;
     /*		tess.elements = (TESSindex*)tess->alloc.memalloc( tess->alloc.userData,
@@ -18418,7 +17162,6 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
     this.elements = [];
     this.elements.length = maxFaceCount * polySize;
     this.vertexCount = maxVertexCount;
@@ -18429,9 +17172,9 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
     this.vertices = [];
     this.vertices.length = maxVertexCount * vertexSize;
+
     /*		tess->vertexIndices = (TESSindex*)tess->alloc.memalloc( tess->alloc.userData,
                                       sizeof(TESSindex) * tess->vertexCount );
         if (!tess->vertexIndices)
@@ -18439,51 +17182,47 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
     this.vertexIndices = [];
-    this.vertexIndices.length = maxVertexCount; // Output vertices.
+    this.vertexIndices.length = maxVertexCount;
 
+    // Output vertices.
     for (v = mesh.vHead.next; v !== mesh.vHead; v = v.next) {
       if (v.n !== -1) {
         // Store coordinate
         var idx = v.n * vertexSize;
         this.vertices[idx + 0] = v.coords[0];
         this.vertices[idx + 1] = v.coords[1];
-        if (vertexSize > 2) this.vertices[idx + 2] = v.coords[2]; // Store vertex index.
-
+        if (vertexSize > 2) this.vertices[idx + 2] = v.coords[2];
+        // Store vertex index.
         this.vertexIndices[v.n] = v.idx;
       }
-    } // Output indices.
+    }
 
-
+    // Output indices.
     var nel = 0;
-
     for (f = mesh.fHead.next; f !== mesh.fHead; f = f.next) {
-      if (!f.inside) continue; // Store polygon
+      if (!f.inside) continue;
 
+      // Store polygon
       edge = f.anEdge;
       faceVerts = 0;
-
       do {
         v = edge.Org;
         this.elements[nel++] = v.n;
         faceVerts++;
         edge = edge.Lnext;
-      } while (edge !== f.anEdge); // Fill unused.
+      } while (edge !== f.anEdge);
+      // Fill unused.
+      for (i = faceVerts; i < polySize; ++i) this.elements[nel++] = -1;
 
-
-      for (i = faceVerts; i < polySize; ++i) this.elements[nel++] = -1; // Store polygon connectivity
-
-
+      // Store polygon connectivity
       if (elementType === Tess2.CONNECTED_POLYGONS) {
         edge = f.anEdge;
-
         do {
           this.elements[nel++] = this.getNeighbourFace_(edge);
           edge = edge.Lnext;
-        } while (edge !== f.anEdge); // Fill unused.
-
-
+        } while (edge !== f.anEdge);
+        // Fill unused.
         for (i = faceVerts; i < polySize; ++i) this.elements[nel++] = -1;
       }
     }
@@ -18500,18 +17239,16 @@ Tesselator.prototype = {
     var vertCount = 0;
     this.vertexCount = 0;
     this.elementCount = 0;
-
     for (f = mesh.fHead.next; f !== mesh.fHead; f = f.next) {
       if (!f.inside) continue;
       start = edge = f.anEdge;
-
       do {
         this.vertexCount++;
         edge = edge.Lnext;
       } while (edge !== start);
-
       this.elementCount++;
     }
+
     /*		tess->elements = (TESSindex*)tess->alloc.memalloc( tess->alloc.userData,
                                   sizeof(TESSindex) * tess->elementCount * 2 );
         if (!tess->elements)
@@ -18519,10 +17256,9 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
-
     this.elements = [];
     this.elements.length = this.elementCount * 2;
+
     /*		tess->vertices = (TESSreal*)tess->alloc.memalloc( tess->alloc.userData,
                                   sizeof(TESSreal) * tess->vertexCount * vertexSize );
         if (!tess->vertices)
@@ -18530,9 +17266,9 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
     this.vertices = [];
     this.vertices.length = this.vertexCount * vertexSize;
+
     /*		tess->vertexIndices = (TESSindex*)tess->alloc.memalloc( tess->alloc.userData,
                                       sizeof(TESSindex) * tess->vertexCount );
         if (!tess->vertexIndices)
@@ -18540,19 +17276,16 @@ Tesselator.prototype = {
           tess->outOfMemory = 1;
           return;
         }*/
-
     this.vertexIndices = [];
     this.vertexIndices.length = this.vertexCount;
     var nv = 0;
     var nvi = 0;
     var nel = 0;
     startVert = 0;
-
     for (f = mesh.fHead.next; f !== mesh.fHead; f = f.next) {
       if (!f.inside) continue;
       vertCount = 0;
       start = edge = f.anEdge;
-
       do {
         this.vertices[nv++] = edge.Org.coords[0];
         this.vertices[nv++] = edge.Org.coords[1];
@@ -18561,7 +17294,6 @@ Tesselator.prototype = {
         vertCount++;
         edge = edge.Lnext;
       } while (edge !== start);
-
       this.elements[nel++] = startVert;
       this.elements[nel++] = vertCount;
       startVert += vertCount;
@@ -18579,7 +17311,6 @@ Tesselator.prototype = {
     if (size < 2) size = 2;
     if (size > 3) size = 3;
     e = null;
-
     for (i = 0; i < vertices.length; i += size) {
       if (e === null) {
         /* Make a self-loop (one vertex, one edge). */
@@ -18588,7 +17319,6 @@ Tesselator.prototype = {
                   tess->outOfMemory = 1;
                   return;
                 }*/
-
         this.mesh.splice(e, e.Sym);
       } else {
         /* Create a new vertex and edge which immediately follow e
@@ -18597,21 +17327,19 @@ Tesselator.prototype = {
         this.mesh.splitEdge(e);
         e = e.Lnext;
       }
+
       /* The new vertex is now e->Org. */
-
-
       e.Org.coords[0] = vertices[i + 0];
       e.Org.coords[1] = vertices[i + 1];
       if (size > 2) e.Org.coords[2] = vertices[i + 2];else e.Org.coords[2] = 0.0;
       /* Store the insertion number so that the vertex can be later recognized. */
-
       e.Org.idx = this.vertexIndexCounter++;
+
       /* The winding of an edge says how the winding number changes as we
       * cross from the edge''s right face to its left face.  We add the
       * vertices in such an order that a CCW contour will add +1 to
       * the winding number of the region inside the contour.
       */
-
       e.winding = 1;
       e.Sym.winding = -1;
     }
@@ -18622,16 +17350,15 @@ Tesselator.prototype = {
     this.elements = [];
     this.vertexIndices = [];
     this.vertexIndexCounter = 0;
-
     if (normal) {
       this.normal[0] = normal[0];
       this.normal[1] = normal[1];
       this.normal[2] = normal[2];
     }
-
     this.windingRule = windingRule;
     if (vertexSize < 2) vertexSize = 2;
     if (vertexSize > 3) vertexSize = 3;
+
     /*		if (setjmp(tess->env) != 0) { 
           // come back here if out of memory
           return 0;
@@ -18640,50 +17367,47 @@ Tesselator.prototype = {
     if (!this.mesh) {
       return false;
     }
+
     /* Determine the polygon normal and project vertices onto the plane
     * of the polygon.
     */
-
-
     this.projectPolygon_();
+
     /* tessComputeInterior( tess ) computes the planar arrangement specified
     * by the given contours, and further subdivides this arrangement
     * into regions.  Each region is marked "inside" if it belongs
     * to the polygon, according to the rule given by tess->windingRule.
     * Each interior region is guaranteed be monotone.
     */
-
     Sweep.computeInterior(this);
     var mesh = this.mesh;
+
     /* If the user wants only the boundary contours, we throw away all edges
     * except those which separate the interior from the exterior.
     * Otherwise we tessellate all the regions marked "inside".
     */
-
     if (elementType === Tess2.BOUNDARY_CONTOURS) {
       this.setWindingNumber_(mesh, 1, true);
     } else {
       this.tessellateInterior_(mesh);
-    } //		if (rc == 0) longjmp(tess->env,1);  /* could've used a label */
-
+    }
+    //		if (rc == 0) longjmp(tess->env,1);  /* could've used a label */
 
     mesh.check();
-
     if (elementType === Tess2.BOUNDARY_CONTOURS) {
-      this.outputContours_(mesh, vertexSize);
-      /* output contours */
+      this.outputContours_(mesh, vertexSize); /* output contours */
     } else {
-      this.outputPolymesh_(mesh, elementType, polySize, vertexSize);
-      /* output polygons */
-    } //			tess.mesh = null;
+      this.outputPolymesh_(mesh, elementType, polySize, vertexSize); /* output polygons */
+    }
 
+    //			tess.mesh = null;
 
     return true;
   }
 };
 
 /***/ }),
-/* 62 */
+/* 57 */
 /***/ (function(module, exports) {
 
 module.exports = extend
@@ -18708,7 +17432,7 @@ function extend() {
 
 
 /***/ }),
-/* 63 */
+/* 58 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18717,22 +17441,18 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "applyShader", function() { return applyShader; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createCloudShaders", function() { return createCloudShaders; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "applyCloudShader", function() { return applyCloudShader; });
-/* harmony import */ var _shader_vert__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(64);
-/* harmony import */ var _shader_frag__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(65);
-/* harmony import */ var _shader_cloud_vert__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(66);
-/* harmony import */ var _shader_cloud_frag__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(67);
+/* harmony import */ var _shader_vert__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(59);
+/* harmony import */ var _shader_frag__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(60);
+/* harmony import */ var _shader_cloud_vert__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(61);
+/* harmony import */ var _shader_cloud_frag__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(62);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
 
-
-
 const _shaders = Symbol('shaders');
-
 function createShaders(renderer) {
   renderer[_shaders] = [];
-
   for (let i = 0; i < 16; i++) {
     const defines = [];
     const hasTexture = !!(i & 0x1);
@@ -18745,16 +17465,13 @@ function createShaders(renderer) {
     if (hasClipPath) defines.push('#define CLIPPATH 1');
     const prefix = `${defines.join('\n')}\n`;
     const samplerDef = [];
-
     if (hasTexture) {
       samplerDef.push('uniform sampler2D u_texSampler;');
     }
-
     if (hasClipPath) {
       samplerDef.push('uniform sampler2D u_clipSampler;');
-    } // renderer.createProgram(prefix + samplerDef.join('\n') + fragShader, prefix + vertShader);
-
-
+    }
+    // renderer.createProgram(prefix + samplerDef.join('\n') + fragShader, prefix + vertShader);
     renderer[_shaders][i] = [prefix + samplerDef.join('\n') + _shader_frag__WEBPACK_IMPORTED_MODULE_1__["default"], prefix + _shader_vert__WEBPACK_IMPORTED_MODULE_0__["default"]];
   }
 }
@@ -18766,12 +17483,10 @@ function applyShader(renderer, {
 } = {}) {
   const idx = hasTexture | hasFilter << 1 | hasGradient << 2 | hasClipPath << 3;
   let program = renderer[_shaders][idx];
-
   if (Array.isArray(program)) {
     program = renderer.createProgram(...program);
     renderer[_shaders][idx] = program;
   }
-
   if (renderer.program !== program) {
     renderer.useProgram(program, {
       a_color: {
@@ -18799,20 +17514,17 @@ function createCloudShaders(renderer) {
     if (hasClipPath) defines.push('#define CLIPPATH 1');
     const prefix = `${defines.join('\n')}\n`;
     const samplerDef = [];
-
     if (hasTexture) {
       samplerDef.push('uniform sampler2D u_texSampler;');
-
       for (let j = 0; j < 12; j++) {
         samplerDef.push(`uniform sampler2D u_texFrame${j};`);
       }
     }
-
     if (hasClipPath) {
       samplerDef.push('uniform sampler2D u_clipSampler;');
     }
-
-    cloudShaders[i] = [prefix + samplerDef.join('\n') + _shader_cloud_frag__WEBPACK_IMPORTED_MODULE_3__["default"], prefix + _shader_cloud_vert__WEBPACK_IMPORTED_MODULE_2__["default"]]; // renderer.createProgram(prefix + samplerDef.join('\n') + fragShaderCloud, prefix + vertShaderCloud);
+    cloudShaders[i] = [prefix + samplerDef.join('\n') + _shader_cloud_frag__WEBPACK_IMPORTED_MODULE_3__["default"], prefix + _shader_cloud_vert__WEBPACK_IMPORTED_MODULE_2__["default"]];
+    // renderer.createProgram(prefix + samplerDef.join('\n') + fragShaderCloud, prefix + vertShaderCloud);
   }
 }
 function applyCloudShader(renderer, {
@@ -18825,12 +17537,10 @@ function applyCloudShader(renderer, {
 } = {}) {
   const idx = hasTexture | hasFilter << 1 | hasGradient << 2 | hasCloudColor << 3 | hasCloudFilter << 4 | hasClipPath << 5;
   let program = cloudShaders[idx];
-
   if (Array.isArray(program)) {
     program = renderer.createProgram(...program);
     cloudShaders[idx] = program;
   }
-
   if (renderer.program !== program) {
     renderer.useProgram(program, {
       a_color: {
@@ -18854,7 +17564,7 @@ function applyCloudShader(renderer, {
 }
 
 /***/ }),
-/* 64 */
+/* 59 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18862,7 +17572,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ("attribute vec3 a_vertexPosition;\nattribute vec4 a_color;\nvarying vec4 vColor;\nvarying float flagBackground;\nuniform vec2 u_resolution;\nuniform mat3 viewMatrix;\nuniform mat3 projectionMatrix;\n\n#ifdef TEXTURE\nattribute vec3 a_vertexTextureCoord;\nvarying vec3 vTextureCoord;\nattribute vec4 a_sourceRect;\nvarying vec4 vSourceRect;\n#endif\n\n#ifdef CLIPPATH\nattribute vec2 a_clipUV;\nvarying vec2 vClipUV;\n#endif\n\n#ifdef GRADIENT\nuniform float u_radialGradientVector[6];\nvarying vec3 vGradientVector1;\nvarying vec3 vGradientVector2;\n#endif\n\nvoid main() {\n  gl_PointSize = 1.0;\n\n  vec3 pos = projectionMatrix * viewMatrix * vec3(a_vertexPosition.xy, 1.0);\n  gl_Position = vec4(pos.xy, 1.0, 1.0);\n\n#ifdef GRADIENT\n  vec3 vg1 = viewMatrix * vec3(u_radialGradientVector[0], u_radialGradientVector[1], 1.0);\n  vec3 vg2 = viewMatrix * vec3(u_radialGradientVector[3], u_radialGradientVector[4], 1.0);\n  float h = u_resolution.y;\n  vg1.y = h - vg1.y;\n  vg2.y = h - vg2.y;\n  vGradientVector1 = vec3(vg1.xy, u_radialGradientVector[2]);\n  vGradientVector2 = vec3(vg2.xy, u_radialGradientVector[5]);\n#endif\n  \n  flagBackground = a_vertexPosition.z;\n  vColor = a_color;\n\n#ifdef TEXTURE\n  vTextureCoord = a_vertexTextureCoord;\n  vSourceRect = a_sourceRect;\n#endif\n\n#ifdef CLIPPATH\n  vClipUV = a_clipUV;\n#endif\n}");
 
 /***/ }),
-/* 65 */
+/* 60 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18870,7 +17580,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ("precision mediump float;\n\nvarying vec4 vColor;\nvarying float flagBackground;\n\n#ifdef TEXTURE\nvarying vec3 vTextureCoord;\nvarying vec4 vSourceRect;\n#endif\n\n#ifdef CLIPPATH\nvarying vec2 vClipUV;\n#endif\n\n#ifdef FILTER\nuniform int u_filterFlag;\nuniform float u_colorMatrix[20];\n#endif\n\n#ifdef GRADIENT\nvarying vec3 vGradientVector1;\nvarying vec3 vGradientVector2;\nuniform float u_colorSteps[40];\nuniform int u_gradientType;\n// uniform float u_radialGradientVector[6];\n\nvoid gradient(inout vec4 color, vec3 gv1, vec3 gv2, float colorSteps[40]) {\n  float t;\n  // center circle radius\n  float cr = gv1.z;\n  // focal circle radius\n  float fr = gv2.z;\n\n  if(cr > 0.0 || fr > 0.0) {\n    // radial gradient\n    vec2 center = gv1.xy;\n    vec2 focal = gv2.xy;\n    float x = focal.x - gl_FragCoord.x;\n    float y = focal.y - gl_FragCoord.y;\n    float dx = focal.x - center.x;\n    float dy = focal.y - center.y;\n    float dr = cr - fr;\n    float a = dx * dx + dy * dy - dr * dr;\n    float b = -2.0 * (y * dy + x * dx + fr * dr);\n    float c = x * x + y * y - fr * fr;\n    t = 1.0 - 0.5 * (1.0 / a) * (-b + sqrt(b * b - 4.0 * a * c));\n  } else {\n    // linear gradient\n    vec2 v1 = gl_FragCoord.xy - gv1.xy;\n    vec2 v2 = gv2.xy - gv1.xy;\n    t = (v1.x * v2.x + v1.y * v2.y) / (v2.x * v2.x + v2.y * v2.y);\n  }\n\n  vec4 colors[8];\n  colors[0] = vec4(colorSteps[1], colorSteps[2], colorSteps[3], colorSteps[4]);\n  colors[1] = vec4(colorSteps[6], colorSteps[7], colorSteps[8], colorSteps[9]);\n  colors[2] = vec4(colorSteps[11], colorSteps[12], colorSteps[13], colorSteps[14]);\n  colors[3] = vec4(colorSteps[16], colorSteps[17], colorSteps[18], colorSteps[19]);\n  colors[4] = vec4(colorSteps[21], colorSteps[22], colorSteps[23], colorSteps[24]);\n  colors[5] = vec4(colorSteps[26], colorSteps[27], colorSteps[28], colorSteps[29]);\n  colors[6] = vec4(colorSteps[31], colorSteps[32], colorSteps[33], colorSteps[34]);\n  colors[7] = vec4(colorSteps[36], colorSteps[37], colorSteps[38], colorSteps[39]);\n  \n  float steps[8];\n  steps[0] = colorSteps[0];\n  steps[1] = colorSteps[5];\n  steps[2] = colorSteps[10];\n  steps[3] = colorSteps[15];\n  steps[4] = colorSteps[20];\n  steps[5] = colorSteps[25];\n  steps[6] = colorSteps[30];\n  steps[7] = colorSteps[35];\n\n  color = colors[0];\n  for (int i = 1; i < 8; i++) {\n    if (steps[i] < 0.0 || steps[i] > 1.0) {\n      break;\n    }\n    if(steps[i] == steps[i - 1]) {\n      color = colors[i];\n    } else {\n      color = mix(color, colors[i], clamp((t - steps[i - 1]) / (steps[i] - steps[i - 1]), 0.0, 1.0));\n    }\n    if (steps[i] >= t) {\n      break;\n    }\n  }\n}\n#endif\n\n#ifdef FILTER\nvoid transformColor(inout vec4 color, in float colorMatrix[20]) {\n  float r = color.r, g = color.g, b = color.b, a = color.a;\n  color[0] = colorMatrix[0] * r + colorMatrix[1] * g + colorMatrix[2] * b + colorMatrix[3] * a + colorMatrix[4];\n  color[1] = colorMatrix[5] * r + colorMatrix[6] * g + colorMatrix[7] * b + colorMatrix[8] * a + colorMatrix[9];\n  color[2] = colorMatrix[10] * r + colorMatrix[11] * g + colorMatrix[12] * b + colorMatrix[13] * a + colorMatrix[14];\n  color[3] = colorMatrix[15] * r + colorMatrix[16] * g + colorMatrix[17] * b + colorMatrix[18] * a + colorMatrix[19];\n}\n#endif\n\nvoid main() {\n  vec4 color = vColor;\n  float opacity = abs(flagBackground);\n\n#ifdef GRADIENT\n  if(u_gradientType > 0 && flagBackground > 0.0 || u_gradientType == 0 && flagBackground <= 0.0) {\n    gradient(color, vGradientVector1, vGradientVector2, u_colorSteps);\n  }\n#endif\n\n  if(opacity < 1.0) {\n    color.a *= opacity;\n  }\n\n#ifdef TEXTURE\n  if(flagBackground > 0.0) {\n    vec3 texCoord = vTextureCoord;\n\n    if(texCoord.z == 1.0) {\n      texCoord = fract(texCoord);\n    }\n\n    if(texCoord.x <= 1.0 && texCoord.x >= 0.0\n      && texCoord.y <= 1.0 && texCoord.y >= 0.0) {\n      if(vSourceRect.z > 0.0) {\n        texCoord.x = vSourceRect.x + texCoord.x * vSourceRect.z;\n        texCoord.y = 1.0 - (vSourceRect.y + (1.0 - texCoord.y) * vSourceRect.w);\n      }\n      vec4 texColor = texture2D(u_texSampler, texCoord.xy);\n      float alpha = texColor.a;\n      if(opacity < 1.0) {\n        texColor.a *= opacity;\n        alpha *= mix(0.465, 1.0, opacity);\n      }\n      // color = mix(color, texColor, texColor.a);\n      color.rgb = mix(color.rgb, texColor.rgb, alpha);\n      // color.rgb = mix(texColor.rgb, color.rgb, color.a);\n      color.rgb = mix(texColor.rgb, color.rgb, clamp(color.a / max(0.0001, texColor.a), 0.0, 1.0));\n      color.a = texColor.a + (1.0 - texColor.a) * color.a;\n    }\n  }\n#endif\n\n#ifdef FILTER\n  if(u_filterFlag > 0) {\n    transformColor(color, u_colorMatrix);\n  }\n#endif\n\n#ifdef CLIPPATH\n  float clip = texture2D(u_clipSampler, vClipUV).r;\n  color *= clip;\n#endif\n\n  gl_FragColor = color;\n}");
 
 /***/ }),
-/* 66 */
+/* 61 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18878,7 +17588,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ("attribute vec3 a_vertexPosition;\nattribute vec4 a_color;\nvarying vec4 vColor;\nvarying float flagBackground;\nattribute vec3 a_transform0;\nattribute vec3 a_transform1;\nuniform vec2 u_resolution;\nuniform mat3 viewMatrix;\nuniform mat3 projectionMatrix;\n\n#ifdef TEXTURE\nattribute vec3 a_vertexTextureCoord;\nvarying vec3 vTextureCoord;\nattribute float a_frameIndex;\nvarying float frameIndex;\nattribute vec4 a_sourceRect;\nvarying vec4 vSourceRect;\n#endif\n\n#ifdef CLIPPATH\nattribute vec2 a_clipUV;\nvarying vec2 vClipUV;\n#endif\n\n#ifdef CLOUDFILTER\nattribute vec4 a_colorCloud0;\nattribute vec4 a_colorCloud1;\nattribute vec4 a_colorCloud2;\nattribute vec4 a_colorCloud3;\nattribute vec4 a_colorCloud4;\nvarying vec4 colorCloud0;\nvarying vec4 colorCloud1;\nvarying vec4 colorCloud2;\nvarying vec4 colorCloud3;\nvarying vec4 colorCloud4;\n#endif\n\n#ifdef CLOUDCOLOR\nattribute vec4 a_fillCloudColor;\nattribute vec4 a_strokeCloudColor;\n#endif\n\n#ifdef GRADIENT\nuniform float u_radialGradientVector[6];\nvarying vec3 vGradientVector1;\nvarying vec3 vGradientVector2;\n#endif\n\nvoid main() {\n  gl_PointSize = 1.0;\n\n  mat3 modelMatrix = mat3(\n    a_transform0.x, a_transform1.x, 0, \n    a_transform0.y, a_transform1.y, 0,\n    a_transform0.z, a_transform1.z, 1\n  );\n\n  vec3 pos = projectionMatrix * viewMatrix * modelMatrix * vec3(a_vertexPosition.xy, 1.0);\n  gl_Position = vec4(pos.xy, 1.0, 1.0);\n\n#ifdef GRADIENT\n  vec3 vg1 = viewMatrix * vec3(u_radialGradientVector[0], u_radialGradientVector[1], 1.0);\n  vec3 vg2 = viewMatrix * vec3(u_radialGradientVector[3], u_radialGradientVector[4], 1.0);\n  float h = u_resolution.y;\n  vg1.y = h - vg1.y;\n  vg2.y = h - vg2.y;\n  vGradientVector1 = vec3(vg1.xy, u_radialGradientVector[2]);\n  vGradientVector2 = vec3(vg2.xy, u_radialGradientVector[5]);\n#endif\n  \n  flagBackground = a_vertexPosition.z;\n\n#ifdef CLOUDCOLOR\n  if(flagBackground > 0.0) {\n    vColor = mix(a_color, a_fillCloudColor, a_fillCloudColor.a);\n  } else {\n    vColor = mix(a_color, a_strokeCloudColor, a_strokeCloudColor.a);\n  }\n#else\n  vColor = a_color;\n#endif\n\n#ifdef TEXTURE\n  vTextureCoord = a_vertexTextureCoord;\n  frameIndex = a_frameIndex;\n  vSourceRect = a_sourceRect;\n#endif\n\n#ifdef CLIPPATH\n  vClipUV = a_clipUV;\n#endif\n\n#ifdef CLOUDFILTER\n  colorCloud0 = a_colorCloud0;\n  colorCloud1 = a_colorCloud1;\n  colorCloud2 = a_colorCloud2;\n  colorCloud3 = a_colorCloud3;\n  colorCloud4 = a_colorCloud4;\n#endif\n}");
 
 /***/ }),
-/* 67 */
+/* 62 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18886,7 +17596,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ __webpack_exports__["default"] = ("precision mediump float;\n\nvarying vec4 vColor;\nvarying float flagBackground;\n\n#ifdef TEXTURE\nvarying float frameIndex;\nvarying vec3 vTextureCoord;\nvarying vec4 vSourceRect;\n#endif\n\n#ifdef CLIPPATH\nvarying vec2 vClipUV;\n#endif\n\n#ifdef FILTER\nuniform int u_filterFlag;\nuniform float u_colorMatrix[20];\n#endif\n\n#ifdef CLOUDFILTER\nvarying vec4 colorCloud0;\nvarying vec4 colorCloud1;\nvarying vec4 colorCloud2;\nvarying vec4 colorCloud3;\nvarying vec4 colorCloud4;\n#endif\n\n#ifdef GRADIENT\nvarying vec3 vGradientVector1;\nvarying vec3 vGradientVector2;\nuniform float u_colorSteps[40];\nuniform int u_gradientType;\n\nvoid gradient(inout vec4 color, vec3 gv1, vec3 gv2, float colorSteps[40]) {\n  float t;\n  // center circle radius\n  float cr = gv1.z;\n  // focal circle radius\n  float fr = gv2.z;\n\n  if(cr > 0.0 || fr > 0.0) {\n    // radial gradient\n    vec2 center = gv1.xy;\n    vec2 focal = gv2.xy;\n    float x = focal.x - gl_FragCoord.x;\n    float y = focal.y - gl_FragCoord.y;\n    float dx = focal.x - center.x;\n    float dy = focal.y - center.y;\n    float dr = cr - fr;\n    float a = dx * dx + dy * dy - dr * dr;\n    float b = -2.0 * (y * dy + x * dx + fr * dr);\n    float c = x * x + y * y - fr * fr;\n    t = 1.0 - 0.5 * (1.0 / a) * (-b + sqrt(b * b - 4.0 * a * c));\n  } else {\n    // linear gradient\n    vec2 v1 = gl_FragCoord.xy - gv1.xy;\n    vec2 v2 = gv2.xy - gv1.xy;\n    t = (v1.x * v2.x + v1.y * v2.y) / (v2.x * v2.x + v2.y * v2.y);\n  }\n\n  vec4 colors[8];\n  colors[0] = vec4(colorSteps[1], colorSteps[2], colorSteps[3], colorSteps[4]);\n  colors[1] = vec4(colorSteps[6], colorSteps[7], colorSteps[8], colorSteps[9]);\n  colors[2] = vec4(colorSteps[11], colorSteps[12], colorSteps[13], colorSteps[14]);\n  colors[3] = vec4(colorSteps[16], colorSteps[17], colorSteps[18], colorSteps[19]);\n  colors[4] = vec4(colorSteps[21], colorSteps[22], colorSteps[23], colorSteps[24]);\n  colors[5] = vec4(colorSteps[26], colorSteps[27], colorSteps[28], colorSteps[29]);\n  colors[6] = vec4(colorSteps[31], colorSteps[32], colorSteps[33], colorSteps[34]);\n  colors[7] = vec4(colorSteps[36], colorSteps[37], colorSteps[38], colorSteps[39]);\n  \n  float steps[8];\n  steps[0] = colorSteps[0];\n  steps[1] = colorSteps[5];\n  steps[2] = colorSteps[10];\n  steps[3] = colorSteps[15];\n  steps[4] = colorSteps[20];\n  steps[5] = colorSteps[25];\n  steps[6] = colorSteps[30];\n  steps[7] = colorSteps[35];\n\n  color = colors[0];\n  for (int i = 1; i < 8; i++) {\n    if (steps[i] < 0.0 || steps[i] > 1.0) {\n      break;\n    }\n    if(steps[i] == steps[i - 1]) {\n      color = colors[i];\n    } else {\n      color = mix(color, colors[i], clamp((t - steps[i - 1]) / (steps[i] - steps[i - 1]), 0.0, 1.0));\n    }\n    if (steps[i] >= t) {\n      break;\n    }\n  }\n}\n#endif\n\nvoid transformColor(inout vec4 color, in float colorMatrix[20]) {\n  float r = color.r, g = color.g, b = color.b, a = color.a;\n  color[0] = colorMatrix[0] * r + colorMatrix[1] * g + colorMatrix[2] * b + colorMatrix[3] * a + colorMatrix[4];\n  color[1] = colorMatrix[5] * r + colorMatrix[6] * g + colorMatrix[7] * b + colorMatrix[8] * a + colorMatrix[9];\n  color[2] = colorMatrix[10] * r + colorMatrix[11] * g + colorMatrix[12] * b + colorMatrix[13] * a + colorMatrix[14];\n  color[3] = colorMatrix[15] * r + colorMatrix[16] * g + colorMatrix[17] * b + colorMatrix[18] * a + colorMatrix[19];\n}\n\n#ifdef CLOUDFILTER\nvoid buildCloudColor(inout float colorCloudMatrix[20]) {\n  colorCloudMatrix[0] = colorCloud0[0];\n  colorCloudMatrix[1] = colorCloud1[0];\n  colorCloudMatrix[2] = colorCloud2[0];\n  colorCloudMatrix[3] = colorCloud3[0];\n  colorCloudMatrix[4] = colorCloud4[0];\n\n  colorCloudMatrix[5] = colorCloud0[1];\n  colorCloudMatrix[6] = colorCloud1[1];\n  colorCloudMatrix[7] = colorCloud2[1];\n  colorCloudMatrix[8] = colorCloud3[1];\n  colorCloudMatrix[9] = colorCloud4[1];\n\n  colorCloudMatrix[10] = colorCloud0[2];\n  colorCloudMatrix[11] = colorCloud1[2];\n  colorCloudMatrix[12] = colorCloud2[2];\n  colorCloudMatrix[13] = colorCloud3[2];\n  colorCloudMatrix[14] = colorCloud4[2];\n\n  colorCloudMatrix[15] = colorCloud0[3];\n  colorCloudMatrix[16] = colorCloud1[3];\n  colorCloudMatrix[17] = colorCloud2[3];\n  colorCloudMatrix[18] = colorCloud3[3];\n  colorCloudMatrix[19] = colorCloud4[3];\n}\n#endif\n\nvoid main() {\n  vec4 color = vColor;\n  float opacity = abs(flagBackground);\n\n#ifdef GRADIENT\n  if(u_gradientType > 0 && flagBackground > 0.0 || u_gradientType == 0 && flagBackground <= 0.0) {\n    gradient(color, vGradientVector1, vGradientVector2, u_colorSteps);\n  }\n#endif\n\n  if(opacity < 1.0) {\n    color.a *= opacity;\n  }\n\n#ifdef TEXTURE\n  if(flagBackground > 0.0) {\n    vec3 texCoord = vTextureCoord;\n\n    if(texCoord.z == 1.0) {\n      texCoord = fract(texCoord);\n    }\n\n    if(texCoord.x <= 1.0 && texCoord.x >= 0.0\n      && texCoord.y <= 1.0 && texCoord.y >= 0.0) {\n      if(vSourceRect.z > 0.0) {\n        texCoord.x = vSourceRect.x + texCoord.x * vSourceRect.z;\n        texCoord.y = 1.0 - (vSourceRect.y + (1.0 - texCoord.y) * vSourceRect.w);\n      }\n      if(frameIndex < 0.0) {\n        vec4 texColor = texture2D(u_texSampler, texCoord.xy);\n        color = mix(color, texColor, texColor.a);\n      } else {\n        int index = int(floor(clamp(0.0, 11.0, frameIndex)));\n        vec4 texColor;\n        if(index == 0) texColor = texture2D(u_texFrame0, texCoord.xy);\n        else if(index == 1) texColor = texture2D(u_texFrame1, texCoord.xy);\n        else if(index == 2) texColor = texture2D(u_texFrame2, texCoord.xy);\n        else if(index == 3) texColor = texture2D(u_texFrame3, texCoord.xy);\n        else if(index == 4) texColor = texture2D(u_texFrame4, texCoord.xy);\n        else if(index == 5) texColor = texture2D(u_texFrame5, texCoord.xy);\n        else if(index == 6) texColor = texture2D(u_texFrame6, texCoord.xy);\n        else if(index == 7) texColor = texture2D(u_texFrame7, texCoord.xy);\n        else if(index == 8) texColor = texture2D(u_texFrame8, texCoord.xy);\n        else if(index == 9) texColor = texture2D(u_texFrame9, texCoord.xy);\n        else if(index == 10) texColor = texture2D(u_texFrame10, texCoord.xy);\n        else texColor = texture2D(u_texFrame11, texCoord.xy);\n        float alpha = texColor.a;\n        if(opacity < 1.0) {\n          texColor.a *= opacity;\n          alpha *= mix(0.465, 1.0, opacity);\n        }\n        // color = mix(color, texColor, texColor.a);\n        color.rgb = mix(color.rgb, texColor.rgb, alpha);\n        // color.rgb = mix(texColor.rgb, color.rgb, color.a);\n        color.rgb = mix(texColor.rgb, color.rgb, clamp(color.a / max(0.0001, texColor.a), 0.0, 1.0));\n        color.a = texColor.a + (1.0 - texColor.a) * color.a;\n      }\n    }\n  }\n#endif\n\n#ifdef FILTER\n  if(u_filterFlag > 0) {\n    transformColor(color, u_colorMatrix);\n  }\n#endif\n\n#ifdef CLOUDFILTER\n  float colorCloudMatrix[20];\n  buildCloudColor(colorCloudMatrix);\n  transformColor(color, colorCloudMatrix);\n#endif\n\n#ifdef CLIPPATH\n  float clip = texture2D(u_clipSampler, vClipUV).r;\n  color *= clip;\n#endif\n\n  gl_FragColor = color;\n}");
 
 /***/ }),
-/* 68 */
+/* 63 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18894,23 +17604,19 @@ __webpack_require__.r(__webpack_exports__);
 /* WEBPACK VAR INJECTION */(function(process, global) {/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "requestAnimationFrame", function() { return requestAnimationFrame; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "cancelAnimationFrame", function() { return cancelAnimationFrame; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function nowtime() {
   if (typeof performance !== 'undefined' && performance.now) {
     return performance.now();
   }
-
   if (typeof process !== 'undefined' && process.hrtime) {
     const [s, ns] = process.hrtime();
     return s * 1e3 + ns * 1e-6;
   }
-
   return Date.now ? Date.now() : new Date().getTime();
 }
-
-let requestAnimationFrame, // eslint-disable-line import/no-mutable-exports
-cancelAnimationFrame;
-
+let requestAnimationFrame,
+  // eslint-disable-line import/no-mutable-exports
+  cancelAnimationFrame;
 if (typeof global !== 'undefined' && typeof global.requestAnimationFrame === 'function') {
   requestAnimationFrame = global.requestAnimationFrame;
   cancelAnimationFrame = global.cancelAnimationFrame;
@@ -18920,17 +17626,15 @@ if (typeof global !== 'undefined' && typeof global.requestAnimationFrame === 'fu
       fn(nowtime());
     }, 16);
   };
-
   cancelAnimationFrame = function (id) {
     return clearTimeout(id);
   };
 }
 
-
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(69), __webpack_require__(22)))
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(64), __webpack_require__(22)))
 
 /***/ }),
-/* 69 */
+/* 64 */
 /***/ (function(module, exports) {
 
 // shim for using process in browser
@@ -19120,27 +17824,25 @@ process.umask = function() { return 0; };
 
 
 /***/ }),
-/* 70 */
+/* 65 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Node; });
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
-/* harmony import */ var _attribute_node__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(71);
-/* harmony import */ var _animation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(73);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(213);
-/* harmony import */ var _event_event__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(214);
-/* harmony import */ var _utils_filter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(215);
-/* harmony import */ var _utils_render_event__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(216);
+/* harmony import */ var _attribute_node__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(66);
+/* harmony import */ var _animation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(68);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(208);
+/* harmony import */ var _event_event__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(209);
+/* harmony import */ var _utils_filter__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(210);
+/* harmony import */ var _utils_render_event__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(211);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); if (enumerableOnly) symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; }); keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i] != null ? arguments[i] : {}; if (i % 2) { ownKeys(Object(source), true).forEach(function (key) { _defineProperty(target, key, source[key]); }); } else if (Object.getOwnPropertyDescriptors) { Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)); } else { ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -19150,25 +17852,16 @@ function _defineProperty(obj, key, value) { if (key in obj) { Object.definePrope
 
 const changedAttrs = Symbol.for('spritejs_changedAttrs');
 const attributes = Symbol.for('spritejs_attributes');
-
 const _resolution = Symbol('resolution');
-
 const _animations = Symbol('animations');
-
 const _eventListeners = Symbol('eventListeners');
-
 const _captureEventListeners = Symbol('captureEventListeners');
-
 const _filters = Symbol('filters');
-
 const _display = Symbol('display');
-
 const _program = Symbol('program');
-
 const _shaderAttrs = Symbol('shaderAttrs');
-
 const _uniforms = Symbol('uniforms');
-
+const _mask = Symbol('mask');
 class Node {
   constructor(attrs = {}) {
     this.attributes = new this.constructor.Attr(this);
@@ -19176,44 +17869,36 @@ class Node {
       width: 300,
       height: 150
     };
-    Object.assign(this.attributes, attrs); // if(Object.seal) {
+    Object.assign(this.attributes, attrs);
+    // if(Object.seal) {
     //   Object.seal(this.attributes);
     // }
-
     this[_animations] = new Set();
     this[_eventListeners] = {};
     this[_captureEventListeners] = {};
   }
-
   get ancestors() {
     let parent = this.parent;
     const ret = [];
-
     while (parent) {
       ret.push(parent);
       parent = parent.parent;
     }
-
     return ret;
   }
-
   get animations() {
     return this[_animations];
   }
-
   get filters() {
     return this[_filters] || this.parent && this.parent.filters;
   }
-
   get isVisible() {
     return false;
   }
-
   get layer() {
     if (this.parent) return this.parent.layer;
     return null;
   }
-
   get localMatrix() {
     const m = this.transformMatrix;
     const {
@@ -19224,122 +17909,102 @@ class Node {
     m[5] += y;
     return m;
   }
-
   get opacity() {
     let opacity = this.attributes.opacity;
-
     if (this.parent && this.parent.opacity != null) {
       opacity *= this.parent.opacity;
     }
-
     return opacity;
   }
-
+  get mask() {
+    if (this[_mask]) return _objectSpread(_objectSpread({}, this[_mask]), {}, {
+      owner: this
+    });
+    return this.parent && this.parent.mask;
+  }
   get parentNode() {
     return this.parent;
   }
-
   get nextSibling() {
     return this.getNodeNearBy(1);
   }
-
   get previousSibling() {
     return this.getNodeNearBy(-1);
   }
-
   get program() {
     return this[_program];
   }
-  /* get parent defined by connect method */
 
+  /* get parent defined by connect method */
 
   get renderer() {
     if (this.parent) return this.parent.renderer;
     return null;
   }
-
   get renderMatrix() {
     if (this.__cacheRenderMatrix) return this.__cacheRenderMatrix;
     let m = this.localMatrix;
     const parent = this.parent;
-
     if (parent) {
       const renderMatrix = parent.__cacheRenderMatrix || parent.renderMatrix;
-
       if (renderMatrix) {
         m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(Array.of(0, 0, 0, 0, 0, 0), renderMatrix, m);
       }
     }
-
     return m;
   }
-
   get worldScaling() {
     const m = this.renderMatrix;
     return [Math.hypot(m[0], m[1]), Math.hypot(m[2], m[3])];
   }
-
   get worldRotation() {
     const m = this.renderMatrix;
     return Math.atan2(m[1], m[3]);
   }
-
   get worldPosition() {
     const m = this.renderMatrix;
     return [m[4], m[5]];
   }
-
   get uniforms() {
     return this[_uniforms];
   }
+
   /* get zOrder defined by connect method */
 
   /* attributes */
 
-
   get className() {
     return this.attributes.className;
   }
-
   set className(value) {
     this.attributes.className = value;
   }
-
   get id() {
     return this.attributes.id;
   }
-
   set id(value) {
     this.attributes.id = value;
   }
-
   get name() {
     return this.attributes.name;
   }
-
   set name(value) {
     this.attributes.name = value;
   }
-
   get zIndex() {
     return this.attributes.zIndex;
   }
-
   set zIndex(value) {
     this.attributes.zIndex = value;
   }
-
   get mesh() {
     return null;
   }
-
   get shaderAttrs() {
     return this[_shaderAttrs] || {};
   }
-
   activateAnimations() {
     const layer = this.layer;
-
     if (layer) {
       const animations = this[_animations];
       animations.forEach(animation => {
@@ -19350,7 +18015,6 @@ class Node {
         });
       });
       const children = this.children;
-
       if (children) {
         children.forEach(child => {
           if (child.activateAnimations) child.activateAnimations();
@@ -19358,7 +18022,6 @@ class Node {
       }
     }
   }
-
   addEventListener(type, listener, options = {}) {
     if (type === 'mousewheel') type = 'wheel';
     if (typeof options === 'boolean') options = {
@@ -19376,11 +18039,9 @@ class Node {
     });
     return this;
   }
-
   animate(frames, timing) {
     const animation = new _animation__WEBPACK_IMPORTED_MODULE_2__["default"](this, frames, timing);
     if (this.effects) animation.applyEffects(this.effects);
-
     if (this.layer) {
       animation.baseTimeline = this.layer.timeline;
       animation.play();
@@ -19388,41 +18049,31 @@ class Node {
         this[_animations].delete(animation);
       });
     }
-
     this[_animations].add(animation);
-
     return animation;
   }
-
   attr(...args) {
     if (args.length === 0) return this.attributes[attributes];
-
     if (args.length > 1) {
       let [key, value] = args;
-
       if (typeof value === 'function') {
         value = value(this.attr(key));
       }
-
       this.setAttribute(key, value);
       return this;
     }
-
     if (typeof args[0] === 'string') {
       return this.getAttribute(args[0]);
     }
-
     Object.assign(this.attributes, args[0]);
     return this;
   }
-
   cloneNode() {
     const cloned = new this.constructor();
     const attrs = this.attributes[changedAttrs];
     cloned.attr(attrs);
     return cloned;
   }
-
   connect(parent, zOrder) {
     Object.defineProperty(this, 'parent', {
       value: parent,
@@ -19445,27 +18096,21 @@ class Node {
       }
     });
   }
-
   contains(node) {
     while (node && this !== node) {
       node = node.parent;
     }
-
     return !!node;
   }
-
   deactivateAnimations() {
     this[_animations].forEach(animation => animation.cancel());
-
     const children = this.children;
-
     if (children) {
       children.forEach(child => {
         if (child.deactivateAnimations) child.deactivateAnimations();
       });
     }
   }
-
   disconnect() {
     const {
       parent,
@@ -19483,28 +18128,24 @@ class Node {
     });
     if (parent) parent.forceUpdate();
   }
-
   dispatchEvent(event) {
     if (!(event instanceof _event_event__WEBPACK_IMPORTED_MODULE_4__["default"])) {
       event = new _event_event__WEBPACK_IMPORTED_MODULE_4__["default"](event);
     }
-
     event.target = this;
     let type = event.type;
     if (type === 'mousewheel') type = 'wheel';
     const elements = [this];
     let parent = this.parent;
-
     while (event.bubbles && parent) {
       elements.push(parent);
       parent = parent.parent;
-    } // capture phase
+    }
 
-
+    // capture phase
     for (let i = elements.length - 1; i >= 0; i--) {
       const element = elements[i];
       const listeners = element[_captureEventListeners] && element[_captureEventListeners][type];
-
       if (listeners && listeners.length) {
         event.currentTarget = element;
         listeners.forEach(({
@@ -19516,16 +18157,13 @@ class Node {
         });
         delete event.currentTarget;
       }
-
       if (!event.bubbles && event.cancelBubble) break;
-    } // bubbling
-
-
+    }
+    // bubbling
     if (!event.cancelBubble) {
       for (let i = 0; i < elements.length; i++) {
         const element = elements[i];
         const listeners = element[_eventListeners] && element[_eventListeners][type];
-
         if (listeners && listeners.length) {
           event.currentTarget = element;
           listeners.forEach(({
@@ -19537,79 +18175,63 @@ class Node {
           });
           delete event.currentTarget;
         }
-
         if (!event.bubbles || event.cancelBubble) break;
       }
     }
   }
-
   dispatchPointerEvent(event) {
     const {
       layerX: x,
       layerY: y
     } = event;
-
     if (this.isPointCollision(x, y)) {
       this.dispatchEvent(event);
       return true;
     }
-
     return false;
   }
-
   draw(meshes = []) {
     const mesh = this.mesh;
-
     if (mesh) {
       Object(_utils_filter__WEBPACK_IMPORTED_MODULE_5__["applyFilters"])(mesh, this.filters);
+      this._applyMask(mesh);
       meshes.push(mesh);
-
       if (this[_program]) {
         mesh.setProgram(this[_program]);
         const shaderAttrs = this[_shaderAttrs];
-
         if (shaderAttrs) {
           Object.entries(shaderAttrs).forEach(([key, setter]) => {
             mesh.setAttribute(key, setter);
           });
         }
-
         const uniforms = this[_uniforms];
-
         if (this[_uniforms]) {
           const _uniform = {};
           Object.entries(uniforms).forEach(([key, value]) => {
             if (typeof value === 'function') {
               value = value(this, key);
             }
-
             _uniform[key] = value;
           });
           mesh.setUniforms(_uniform);
         }
       }
-
       Object(_utils_render_event__WEBPACK_IMPORTED_MODULE_6__["default"])(this, mesh);
     }
-
     return meshes;
   }
-
   forceUpdate() {
     if (this.parent) this.parent.forceUpdate();
   }
-
   getAttribute(key) {
     return this.attributes[key];
   }
-
   getListeners(type, {
     capture = false
   } = {}) {
     const eventListeners = capture ? _captureEventListeners : _eventListeners;
     return [...(this[eventListeners][type] || [])];
   }
-
   getNodeNearBy(distance = 1) {
     if (!this.parent) return null;
     if (distance === 0) return this;
@@ -19617,25 +18239,21 @@ class Node {
     const idx = children.indexOf(this);
     return children[idx + distance];
   }
-
   getWorldPosition(offsetX, offsetY) {
     const m = this.renderMatrix;
     const x = offsetX * m[0] + offsetY * m[2] + m[4];
     const y = offsetX * m[1] + offsetY * m[3] + m[5];
     return [x, y];
   }
-
   getOffsetPosition(x, y) {
     const m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].invert(Array.of(0, 0, 0, 0, 0, 0), this.renderMatrix);
     const offsetX = x * m[0] + y * m[2] + m[4];
     const offsetY = x * m[1] + y * m[3] + m[5];
     return [offsetX, offsetY];
   }
-
   getResolution() {
     return _objectSpread({}, this[_resolution]);
   }
-
   isPointCollision(x, y) {
     if (!this.mesh) return false;
     const pointerEvents = this.attributes.pointerEvents;
@@ -19646,53 +18264,97 @@ class Node {
     if (pointerEvents === 'visibleStroke') which = 'stroke';
     return this.mesh.isPointCollision(x, y, which);
   }
-
   onPropertyChange(key, newValue, oldValue) {
     if (key !== 'id' && key !== 'name' && key !== 'className' && key !== 'pointerEvents' && key !== 'passEvents') {
       this.forceUpdate();
     }
-
     if (key === 'filter') {
       this[_filters] = Object(_utils_filter__WEBPACK_IMPORTED_MODULE_5__["parseFilterString"])(newValue);
     }
-
     if (key === 'zIndex' && this.parent) {
       this.parent.reorder();
     }
   }
-
   setAttribute(key, value) {
     if (key === 'attrs') {
       this.attr(value);
     }
-
     this.attributes[key] = value;
   }
-
   setMouseCapture() {
     if (this.layer) {
       this.layer.__mouseCapturedTarget = this;
     }
-  } // layer.renderer.createProgram(fragmentShader, vertexShader, attributeOptions)
+  }
+  setMask(mask, options = {}) {
+    if (!mask) return this.clearMask();
+    this[_mask] = {
+      handle: mask,
+      rect: options.rect || mask.rect
+    };
+    this.forceUpdate();
+    return this;
+  }
+  clearMask() {
+    this[_mask] = null;
+    this.forceUpdate();
+    return this;
+  }
+  _applyMask(mesh) {
+    const mask = this.mask;
+    const renderer = this.renderer;
+    if (!mask || !renderer || !renderer.glRenderer || this.attributes.clipPath) {
+      if (mesh.__spriteMaskApplied) {
+        mesh.setUniforms({
+          u_clipSampler: null
+        });
+        const data = mesh.meshData;
+        if (data.attributes) delete data.attributes.a_clipUV;
+        mesh.blend = mesh.__spriteMaskBlend;
+        delete mesh.__spriteMaskBlend;
+        mesh.__spriteMaskApplied = false;
+      }
+      return;
+    }
+    const texture = mask.handle.getTexture(renderer);
+    const rect = mask.rect;
+    if (!texture || !rect || rect[2] <= 0 || rect[3] <= 0) return;
+    const ownerInvert = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].invert(Array.of(0, 0, 0, 0, 0, 0), mask.owner.renderMatrix);
+    if (!ownerInvert) return;
+    const relative = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(Array.of(0, 0, 0, 0, 0, 0), ownerInvert, this.renderMatrix);
+    mesh.setUniforms({
+      u_clipSampler: texture
+    });
+    const data = mesh.meshData;
+    const positions = data.position0 || data.positions;
+    data.attributes = data.attributes || {};
+    data.attributes.a_clipUV = positions.map(([x, y]) => {
+      const localX = x * relative[0] + y * relative[2] + relative[4];
+      const localY = x * relative[1] + y * relative[3] + relative[5];
+      return [(localX - rect[0]) / rect[2], 1 - (localY - rect[1]) / rect[3]];
+    });
+    if (!mesh.__spriteMaskApplied) {
+      mesh.__spriteMaskBlend = mesh.blend;
+    }
+    mesh.blend = true;
+    mesh.__spriteMaskApplied = true;
+  }
 
-
+  // layer.renderer.createProgram(fragmentShader, vertexShader, attributeOptions)
   setProgram(program) {
     this[_program] = program;
     this.forceUpdate();
   }
-
   setShaderAttribute(attrName, setter) {
     this[_shaderAttrs] = this[_shaderAttrs] || {};
     this[_shaderAttrs][attrName] = setter;
     this.forceUpdate();
   }
-
   setUniforms(uniforms) {
     this[_uniforms] = this[_uniforms] || {};
     Object.assign(this[_uniforms], uniforms);
     this.forceUpdate();
   }
-
   setResolution({
     width,
     height
@@ -19701,13 +18363,12 @@ class Node {
       width: w,
       height: h
     } = this[_resolution];
-
     if (w !== width || h !== height) {
       this[_resolution] = {
         width,
         height
-      }; // this.updateContours();
-
+      };
+      // this.updateContours();
       this.forceUpdate();
       this.dispatchEvent({
         type: 'resolutionchange',
@@ -19718,69 +18379,56 @@ class Node {
       });
     }
   }
-
   show() {
     if (this.attributes.display === 'none') {
       this.attributes.display = this[_display] || '';
     }
   }
-
   hide() {
     if (this.attributes.display !== 'none') {
       this[_display] = this.attributes.display;
       this.attributes.display = 'none';
     }
   }
-
   releaseMouseCapture() {
     if (this.layer && this.layer.__mouseCapturedTarget === this) {
       this.layer.__mouseCapturedTarget = null;
     }
   }
-
   remove() {
     if (this.parent && this.parent.removeChild) {
       this.parent.removeChild(this);
       return true;
     }
-
     return false;
   }
-
   removeAllListeners(type, options = {}) {
     if (typeof options === 'boolean') options = {
       capture: options
     };
     const capture = options.capture;
     const eventListeners = capture ? _captureEventListeners : _eventListeners;
-
     if (this[eventListeners][type]) {
       this[eventListeners][type] = [];
     }
-
     return this;
   }
-
   removeAttribute(key) {
     this.setAttribute(key, null);
   }
-
   removeEventListener(type, listener, options = {}) {
     if (typeof options === 'boolean') options = {
       capture: options
     };
     const capture = options.capture;
     const eventListeners = capture ? _captureEventListeners : _eventListeners;
-
     if (this[eventListeners][type]) {
       const listeners = this[eventListeners][type];
-
       if (listeners) {
         for (let i = 0; i < listeners.length; i++) {
           const {
             listener: _listener
           } = listeners[i];
-
           if (_listener === listener) {
             this[eventListeners][type].splice(i, 1);
             break;
@@ -19788,44 +18436,33 @@ class Node {
         }
       }
     }
-
     return this;
   }
-
   transition(sec, easing = 'linear') {
     const that = this,
-          _animation = Symbol('animation');
-
+      _animation = Symbol('animation');
     easing = easing || 'linear';
     let delay = 0;
-
     if (typeof sec === 'object') {
       delay = sec.delay || 0;
       sec = sec.duration;
     }
-
     return {
       [_animation]: null,
-
       cancel(preserveState = false) {
         const animation = this[_animation];
-
         if (animation) {
           animation.cancel(preserveState);
         }
       },
-
       end() {
         const animation = this[_animation];
-
         if (animation && (animation.playState === 'running' || animation.playState === 'pending')) {
           animation.finish();
         }
       },
-
       reverse() {
         const animation = this[_animation];
-
         if (animation) {
           if (animation.playState === 'running' || animation.playState === 'pending') {
             animation.playbackRate = -animation.playbackRate;
@@ -19835,19 +18472,15 @@ class Node {
             animation.play();
           }
         }
-
         return animation.finished;
       },
-
       attr(prop, val) {
         this.end();
-
         if (typeof prop === 'string') {
           prop = {
             [prop]: val
           };
         }
-
         Object.entries(prop).forEach(([key, value]) => {
           if (typeof value === 'function') {
             prop[key] = value(that.attr(key));
@@ -19861,21 +18494,17 @@ class Node {
         });
         return this[_animation].finished;
       }
-
     };
   }
-
-  updateContours() {// override
+  updateContours() {
+    // override
   }
-
 }
-
 _defineProperty(Node, "Attr", _attribute_node__WEBPACK_IMPORTED_MODULE_1__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_3__["default"].registerNode(Node, 'node');
 
 /***/ }),
-/* 71 */
+/* 66 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19883,9 +18512,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Node; });
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(12);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(72);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -19895,20 +18523,14 @@ const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const attributes = Symbol.for('spritejs_attributes');
 const changedAttrs = Symbol.for('spritejs_changedAttrs');
-
 const _subject = Symbol('subject');
-
 const _attr = Symbol('attr');
-
 const _default = Symbol('default');
-
 const _alias = Symbol('alias');
-
 function getMatrix(transformMap, [ox, oy]) {
   let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].fromValues(1, 0, 0, 1, 0, 0);
   [...transformMap].forEach(([key, value]) => {
     if (ox || oy) m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [ox, oy]);
-
     if (key === 'matrix') {
       m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(m, m, value);
     } else if (key === 'offsetTranslate') {
@@ -19922,66 +18544,47 @@ function getMatrix(transformMap, [ox, oy]) {
     } else {
       gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"][key](m, m, value);
     }
-
     if (ox || oy) m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].translate(Array.of(0, 0, 0, 0, 0, 0), m, [-ox, -oy]);
   });
   return m;
 }
-
 const _transformMatrix = Symbol('transformMatrix');
-
 const _transforms = Symbol('transforms');
-
 const _changedAttrs = Symbol('changedAttrs');
-
 const _lastChangedAttr = Symbol('lastChangedAttr');
-
 const _offsetFigure = Symbol('offsetFigure');
-
 function setTransform(attr, type, value) {
   const oldValue = attr[_attr][type];
   const changed = attr[setAttribute](type, value, false);
-
   if (changed || attr[_lastChangedAttr] !== type) {
     const transformMap = attr[_transforms];
-
     if (transformMap.has(type)) {
       transformMap.delete(type);
     }
-
     if (value) {
       if (type === 'rotate') value = Math.PI * value / 180;
-
       if (type === 'scale') {
         value = value.map(v => {
           const t = 1e-5;
-
           if (Math.abs(v) > t) {
             return v;
           }
-
           return 1 / v > 0 ? t : -t;
         });
       }
-
       transformMap.set(type, value);
     }
-
     attr[_transformMatrix] = null;
-
     attr[_subject].onPropertyChange(type, value, oldValue, attr);
   }
 }
-
 function updateOffset(attr) {
   const offsetFigure = attr[_offsetFigure];
   const distance = attr.offsetDistance * offsetFigure.getTotalLength();
   const point = offsetFigure.getPointAtLength(distance);
-
   if (point) {
     const transformMap = attr[_transforms];
     let rotateValue = attr.offsetRotate;
-
     if (rotateValue === 'auto') {
       rotateValue = point.angle;
     } else if (rotateValue === 'reverse') {
@@ -19990,39 +18593,32 @@ function updateOffset(attr) {
     } else {
       rotateValue = Math.PI * rotateValue / 180;
     }
-
     transformMap.set('offsetRotate', rotateValue);
     transformMap.set('offsetTranslate', [point.x, point.y]);
     attr[_transformMatrix] = null;
   }
-} // 规范：属性只能是原始类型或元素是原始类型的数组
+}
 
-
+// 规范：属性只能是原始类型或元素是原始类型的数组
 class Node {
   static setDefault(attr, ...args) {
     return attr[setDefault](...args);
   }
-
   static declareAlias(attr, ...args) {
     return attr[declareAlias](...args);
   }
-
   static setAttribute(attr, ...args) {
     return attr[setAttribute](...args);
   }
-
   static getAttribute(attr, ...args) {
     return attr[getAttribute](...args);
   }
-
   static getAttributes(attr) {
     return attr[attributes];
   }
-
   static getChangedAttributes(attr) {
     return attr[changedAttrs];
   }
-
   constructor(subject) {
     this[_subject] = subject;
     this[_attr] = {};
@@ -20035,7 +18631,6 @@ class Node {
         if (!this[_transformMatrix]) {
           this[_transformMatrix] = getMatrix(this[_transforms], this.transformOrigin);
         }
-
         return [...this[_transformMatrix]];
       }
     });
@@ -20043,11 +18638,9 @@ class Node {
       id: '',
       name: '',
       className: '',
-
       /* class */
       x: 0,
       y: 0,
-
       /* pos */
       transformOrigin: [0, 0],
       transform: '',
@@ -20072,7 +18665,6 @@ class Node {
       simplify: 0
     });
   }
-
   get [changedAttrs]() {
     const ret = {};
     [...this[_changedAttrs]].forEach(key => {
@@ -20080,149 +18672,113 @@ class Node {
     });
     return ret;
   }
-
   get [attributes]() {
     const ret = Object.assign({}, this[_attr]);
-
     for (let i = 0; i < this[_alias].length; i++) {
       const key = this[_alias][i];
       ret[key] = this[key];
     }
-
     return ret;
   }
-
   [setDefault](attrs) {
     Object.assign(this[_default], attrs);
     Object.assign(this[_attr], attrs);
   }
-
   [declareAlias](...alias) {
     this[_alias].push(...alias);
   }
-
   [setAttribute](key, value, notice = true) {
     const oldValue = this[_attr][key];
     const subject = this[_subject];
     if (value == null) value = this[_default][key];
-
     if (!Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["compareValue"])(oldValue, value)) {
       this[_attr][key] = value;
       if (this[_changedAttrs].has(key)) this[_changedAttrs].delete(key);
-
       this[_changedAttrs].add(key);
-
       this[_lastChangedAttr] = key;
       if (notice) subject.onPropertyChange(key, value, oldValue, this);
       return true;
     }
-
     return false;
   }
-
   [getAttribute](key) {
     return this[_attr][key];
   }
-
   set id(value) {
     this[setAttribute]('id', value);
   }
-
   get id() {
     return this[getAttribute]('id');
   }
-
   set name(value) {
     this[setAttribute]('name', value);
   }
-
   get name() {
     return this[getAttribute]('name');
   }
-
   set className(value) {
     this[setAttribute]('className', value);
   }
-
   get className() {
     return this[getAttribute]('className');
   }
-
   set class(value) {
     this.className = value;
   }
-
   get class() {
     return this.className;
   }
-
   get x() {
     return this[getAttribute]('x');
   }
-
   set x(value) {
     this[setAttribute]('x', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value));
   }
-
   get y() {
     return this[getAttribute]('y');
   }
-
   set y(value) {
     this[setAttribute]('y', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value));
   }
-
   get pos() {
     return [this.x, this.y];
   }
-
   set pos(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.x = value[0];
     this.y = value[1];
   }
-
   get transform() {
     return this[getAttribute]('transform');
   }
-
   set transform(value) {
     let _matrixValue = null;
-
     if (Array.isArray(value)) {
       _matrixValue = value;
       value = `matrix(${value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"]).join()})`;
     }
-
     if (typeof value === 'string') value = value.replace(/\s*,\s*/g, ',');else if (value != null) {
       throw new TypeError('Invalid transform value.');
     }
     const oldValue = this[_attr].transform;
-
     if (this[setAttribute]('transform', value, false)) {
       const transformMap = this[_transforms];
-
       if (transformMap.has('matrix')) {
         transformMap.delete('matrix');
       }
-
       if (_matrixValue) {
         transformMap.set('matrix', _matrixValue);
       } else if (value) {
         const transforms = value.match(/(matrix|translate|rotate|scale|skew)\([^()]+\)/g);
-
         if (transforms) {
           let m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].fromValues(1, 0, 0, 1, 0, 0);
-
           for (let i = 0; i < transforms.length; i++) {
             const t = transforms[i];
             const matched = t.match(/^(matrix|translate|rotate|scale|skew)\(([^()]+)\)/);
-
             if (matched) {
               let [, method, value] = matched;
               if (method === 'rotate') value = Math.PI * parseFloat(value) / 180;else value = value.trim().split(/[\s,]+/).map(v => Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(v));
-
               if (method === 'matrix') {
                 m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(m, m, value);
               } else if (method === 'skew') {
@@ -20230,7 +18786,6 @@ class Node {
               } else {
                 gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"][method](m, m, value);
               }
-
               transformMap.set('matrix', m);
             }
           }
@@ -20238,155 +18793,121 @@ class Node {
           throw new TypeError('Invalid transform value.');
         }
       }
-
       this[_transformMatrix] = null;
-
       this[_subject].onPropertyChange('transform', value, oldValue, this);
     }
   }
-
   get transformOrigin() {
     return this[getAttribute]('transformOrigin');
   }
-
   set transformOrigin(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
-
     if (value != null && !Array.isArray(value)) {
       value = [value, value];
     }
-
     if (this[setAttribute]('transformOrigin', value)) {
       this[_transformMatrix] = null;
     }
   }
-
   get rotate() {
     return this[getAttribute]('rotate');
   }
-
   set rotate(value) {
     setTransform(this, 'rotate', value);
   }
-
   get translate() {
     return this[getAttribute]('translate');
   }
-
   set translate(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value, value];
     setTransform(this, 'translate', value);
   }
-
   get scale() {
     return this[getAttribute]('scale');
   }
-
   set scale(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value, value];
     setTransform(this, 'scale', value);
   }
-
   get skew() {
     return this[getAttribute]('skew');
   }
-
   set skew(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value, value];
     setTransform(this, 'skew', value);
   }
-
   get opacity() {
     return this[getAttribute]('opacity');
   }
-
   set opacity(value) {
     if (value != null) value = Number(value);
     this[setAttribute]('opacity', value);
   }
-
   get zIndex() {
     return this[getAttribute]('zIndex');
   }
-
   set zIndex(value) {
     if (value != null) value = Number(value);
     this[setAttribute]('zIndex', value);
   }
-
   get offsetPath() {
     return this[getAttribute]('offsetPath');
   }
-
   set offsetPath(value) {
     if (this[setAttribute]('offsetPath', value)) {
       this[_offsetFigure].beginPath();
-
       if (value != null) this[_offsetFigure].addPath(value);
       updateOffset(this);
     }
   }
-
   get offsetDistance() {
     return this[getAttribute]('offsetDistance');
   }
-
   set offsetDistance(value) {
     if (this[setAttribute]('offsetDistance', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value))) {
       updateOffset(this);
     }
   }
-
   get offsetRotate() {
     return this[getAttribute]('offsetRotate');
   }
-
   set offsetRotate(value) {
     this[setAttribute]('offsetRotate', value);
     updateOffset(this);
   }
-
   get pointerEvents() {
     return this[getAttribute]('pointerEvents');
   }
-
   set pointerEvents(value) {
     if (value != null && value !== 'none' && value !== 'visible' && value !== 'visibleFill' && value !== 'visibleStroke' && value !== 'all') {
       throw new TypeError('Invalid pointerEvents type.');
     }
-
     this[setAttribute]('pointerEvents', value);
   }
-
   get filter() {
     return this[getAttribute]('filter');
   }
-
   set filter(value) {
     this[setAttribute]('filter', value);
   }
-
   get display() {
     return this[getAttribute]('display');
   }
-
   set display(value) {
     this[setAttribute]('display', value);
   }
+
   /* istanbul ignore next */
-
-
   set offset(value) {
     /* ignore setting offset for animations */
   }
-
 }
 
 /***/ }),
-/* 72 */
+/* 67 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -20397,11 +18918,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "toArray", function() { return toArray; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "compareValue", function() { return compareValue; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function sizeToPixel(value, defaultWidth) {
   // eslint-disable-line complexity
   const matched = value.trim().match(/^([\d.]+)(px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin)$/);
-
   if (matched) {
     value = {
       size: parseFloat(matched[1]),
@@ -20413,12 +18932,10 @@ function sizeToPixel(value, defaultWidth) {
       unit: 'px'
     };
   }
-
   let {
     size,
     unit
   } = value;
-
   if (unit === 'pt') {
     size /= 0.75;
   } else if (unit === 'pc') {
@@ -20434,7 +18951,6 @@ function sizeToPixel(value, defaultWidth) {
       const root = getComputedStyle(document.documentElement).fontSize;
       if (!root) defaultWidth = 16;else defaultWidth = sizeToPixel(root, 16);
     }
-
     size *= defaultWidth;
     if (unit === 'ex') size /= 2;
   } else if (unit === 'q') {
@@ -20452,9 +18968,7 @@ function sizeToPixel(value, defaultWidth) {
       /* istanbul ignore next */
       const width = window.innerWidth || document.documentElement.clientWidth;
       /* istanbul ignore next */
-
       const height = window.innerHeight || document.documentElement.clientHeight;
-
       if (unit === 'vmax') {
         size *= Math.max(width, height) / 100;
       } else {
@@ -20462,7 +18976,6 @@ function sizeToPixel(value, defaultWidth) {
       }
     }
   }
-
   return size;
 }
 function toString(value) {
@@ -20471,57 +18984,48 @@ function toString(value) {
 }
 function toNumber(value) {
   if (value == null) return value;
-
   if (typeof value === 'string') {
     value = sizeToPixel(value);
   }
-
   if (!Number.isFinite(value)) throw new TypeError('Invalid value');
   return value;
 }
 function toArray(value, parseNumber = false) {
   if (value === '') return null;
   if (typeof value === 'string') value = value.split(/[\s,]+/g);
-
   if (Array.isArray(value)) {
     if (parseNumber) value = value.map(toNumber);
     if (value.length === 1) return value[0];
   }
-
   return value;
 }
 function compareValue(oldValue, newValue) {
   if (Array.isArray(oldValue) && Array.isArray(newValue)) {
     if (oldValue.length !== newValue.length) return false;
-
     for (let i = 0; i < oldValue.length; i++) {
       if (oldValue[i] !== newValue[i]) return false;
     }
-
     return true;
   }
-
   return oldValue == null && newValue == null || oldValue === newValue;
 }
 
 /***/ }),
-/* 73 */
+/* 68 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Animation; });
-/* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(74);
+/* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(69);
 /* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(sprite_animator__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var color_rgba__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(32);
 /* harmony import */ var color_rgba__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(color_rgba__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(68);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(72);
+/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(63);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _extends() { _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
-
-
+function _objectDestructuringEmpty(t) { if (null == t) throw new TypeError("Cannot destructure " + t); }
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 
 
 
@@ -20530,41 +19034,34 @@ function parseValue(v) {
   if (typeof v === 'string') {
     v = v.trim();
     if (/^[0-9.]+%$/.test(v)) return parseFloat(v) / 100;
-    if (/^([\d.]+)(px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin)$/.test(v)) return Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_3__["sizeToPixel"])(v); // const c = rgba(v);
+    if (/^([\d.]+)(px|pt|pc|in|cm|mm|em|ex|rem|q|vw|vh|vmax|vmin)$/.test(v)) return Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_3__["sizeToPixel"])(v);
+    // const c = rgba(v);
     // return c.length > 0 ? c : v;
   }
-
   return v;
 }
-
 function colorEffect(from, to, p, s, e) {
   if (typeof from === 'string') from = color_rgba__WEBPACK_IMPORTED_MODULE_1___default()(from);
   if (typeof to === 'string') to = color_rgba__WEBPACK_IMPORTED_MODULE_1___default()(to);
   return sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].default(from, to, p, s, e);
 }
-
 function stringEffect(from, to, p, s, e) {
   return sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].default(from, to, p, s, e);
 }
-
 sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].default = function (from, to, p, s, e) {
   if (Array.isArray(from) && Array.isArray(to)) {
     return from.map((v, i) => {
       return v + (p - s) / (e - s) * (to[i] - v);
     });
   }
-
   if (typeof from === 'number' && typeof to === 'number') {
     return from + (p - s) / (e - s) * (to - from);
   }
-
   if (p - s > e - p) {
     return to;
   }
-
   return from;
 };
-
 sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].fillColor = colorEffect;
 sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].strokeColor = colorEffect;
 sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"].bgcolor = colorEffect;
@@ -20576,9 +19073,8 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
     Object.entries(initAttrs).forEach(([key, value]) => {
       initAttrs[key] = sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"][key] ? value : parseValue(value);
     });
-    frames = frames.map((_ref) => {
-      let frame = _extends({}, _ref);
-
+    frames = frames.map(_ref => {
+      let frame = _extends({}, (_objectDestructuringEmpty(_ref), _ref));
       const ret = {};
       Object.entries(frame).forEach(([key, value]) => {
         ret[key] = sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Effects"][key] ? value : parseValue(value);
@@ -20587,20 +19083,16 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
     });
     super(initAttrs, frames, timing);
     this.target = sprite;
-
     this.setter = function (frame, target) {
       target.attr(frame);
     };
   }
-
   get playState() {
     if (!this.target.parent) {
       return 'idle';
     }
-
     return super.playState;
   }
-
   get finished() {
     // set last frame when finished
     // because while the web page is not focused
@@ -20612,7 +19104,6 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
         function update() {
           that.setter(that.frame, that.target);
           const playState = that.playState;
-
           if (playState === 'finished' || playState === 'idle') {
             Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["cancelAnimationFrame"])(that.requestId);
             resolve();
@@ -20620,24 +19111,20 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
             Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["requestAnimationFrame"])(update);
           }
         }
-
         update();
       });
     });
   }
-
   finish() {
     // finish should change attrs synchronously
     super.finish();
     Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["cancelAnimationFrame"])(this.requestId);
     this.setter(this.frame, this.target);
   }
-
   play() {
     if (!this.target.parent || this.playState === 'running') {
       return;
     }
-
     super.play();
     this.setter(this.frame, this.target);
     const that = this;
@@ -20645,18 +19132,15 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
       that.setter(that.frame, that.target);
       that.requestId = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["requestAnimationFrame"])(function update() {
         const target = that.target;
-
         if (typeof document !== 'undefined' && document.documentElement && document.documentElement.contains && target.layer && target.layer.canvas && !document.documentElement.contains(target.layer.canvas)) {
           // if dom element has been removed stop animation.
           // it usually occurs in single page applications.
           that.cancel();
           return;
         }
-
         const playState = that.playState;
         that.setter(that.frame, that.target);
         if (playState === 'idle') return;
-
         if (playState === 'running') {
           that.requestId = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["requestAnimationFrame"])(update);
         } else if (playState === 'paused' || playState === 'pending' && that.timeline.currentTime < 0) {
@@ -20669,10 +19153,8 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
       });
     });
   }
-
   cancel(preserveState = false) {
     Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_2__["cancelAnimationFrame"])(this.requestId);
-
     if (preserveState) {
       this.setter(this.frame, this.target);
       super.cancel();
@@ -20681,11 +19163,10 @@ class Animation extends sprite_animator__WEBPACK_IMPORTED_MODULE_0__["Animator"]
       this.setter(this.frame, this.target);
     }
   }
-
 }
 
 /***/ }),
-/* 74 */
+/* 69 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -20696,17 +19177,17 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.Timeline = exports.Effects = exports.Easings = exports.Animator = undefined;
 
-var _spriteTimeline = __webpack_require__(75);
+var _spriteTimeline = __webpack_require__(70);
 
 var _spriteTimeline2 = _interopRequireDefault(_spriteTimeline);
 
-var _effect = __webpack_require__(187);
+var _effect = __webpack_require__(182);
 
 var _effect2 = _interopRequireDefault(_effect);
 
-var _easing = __webpack_require__(188);
+var _easing = __webpack_require__(183);
 
-var _animator = __webpack_require__(190);
+var _animator = __webpack_require__(185);
 
 var _animator2 = _interopRequireDefault(_animator);
 
@@ -20718,7 +19199,7 @@ exports.Effects = _effect2.default;
 exports.Timeline = _spriteTimeline2.default;
 
 /***/ }),
-/* 75 */
+/* 70 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -20728,35 +19209,35 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _slicedToArray2 = __webpack_require__(76);
+var _slicedToArray2 = __webpack_require__(71);
 
 var _slicedToArray3 = _interopRequireDefault(_slicedToArray2);
 
-var _toConsumableArray2 = __webpack_require__(133);
+var _toConsumableArray2 = __webpack_require__(128);
 
 var _toConsumableArray3 = _interopRequireDefault(_toConsumableArray2);
 
-var _map = __webpack_require__(141);
+var _map = __webpack_require__(136);
 
 var _map2 = _interopRequireDefault(_map);
 
-var _assign = __webpack_require__(164);
+var _assign = __webpack_require__(159);
 
 var _assign2 = _interopRequireDefault(_assign);
 
-var _classCallCheck2 = __webpack_require__(170);
+var _classCallCheck2 = __webpack_require__(165);
 
 var _classCallCheck3 = _interopRequireDefault(_classCallCheck2);
 
-var _createClass2 = __webpack_require__(171);
+var _createClass2 = __webpack_require__(166);
 
 var _createClass3 = _interopRequireDefault(_createClass2);
 
-var _symbol = __webpack_require__(175);
+var _symbol = __webpack_require__(170);
 
 var _symbol2 = _interopRequireDefault(_symbol);
 
-var _utils = __webpack_require__(186);
+var _utils = __webpack_require__(181);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -21180,7 +19661,7 @@ var Timeline = function () {
 exports.default = Timeline;
 
 /***/ }),
-/* 76 */
+/* 71 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -21188,11 +19669,11 @@ exports.default = Timeline;
 
 exports.__esModule = true;
 
-var _isIterable2 = __webpack_require__(77);
+var _isIterable2 = __webpack_require__(72);
 
 var _isIterable3 = _interopRequireDefault(_isIterable2);
 
-var _getIterator2 = __webpack_require__(129);
+var _getIterator2 = __webpack_require__(124);
 
 var _getIterator3 = _interopRequireDefault(_getIterator2);
 
@@ -21237,29 +19718,29 @@ exports.default = function () {
 }();
 
 /***/ }),
-/* 77 */
+/* 72 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(78), __esModule: true };
+module.exports = { "default": __webpack_require__(73), __esModule: true };
 
 /***/ }),
-/* 78 */
+/* 73 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(79);
-__webpack_require__(125);
-module.exports = __webpack_require__(127);
+__webpack_require__(74);
+__webpack_require__(120);
+module.exports = __webpack_require__(122);
 
 
 /***/ }),
-/* 79 */
+/* 74 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(80);
-var global = __webpack_require__(91);
-var hide = __webpack_require__(95);
-var Iterators = __webpack_require__(83);
-var TO_STRING_TAG = __webpack_require__(122)('toStringTag');
+__webpack_require__(75);
+var global = __webpack_require__(86);
+var hide = __webpack_require__(90);
+var Iterators = __webpack_require__(78);
+var TO_STRING_TAG = __webpack_require__(117)('toStringTag');
 
 var DOMIterables = ('CSSRuleList,CSSStyleDeclaration,CSSValueList,ClientRectList,DOMRectList,DOMStringList,' +
   'DOMTokenList,DataTransferItemList,FileList,HTMLAllCollection,HTMLCollection,HTMLFormElement,HTMLSelectElement,' +
@@ -21277,21 +19758,21 @@ for (var i = 0; i < DOMIterables.length; i++) {
 
 
 /***/ }),
-/* 80 */
+/* 75 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var addToUnscopables = __webpack_require__(81);
-var step = __webpack_require__(82);
-var Iterators = __webpack_require__(83);
-var toIObject = __webpack_require__(84);
+var addToUnscopables = __webpack_require__(76);
+var step = __webpack_require__(77);
+var Iterators = __webpack_require__(78);
+var toIObject = __webpack_require__(79);
 
 // 22.1.3.4 Array.prototype.entries()
 // 22.1.3.13 Array.prototype.keys()
 // 22.1.3.29 Array.prototype.values()
 // 22.1.3.30 Array.prototype[@@iterator]()
-module.exports = __webpack_require__(88)(Array, 'Array', function (iterated, kind) {
+module.exports = __webpack_require__(83)(Array, 'Array', function (iterated, kind) {
   this._t = toIObject(iterated); // target
   this._i = 0;                   // next index
   this._k = kind;                // kind
@@ -21318,14 +19799,14 @@ addToUnscopables('entries');
 
 
 /***/ }),
-/* 81 */
+/* 76 */
 /***/ (function(module, exports) {
 
 module.exports = function () { /* empty */ };
 
 
 /***/ }),
-/* 82 */
+/* 77 */
 /***/ (function(module, exports) {
 
 module.exports = function (done, value) {
@@ -21334,30 +19815,30 @@ module.exports = function (done, value) {
 
 
 /***/ }),
-/* 83 */
+/* 78 */
 /***/ (function(module, exports) {
 
 module.exports = {};
 
 
 /***/ }),
-/* 84 */
+/* 79 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // to indexed object, toObject with fallback for non-array-like ES3 strings
-var IObject = __webpack_require__(85);
-var defined = __webpack_require__(87);
+var IObject = __webpack_require__(80);
+var defined = __webpack_require__(82);
 module.exports = function (it) {
   return IObject(defined(it));
 };
 
 
 /***/ }),
-/* 85 */
+/* 80 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // fallback for non-array-like ES3 and non-enumerable old V8 strings
-var cof = __webpack_require__(86);
+var cof = __webpack_require__(81);
 // eslint-disable-next-line no-prototype-builtins
 module.exports = Object('z').propertyIsEnumerable(0) ? Object : function (it) {
   return cof(it) == 'String' ? it.split('') : Object(it);
@@ -21365,7 +19846,7 @@ module.exports = Object('z').propertyIsEnumerable(0) ? Object : function (it) {
 
 
 /***/ }),
-/* 86 */
+/* 81 */
 /***/ (function(module, exports) {
 
 var toString = {}.toString;
@@ -21376,7 +19857,7 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 87 */
+/* 82 */
 /***/ (function(module, exports) {
 
 // 7.2.1 RequireObjectCoercible(argument)
@@ -21387,20 +19868,20 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 88 */
+/* 83 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var LIBRARY = __webpack_require__(89);
-var $export = __webpack_require__(90);
-var redefine = __webpack_require__(106);
-var hide = __webpack_require__(95);
-var Iterators = __webpack_require__(83);
-var $iterCreate = __webpack_require__(107);
-var setToStringTag = __webpack_require__(121);
-var getPrototypeOf = __webpack_require__(123);
-var ITERATOR = __webpack_require__(122)('iterator');
+var LIBRARY = __webpack_require__(84);
+var $export = __webpack_require__(85);
+var redefine = __webpack_require__(101);
+var hide = __webpack_require__(90);
+var Iterators = __webpack_require__(78);
+var $iterCreate = __webpack_require__(102);
+var setToStringTag = __webpack_require__(116);
+var getPrototypeOf = __webpack_require__(118);
+var ITERATOR = __webpack_require__(117)('iterator');
 var BUGGY = !([].keys && 'next' in [].keys()); // Safari has buggy iterators w/o `next`
 var FF_ITERATOR = '@@iterator';
 var KEYS = 'keys';
@@ -21463,21 +19944,21 @@ module.exports = function (Base, NAME, Constructor, next, DEFAULT, IS_SET, FORCE
 
 
 /***/ }),
-/* 89 */
+/* 84 */
 /***/ (function(module, exports) {
 
 module.exports = true;
 
 
 /***/ }),
-/* 90 */
+/* 85 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(91);
-var core = __webpack_require__(92);
-var ctx = __webpack_require__(93);
-var hide = __webpack_require__(95);
-var has = __webpack_require__(105);
+var global = __webpack_require__(86);
+var core = __webpack_require__(87);
+var ctx = __webpack_require__(88);
+var hide = __webpack_require__(90);
+var has = __webpack_require__(100);
 var PROTOTYPE = 'prototype';
 
 var $export = function (type, name, source) {
@@ -21538,7 +20019,7 @@ module.exports = $export;
 
 
 /***/ }),
-/* 91 */
+/* 86 */
 /***/ (function(module, exports) {
 
 // https://github.com/zloirock/core-js/issues/86#issuecomment-115759028
@@ -21550,19 +20031,19 @@ if (typeof __g == 'number') __g = global; // eslint-disable-line no-undef
 
 
 /***/ }),
-/* 92 */
+/* 87 */
 /***/ (function(module, exports) {
 
-var core = module.exports = { version: '2.6.11' };
+var core = module.exports = { version: '2.6.12' };
 if (typeof __e == 'number') __e = core; // eslint-disable-line no-undef
 
 
 /***/ }),
-/* 93 */
+/* 88 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // optional / simple context binding
-var aFunction = __webpack_require__(94);
+var aFunction = __webpack_require__(89);
 module.exports = function (fn, that, length) {
   aFunction(fn);
   if (that === undefined) return fn;
@@ -21584,7 +20065,7 @@ module.exports = function (fn, that, length) {
 
 
 /***/ }),
-/* 94 */
+/* 89 */
 /***/ (function(module, exports) {
 
 module.exports = function (it) {
@@ -21594,12 +20075,12 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 95 */
+/* 90 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var dP = __webpack_require__(96);
-var createDesc = __webpack_require__(104);
-module.exports = __webpack_require__(100) ? function (object, key, value) {
+var dP = __webpack_require__(91);
+var createDesc = __webpack_require__(99);
+module.exports = __webpack_require__(95) ? function (object, key, value) {
   return dP.f(object, key, createDesc(1, value));
 } : function (object, key, value) {
   object[key] = value;
@@ -21608,15 +20089,15 @@ module.exports = __webpack_require__(100) ? function (object, key, value) {
 
 
 /***/ }),
-/* 96 */
+/* 91 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var anObject = __webpack_require__(97);
-var IE8_DOM_DEFINE = __webpack_require__(99);
-var toPrimitive = __webpack_require__(103);
+var anObject = __webpack_require__(92);
+var IE8_DOM_DEFINE = __webpack_require__(94);
+var toPrimitive = __webpack_require__(98);
 var dP = Object.defineProperty;
 
-exports.f = __webpack_require__(100) ? Object.defineProperty : function defineProperty(O, P, Attributes) {
+exports.f = __webpack_require__(95) ? Object.defineProperty : function defineProperty(O, P, Attributes) {
   anObject(O);
   P = toPrimitive(P, true);
   anObject(Attributes);
@@ -21630,10 +20111,10 @@ exports.f = __webpack_require__(100) ? Object.defineProperty : function definePr
 
 
 /***/ }),
-/* 97 */
+/* 92 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(98);
+var isObject = __webpack_require__(93);
 module.exports = function (it) {
   if (!isObject(it)) throw TypeError(it + ' is not an object!');
   return it;
@@ -21641,7 +20122,7 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 98 */
+/* 93 */
 /***/ (function(module, exports) {
 
 module.exports = function (it) {
@@ -21650,26 +20131,26 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 99 */
+/* 94 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = !__webpack_require__(100) && !__webpack_require__(101)(function () {
-  return Object.defineProperty(__webpack_require__(102)('div'), 'a', { get: function () { return 7; } }).a != 7;
+module.exports = !__webpack_require__(95) && !__webpack_require__(96)(function () {
+  return Object.defineProperty(__webpack_require__(97)('div'), 'a', { get: function () { return 7; } }).a != 7;
 });
 
 
 /***/ }),
-/* 100 */
+/* 95 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // Thank's IE8 for his funny defineProperty
-module.exports = !__webpack_require__(101)(function () {
+module.exports = !__webpack_require__(96)(function () {
   return Object.defineProperty({}, 'a', { get: function () { return 7; } }).a != 7;
 });
 
 
 /***/ }),
-/* 101 */
+/* 96 */
 /***/ (function(module, exports) {
 
 module.exports = function (exec) {
@@ -21682,11 +20163,11 @@ module.exports = function (exec) {
 
 
 /***/ }),
-/* 102 */
+/* 97 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(98);
-var document = __webpack_require__(91).document;
+var isObject = __webpack_require__(93);
+var document = __webpack_require__(86).document;
 // typeof document.createElement is 'object' in old IE
 var is = isObject(document) && isObject(document.createElement);
 module.exports = function (it) {
@@ -21695,11 +20176,11 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 103 */
+/* 98 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.1.1 ToPrimitive(input [, PreferredType])
-var isObject = __webpack_require__(98);
+var isObject = __webpack_require__(93);
 // instead of the ES6 spec version, we didn't implement @@toPrimitive case
 // and the second argument - flag - preferred type is a string
 module.exports = function (it, S) {
@@ -21713,7 +20194,7 @@ module.exports = function (it, S) {
 
 
 /***/ }),
-/* 104 */
+/* 99 */
 /***/ (function(module, exports) {
 
 module.exports = function (bitmap, value) {
@@ -21727,7 +20208,7 @@ module.exports = function (bitmap, value) {
 
 
 /***/ }),
-/* 105 */
+/* 100 */
 /***/ (function(module, exports) {
 
 var hasOwnProperty = {}.hasOwnProperty;
@@ -21737,25 +20218,25 @@ module.exports = function (it, key) {
 
 
 /***/ }),
-/* 106 */
+/* 101 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(95);
+module.exports = __webpack_require__(90);
 
 
 /***/ }),
-/* 107 */
+/* 102 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var create = __webpack_require__(108);
-var descriptor = __webpack_require__(104);
-var setToStringTag = __webpack_require__(121);
+var create = __webpack_require__(103);
+var descriptor = __webpack_require__(99);
+var setToStringTag = __webpack_require__(116);
 var IteratorPrototype = {};
 
 // 25.1.2.1.1 %IteratorPrototype%[@@iterator]()
-__webpack_require__(95)(IteratorPrototype, __webpack_require__(122)('iterator'), function () { return this; });
+__webpack_require__(90)(IteratorPrototype, __webpack_require__(117)('iterator'), function () { return this; });
 
 module.exports = function (Constructor, NAME, next) {
   Constructor.prototype = create(IteratorPrototype, { next: descriptor(1, next) });
@@ -21764,27 +20245,27 @@ module.exports = function (Constructor, NAME, next) {
 
 
 /***/ }),
-/* 108 */
+/* 103 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.2 / 15.2.3.5 Object.create(O [, Properties])
-var anObject = __webpack_require__(97);
-var dPs = __webpack_require__(109);
-var enumBugKeys = __webpack_require__(119);
-var IE_PROTO = __webpack_require__(116)('IE_PROTO');
+var anObject = __webpack_require__(92);
+var dPs = __webpack_require__(104);
+var enumBugKeys = __webpack_require__(114);
+var IE_PROTO = __webpack_require__(111)('IE_PROTO');
 var Empty = function () { /* empty */ };
 var PROTOTYPE = 'prototype';
 
 // Create object with fake `null` prototype: use iframe Object with cleared prototype
 var createDict = function () {
   // Thrash, waste and sodomy: IE GC bug
-  var iframe = __webpack_require__(102)('iframe');
+  var iframe = __webpack_require__(97)('iframe');
   var i = enumBugKeys.length;
   var lt = '<';
   var gt = '>';
   var iframeDocument;
   iframe.style.display = 'none';
-  __webpack_require__(120).appendChild(iframe);
+  __webpack_require__(115).appendChild(iframe);
   iframe.src = 'javascript:'; // eslint-disable-line no-script-url
   // createDict = iframe.contentWindow.Object;
   // html.removeChild(iframe);
@@ -21811,14 +20292,14 @@ module.exports = Object.create || function create(O, Properties) {
 
 
 /***/ }),
-/* 109 */
+/* 104 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var dP = __webpack_require__(96);
-var anObject = __webpack_require__(97);
-var getKeys = __webpack_require__(110);
+var dP = __webpack_require__(91);
+var anObject = __webpack_require__(92);
+var getKeys = __webpack_require__(105);
 
-module.exports = __webpack_require__(100) ? Object.defineProperties : function defineProperties(O, Properties) {
+module.exports = __webpack_require__(95) ? Object.defineProperties : function defineProperties(O, Properties) {
   anObject(O);
   var keys = getKeys(Properties);
   var length = keys.length;
@@ -21830,12 +20311,12 @@ module.exports = __webpack_require__(100) ? Object.defineProperties : function d
 
 
 /***/ }),
-/* 110 */
+/* 105 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.14 / 15.2.3.14 Object.keys(O)
-var $keys = __webpack_require__(111);
-var enumBugKeys = __webpack_require__(119);
+var $keys = __webpack_require__(106);
+var enumBugKeys = __webpack_require__(114);
 
 module.exports = Object.keys || function keys(O) {
   return $keys(O, enumBugKeys);
@@ -21843,13 +20324,13 @@ module.exports = Object.keys || function keys(O) {
 
 
 /***/ }),
-/* 111 */
+/* 106 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var has = __webpack_require__(105);
-var toIObject = __webpack_require__(84);
-var arrayIndexOf = __webpack_require__(112)(false);
-var IE_PROTO = __webpack_require__(116)('IE_PROTO');
+var has = __webpack_require__(100);
+var toIObject = __webpack_require__(79);
+var arrayIndexOf = __webpack_require__(107)(false);
+var IE_PROTO = __webpack_require__(111)('IE_PROTO');
 
 module.exports = function (object, names) {
   var O = toIObject(object);
@@ -21866,14 +20347,14 @@ module.exports = function (object, names) {
 
 
 /***/ }),
-/* 112 */
+/* 107 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // false -> Array#indexOf
 // true  -> Array#includes
-var toIObject = __webpack_require__(84);
-var toLength = __webpack_require__(113);
-var toAbsoluteIndex = __webpack_require__(115);
+var toIObject = __webpack_require__(79);
+var toLength = __webpack_require__(108);
+var toAbsoluteIndex = __webpack_require__(110);
 module.exports = function (IS_INCLUDES) {
   return function ($this, el, fromIndex) {
     var O = toIObject($this);
@@ -21895,11 +20376,11 @@ module.exports = function (IS_INCLUDES) {
 
 
 /***/ }),
-/* 113 */
+/* 108 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.1.15 ToLength
-var toInteger = __webpack_require__(114);
+var toInteger = __webpack_require__(109);
 var min = Math.min;
 module.exports = function (it) {
   return it > 0 ? min(toInteger(it), 0x1fffffffffffff) : 0; // pow(2, 53) - 1 == 9007199254740991
@@ -21907,7 +20388,7 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 114 */
+/* 109 */
 /***/ (function(module, exports) {
 
 // 7.1.4 ToInteger
@@ -21919,10 +20400,10 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 115 */
+/* 110 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toInteger = __webpack_require__(114);
+var toInteger = __webpack_require__(109);
 var max = Math.max;
 var min = Math.min;
 module.exports = function (index, length) {
@@ -21932,22 +20413,22 @@ module.exports = function (index, length) {
 
 
 /***/ }),
-/* 116 */
+/* 111 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var shared = __webpack_require__(117)('keys');
-var uid = __webpack_require__(118);
+var shared = __webpack_require__(112)('keys');
+var uid = __webpack_require__(113);
 module.exports = function (key) {
   return shared[key] || (shared[key] = uid(key));
 };
 
 
 /***/ }),
-/* 117 */
+/* 112 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var core = __webpack_require__(92);
-var global = __webpack_require__(91);
+var core = __webpack_require__(87);
+var global = __webpack_require__(86);
 var SHARED = '__core-js_shared__';
 var store = global[SHARED] || (global[SHARED] = {});
 
@@ -21955,13 +20436,13 @@ var store = global[SHARED] || (global[SHARED] = {});
   return store[key] || (store[key] = value !== undefined ? value : {});
 })('versions', []).push({
   version: core.version,
-  mode: __webpack_require__(89) ? 'pure' : 'global',
-  copyright: '© 2019 Denis Pushkarev (zloirock.ru)'
+  mode: __webpack_require__(84) ? 'pure' : 'global',
+  copyright: '© 2020 Denis Pushkarev (zloirock.ru)'
 });
 
 
 /***/ }),
-/* 118 */
+/* 113 */
 /***/ (function(module, exports) {
 
 var id = 0;
@@ -21972,7 +20453,7 @@ module.exports = function (key) {
 
 
 /***/ }),
-/* 119 */
+/* 114 */
 /***/ (function(module, exports) {
 
 // IE 8- don't enum bug keys
@@ -21982,20 +20463,20 @@ module.exports = (
 
 
 /***/ }),
-/* 120 */
+/* 115 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var document = __webpack_require__(91).document;
+var document = __webpack_require__(86).document;
 module.exports = document && document.documentElement;
 
 
 /***/ }),
-/* 121 */
+/* 116 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var def = __webpack_require__(96).f;
-var has = __webpack_require__(105);
-var TAG = __webpack_require__(122)('toStringTag');
+var def = __webpack_require__(91).f;
+var has = __webpack_require__(100);
+var TAG = __webpack_require__(117)('toStringTag');
 
 module.exports = function (it, tag, stat) {
   if (it && !has(it = stat ? it : it.prototype, TAG)) def(it, TAG, { configurable: true, value: tag });
@@ -22003,12 +20484,12 @@ module.exports = function (it, tag, stat) {
 
 
 /***/ }),
-/* 122 */
+/* 117 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var store = __webpack_require__(117)('wks');
-var uid = __webpack_require__(118);
-var Symbol = __webpack_require__(91).Symbol;
+var store = __webpack_require__(112)('wks');
+var uid = __webpack_require__(113);
+var Symbol = __webpack_require__(86).Symbol;
 var USE_SYMBOL = typeof Symbol == 'function';
 
 var $exports = module.exports = function (name) {
@@ -22020,13 +20501,13 @@ $exports.store = store;
 
 
 /***/ }),
-/* 123 */
+/* 118 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.9 / 15.2.3.2 Object.getPrototypeOf(O)
-var has = __webpack_require__(105);
-var toObject = __webpack_require__(124);
-var IE_PROTO = __webpack_require__(116)('IE_PROTO');
+var has = __webpack_require__(100);
+var toObject = __webpack_require__(119);
+var IE_PROTO = __webpack_require__(111)('IE_PROTO');
 var ObjectProto = Object.prototype;
 
 module.exports = Object.getPrototypeOf || function (O) {
@@ -22039,26 +20520,26 @@ module.exports = Object.getPrototypeOf || function (O) {
 
 
 /***/ }),
-/* 124 */
+/* 119 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.1.13 ToObject(argument)
-var defined = __webpack_require__(87);
+var defined = __webpack_require__(82);
 module.exports = function (it) {
   return Object(defined(it));
 };
 
 
 /***/ }),
-/* 125 */
+/* 120 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var $at = __webpack_require__(126)(true);
+var $at = __webpack_require__(121)(true);
 
 // 21.1.3.27 String.prototype[@@iterator]()
-__webpack_require__(88)(String, 'String', function (iterated) {
+__webpack_require__(83)(String, 'String', function (iterated) {
   this._t = String(iterated); // target
   this._i = 0;                // next index
 // 21.1.5.2.1 %StringIteratorPrototype%.next()
@@ -22074,11 +20555,11 @@ __webpack_require__(88)(String, 'String', function (iterated) {
 
 
 /***/ }),
-/* 126 */
+/* 121 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toInteger = __webpack_require__(114);
-var defined = __webpack_require__(87);
+var toInteger = __webpack_require__(109);
+var defined = __webpack_require__(82);
 // true  -> String#at
 // false -> String#codePointAt
 module.exports = function (TO_STRING) {
@@ -22097,13 +20578,13 @@ module.exports = function (TO_STRING) {
 
 
 /***/ }),
-/* 127 */
+/* 122 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var classof = __webpack_require__(128);
-var ITERATOR = __webpack_require__(122)('iterator');
-var Iterators = __webpack_require__(83);
-module.exports = __webpack_require__(92).isIterable = function (it) {
+var classof = __webpack_require__(123);
+var ITERATOR = __webpack_require__(117)('iterator');
+var Iterators = __webpack_require__(78);
+module.exports = __webpack_require__(87).isIterable = function (it) {
   var O = Object(it);
   return O[ITERATOR] !== undefined
     || '@@iterator' in O
@@ -22113,12 +20594,12 @@ module.exports = __webpack_require__(92).isIterable = function (it) {
 
 
 /***/ }),
-/* 128 */
+/* 123 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // getting tag from 19.1.3.6 Object.prototype.toString()
-var cof = __webpack_require__(86);
-var TAG = __webpack_require__(122)('toStringTag');
+var cof = __webpack_require__(81);
+var TAG = __webpack_require__(117)('toStringTag');
 // ES3 wrong here
 var ARG = cof(function () { return arguments; }()) == 'Arguments';
 
@@ -22142,27 +20623,27 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 129 */
+/* 124 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(130), __esModule: true };
+module.exports = { "default": __webpack_require__(125), __esModule: true };
 
 /***/ }),
-/* 130 */
+/* 125 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(79);
-__webpack_require__(125);
-module.exports = __webpack_require__(131);
+__webpack_require__(74);
+__webpack_require__(120);
+module.exports = __webpack_require__(126);
 
 
 /***/ }),
-/* 131 */
+/* 126 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var anObject = __webpack_require__(97);
-var get = __webpack_require__(132);
-module.exports = __webpack_require__(92).getIterator = function (it) {
+var anObject = __webpack_require__(92);
+var get = __webpack_require__(127);
+module.exports = __webpack_require__(87).getIterator = function (it) {
   var iterFn = get(it);
   if (typeof iterFn != 'function') throw TypeError(it + ' is not iterable!');
   return anObject(iterFn.call(it));
@@ -22170,13 +20651,13 @@ module.exports = __webpack_require__(92).getIterator = function (it) {
 
 
 /***/ }),
-/* 132 */
+/* 127 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var classof = __webpack_require__(128);
-var ITERATOR = __webpack_require__(122)('iterator');
-var Iterators = __webpack_require__(83);
-module.exports = __webpack_require__(92).getIteratorMethod = function (it) {
+var classof = __webpack_require__(123);
+var ITERATOR = __webpack_require__(117)('iterator');
+var Iterators = __webpack_require__(78);
+module.exports = __webpack_require__(87).getIteratorMethod = function (it) {
   if (it != undefined) return it[ITERATOR]
     || it['@@iterator']
     || Iterators[classof(it)];
@@ -22184,7 +20665,7 @@ module.exports = __webpack_require__(92).getIteratorMethod = function (it) {
 
 
 /***/ }),
-/* 133 */
+/* 128 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -22192,7 +20673,7 @@ module.exports = __webpack_require__(92).getIteratorMethod = function (it) {
 
 exports.__esModule = true;
 
-var _from = __webpack_require__(134);
+var _from = __webpack_require__(129);
 
 var _from2 = _interopRequireDefault(_from);
 
@@ -22211,36 +20692,36 @@ exports.default = function (arr) {
 };
 
 /***/ }),
-/* 134 */
+/* 129 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(135), __esModule: true };
+module.exports = { "default": __webpack_require__(130), __esModule: true };
 
 /***/ }),
-/* 135 */
+/* 130 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(125);
-__webpack_require__(136);
-module.exports = __webpack_require__(92).Array.from;
+__webpack_require__(120);
+__webpack_require__(131);
+module.exports = __webpack_require__(87).Array.from;
 
 
 /***/ }),
-/* 136 */
+/* 131 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var ctx = __webpack_require__(93);
-var $export = __webpack_require__(90);
-var toObject = __webpack_require__(124);
-var call = __webpack_require__(137);
-var isArrayIter = __webpack_require__(138);
-var toLength = __webpack_require__(113);
-var createProperty = __webpack_require__(139);
-var getIterFn = __webpack_require__(132);
+var ctx = __webpack_require__(88);
+var $export = __webpack_require__(85);
+var toObject = __webpack_require__(119);
+var call = __webpack_require__(132);
+var isArrayIter = __webpack_require__(133);
+var toLength = __webpack_require__(108);
+var createProperty = __webpack_require__(134);
+var getIterFn = __webpack_require__(127);
 
-$export($export.S + $export.F * !__webpack_require__(140)(function (iter) { Array.from(iter); }), 'Array', {
+$export($export.S + $export.F * !__webpack_require__(135)(function (iter) { Array.from(iter); }), 'Array', {
   // 22.1.2.1 Array.from(arrayLike, mapfn = undefined, thisArg = undefined)
   from: function from(arrayLike /* , mapfn = undefined, thisArg = undefined */) {
     var O = toObject(arrayLike);
@@ -22270,11 +20751,11 @@ $export($export.S + $export.F * !__webpack_require__(140)(function (iter) { Arra
 
 
 /***/ }),
-/* 137 */
+/* 132 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // call something on iterator step with safe closing on error
-var anObject = __webpack_require__(97);
+var anObject = __webpack_require__(92);
 module.exports = function (iterator, fn, value, entries) {
   try {
     return entries ? fn(anObject(value)[0], value[1]) : fn(value);
@@ -22288,12 +20769,12 @@ module.exports = function (iterator, fn, value, entries) {
 
 
 /***/ }),
-/* 138 */
+/* 133 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // check on default Array iterator
-var Iterators = __webpack_require__(83);
-var ITERATOR = __webpack_require__(122)('iterator');
+var Iterators = __webpack_require__(78);
+var ITERATOR = __webpack_require__(117)('iterator');
 var ArrayProto = Array.prototype;
 
 module.exports = function (it) {
@@ -22302,13 +20783,13 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 139 */
+/* 134 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var $defineProperty = __webpack_require__(96);
-var createDesc = __webpack_require__(104);
+var $defineProperty = __webpack_require__(91);
+var createDesc = __webpack_require__(99);
 
 module.exports = function (object, index, value) {
   if (index in object) $defineProperty.f(object, index, createDesc(0, value));
@@ -22317,10 +20798,10 @@ module.exports = function (object, index, value) {
 
 
 /***/ }),
-/* 140 */
+/* 135 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ITERATOR = __webpack_require__(122)('iterator');
+var ITERATOR = __webpack_require__(117)('iterator');
 var SAFE_CLOSING = false;
 
 try {
@@ -22345,43 +20826,43 @@ module.exports = function (exec, skipClosing) {
 
 
 /***/ }),
-/* 141 */
+/* 136 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(142), __esModule: true };
+module.exports = { "default": __webpack_require__(137), __esModule: true };
 
 /***/ }),
-/* 142 */
+/* 137 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(143);
-__webpack_require__(125);
-__webpack_require__(79);
-__webpack_require__(144);
+__webpack_require__(138);
+__webpack_require__(120);
+__webpack_require__(74);
+__webpack_require__(139);
+__webpack_require__(152);
+__webpack_require__(155);
 __webpack_require__(157);
-__webpack_require__(160);
-__webpack_require__(162);
-module.exports = __webpack_require__(92).Map;
+module.exports = __webpack_require__(87).Map;
 
 
 /***/ }),
-/* 143 */
+/* 138 */
 /***/ (function(module, exports) {
 
 
 
 /***/ }),
-/* 144 */
+/* 139 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var strong = __webpack_require__(145);
-var validate = __webpack_require__(151);
+var strong = __webpack_require__(140);
+var validate = __webpack_require__(146);
 var MAP = 'Map';
 
 // 23.1 Map Objects
-module.exports = __webpack_require__(152)(MAP, function (get) {
+module.exports = __webpack_require__(147)(MAP, function (get) {
   return function Map() { return get(this, arguments.length > 0 ? arguments[0] : undefined); };
 }, {
   // 23.1.3.6 Map.prototype.get(key)
@@ -22397,23 +20878,23 @@ module.exports = __webpack_require__(152)(MAP, function (get) {
 
 
 /***/ }),
-/* 145 */
+/* 140 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var dP = __webpack_require__(96).f;
-var create = __webpack_require__(108);
-var redefineAll = __webpack_require__(146);
-var ctx = __webpack_require__(93);
-var anInstance = __webpack_require__(147);
-var forOf = __webpack_require__(148);
-var $iterDefine = __webpack_require__(88);
-var step = __webpack_require__(82);
-var setSpecies = __webpack_require__(149);
-var DESCRIPTORS = __webpack_require__(100);
-var fastKey = __webpack_require__(150).fastKey;
-var validate = __webpack_require__(151);
+var dP = __webpack_require__(91).f;
+var create = __webpack_require__(103);
+var redefineAll = __webpack_require__(141);
+var ctx = __webpack_require__(88);
+var anInstance = __webpack_require__(142);
+var forOf = __webpack_require__(143);
+var $iterDefine = __webpack_require__(83);
+var step = __webpack_require__(77);
+var setSpecies = __webpack_require__(144);
+var DESCRIPTORS = __webpack_require__(95);
+var fastKey = __webpack_require__(145).fastKey;
+var validate = __webpack_require__(146);
 var SIZE = DESCRIPTORS ? '_s' : 'size';
 
 var getEntry = function (that, key) {
@@ -22548,10 +21029,10 @@ module.exports = {
 
 
 /***/ }),
-/* 146 */
+/* 141 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var hide = __webpack_require__(95);
+var hide = __webpack_require__(90);
 module.exports = function (target, src, safe) {
   for (var key in src) {
     if (safe && target[key]) target[key] = src[key];
@@ -22561,7 +21042,7 @@ module.exports = function (target, src, safe) {
 
 
 /***/ }),
-/* 147 */
+/* 142 */
 /***/ (function(module, exports) {
 
 module.exports = function (it, Constructor, name, forbiddenField) {
@@ -22572,15 +21053,15 @@ module.exports = function (it, Constructor, name, forbiddenField) {
 
 
 /***/ }),
-/* 148 */
+/* 143 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ctx = __webpack_require__(93);
-var call = __webpack_require__(137);
-var isArrayIter = __webpack_require__(138);
-var anObject = __webpack_require__(97);
-var toLength = __webpack_require__(113);
-var getIterFn = __webpack_require__(132);
+var ctx = __webpack_require__(88);
+var call = __webpack_require__(132);
+var isArrayIter = __webpack_require__(133);
+var anObject = __webpack_require__(92);
+var toLength = __webpack_require__(108);
+var getIterFn = __webpack_require__(127);
 var BREAK = {};
 var RETURN = {};
 var exports = module.exports = function (iterable, entries, fn, that, ITERATOR) {
@@ -22603,16 +21084,16 @@ exports.RETURN = RETURN;
 
 
 /***/ }),
-/* 149 */
+/* 144 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(91);
-var core = __webpack_require__(92);
-var dP = __webpack_require__(96);
-var DESCRIPTORS = __webpack_require__(100);
-var SPECIES = __webpack_require__(122)('species');
+var global = __webpack_require__(86);
+var core = __webpack_require__(87);
+var dP = __webpack_require__(91);
+var DESCRIPTORS = __webpack_require__(95);
+var SPECIES = __webpack_require__(117)('species');
 
 module.exports = function (KEY) {
   var C = typeof core[KEY] == 'function' ? core[KEY] : global[KEY];
@@ -22624,18 +21105,18 @@ module.exports = function (KEY) {
 
 
 /***/ }),
-/* 150 */
+/* 145 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var META = __webpack_require__(118)('meta');
-var isObject = __webpack_require__(98);
-var has = __webpack_require__(105);
-var setDesc = __webpack_require__(96).f;
+var META = __webpack_require__(113)('meta');
+var isObject = __webpack_require__(93);
+var has = __webpack_require__(100);
+var setDesc = __webpack_require__(91).f;
 var id = 0;
 var isExtensible = Object.isExtensible || function () {
   return true;
 };
-var FREEZE = !__webpack_require__(101)(function () {
+var FREEZE = !__webpack_require__(96)(function () {
   return isExtensible(Object.preventExtensions({}));
 });
 var setMeta = function (it) {
@@ -22683,10 +21164,10 @@ var meta = module.exports = {
 
 
 /***/ }),
-/* 151 */
+/* 146 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(98);
+var isObject = __webpack_require__(93);
 module.exports = function (it, TYPE) {
   if (!isObject(it) || it._t !== TYPE) throw TypeError('Incompatible receiver, ' + TYPE + ' required!');
   return it;
@@ -22694,24 +21175,24 @@ module.exports = function (it, TYPE) {
 
 
 /***/ }),
-/* 152 */
+/* 147 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var global = __webpack_require__(91);
-var $export = __webpack_require__(90);
-var meta = __webpack_require__(150);
-var fails = __webpack_require__(101);
-var hide = __webpack_require__(95);
-var redefineAll = __webpack_require__(146);
-var forOf = __webpack_require__(148);
-var anInstance = __webpack_require__(147);
-var isObject = __webpack_require__(98);
-var setToStringTag = __webpack_require__(121);
-var dP = __webpack_require__(96).f;
-var each = __webpack_require__(153)(0);
-var DESCRIPTORS = __webpack_require__(100);
+var global = __webpack_require__(86);
+var $export = __webpack_require__(85);
+var meta = __webpack_require__(145);
+var fails = __webpack_require__(96);
+var hide = __webpack_require__(90);
+var redefineAll = __webpack_require__(141);
+var forOf = __webpack_require__(143);
+var anInstance = __webpack_require__(142);
+var isObject = __webpack_require__(93);
+var setToStringTag = __webpack_require__(116);
+var dP = __webpack_require__(91).f;
+var each = __webpack_require__(148)(0);
+var DESCRIPTORS = __webpack_require__(95);
 
 module.exports = function (NAME, wrapper, methods, common, IS_MAP, IS_WEAK) {
   var Base = global[NAME];
@@ -22760,7 +21241,7 @@ module.exports = function (NAME, wrapper, methods, common, IS_MAP, IS_WEAK) {
 
 
 /***/ }),
-/* 153 */
+/* 148 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 0 -> Array#forEach
@@ -22770,11 +21251,11 @@ module.exports = function (NAME, wrapper, methods, common, IS_MAP, IS_WEAK) {
 // 4 -> Array#every
 // 5 -> Array#find
 // 6 -> Array#findIndex
-var ctx = __webpack_require__(93);
-var IObject = __webpack_require__(85);
-var toObject = __webpack_require__(124);
-var toLength = __webpack_require__(113);
-var asc = __webpack_require__(154);
+var ctx = __webpack_require__(88);
+var IObject = __webpack_require__(80);
+var toObject = __webpack_require__(119);
+var toLength = __webpack_require__(108);
+var asc = __webpack_require__(149);
 module.exports = function (TYPE, $create) {
   var IS_MAP = TYPE == 1;
   var IS_FILTER = TYPE == 2;
@@ -22810,11 +21291,11 @@ module.exports = function (TYPE, $create) {
 
 
 /***/ }),
-/* 154 */
+/* 149 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 9.4.2.3 ArraySpeciesCreate(originalArray, length)
-var speciesConstructor = __webpack_require__(155);
+var speciesConstructor = __webpack_require__(150);
 
 module.exports = function (original, length) {
   return new (speciesConstructor(original))(length);
@@ -22822,12 +21303,12 @@ module.exports = function (original, length) {
 
 
 /***/ }),
-/* 155 */
+/* 150 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(98);
-var isArray = __webpack_require__(156);
-var SPECIES = __webpack_require__(122)('species');
+var isObject = __webpack_require__(93);
+var isArray = __webpack_require__(151);
+var SPECIES = __webpack_require__(117)('species');
 
 module.exports = function (original) {
   var C;
@@ -22844,33 +21325,33 @@ module.exports = function (original) {
 
 
 /***/ }),
-/* 156 */
+/* 151 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.2.2 IsArray(argument)
-var cof = __webpack_require__(86);
+var cof = __webpack_require__(81);
 module.exports = Array.isArray || function isArray(arg) {
   return cof(arg) == 'Array';
 };
 
 
 /***/ }),
-/* 157 */
+/* 152 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // https://github.com/DavidBruant/Map-Set.prototype.toJSON
-var $export = __webpack_require__(90);
+var $export = __webpack_require__(85);
 
-$export($export.P + $export.R, 'Map', { toJSON: __webpack_require__(158)('Map') });
+$export($export.P + $export.R, 'Map', { toJSON: __webpack_require__(153)('Map') });
 
 
 /***/ }),
-/* 158 */
+/* 153 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // https://github.com/DavidBruant/Map-Set.prototype.toJSON
-var classof = __webpack_require__(128);
-var from = __webpack_require__(159);
+var classof = __webpack_require__(123);
+var from = __webpack_require__(154);
 module.exports = function (NAME) {
   return function toJSON() {
     if (classof(this) != NAME) throw TypeError(NAME + "#toJSON isn't generic");
@@ -22880,10 +21361,10 @@ module.exports = function (NAME) {
 
 
 /***/ }),
-/* 159 */
+/* 154 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var forOf = __webpack_require__(148);
+var forOf = __webpack_require__(143);
 
 module.exports = function (iter, ITERATOR) {
   var result = [];
@@ -22893,21 +21374,21 @@ module.exports = function (iter, ITERATOR) {
 
 
 /***/ }),
-/* 160 */
+/* 155 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // https://tc39.github.io/proposal-setmap-offrom/#sec-map.of
-__webpack_require__(161)('Map');
+__webpack_require__(156)('Map');
 
 
 /***/ }),
-/* 161 */
+/* 156 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // https://tc39.github.io/proposal-setmap-offrom/
-var $export = __webpack_require__(90);
+var $export = __webpack_require__(85);
 
 module.exports = function (COLLECTION) {
   $export($export.S, COLLECTION, { of: function of() {
@@ -22920,24 +21401,24 @@ module.exports = function (COLLECTION) {
 
 
 /***/ }),
-/* 162 */
+/* 157 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // https://tc39.github.io/proposal-setmap-offrom/#sec-map.from
-__webpack_require__(163)('Map');
+__webpack_require__(158)('Map');
 
 
 /***/ }),
-/* 163 */
+/* 158 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // https://tc39.github.io/proposal-setmap-offrom/
-var $export = __webpack_require__(90);
-var aFunction = __webpack_require__(94);
-var ctx = __webpack_require__(93);
-var forOf = __webpack_require__(148);
+var $export = __webpack_require__(85);
+var aFunction = __webpack_require__(89);
+var ctx = __webpack_require__(88);
+var forOf = __webpack_require__(143);
 
 module.exports = function (COLLECTION) {
   $export($export.S, COLLECTION, { from: function from(source /* , mapFn, thisArg */) {
@@ -22963,46 +21444,46 @@ module.exports = function (COLLECTION) {
 
 
 /***/ }),
-/* 164 */
+/* 159 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(165), __esModule: true };
+module.exports = { "default": __webpack_require__(160), __esModule: true };
 
 /***/ }),
-/* 165 */
+/* 160 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(166);
-module.exports = __webpack_require__(92).Object.assign;
+__webpack_require__(161);
+module.exports = __webpack_require__(87).Object.assign;
 
 
 /***/ }),
-/* 166 */
+/* 161 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.3.1 Object.assign(target, source)
-var $export = __webpack_require__(90);
+var $export = __webpack_require__(85);
 
-$export($export.S + $export.F, 'Object', { assign: __webpack_require__(167) });
+$export($export.S + $export.F, 'Object', { assign: __webpack_require__(162) });
 
 
 /***/ }),
-/* 167 */
+/* 162 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // 19.1.2.1 Object.assign(target, source, ...)
-var DESCRIPTORS = __webpack_require__(100);
-var getKeys = __webpack_require__(110);
-var gOPS = __webpack_require__(168);
-var pIE = __webpack_require__(169);
-var toObject = __webpack_require__(124);
-var IObject = __webpack_require__(85);
+var DESCRIPTORS = __webpack_require__(95);
+var getKeys = __webpack_require__(105);
+var gOPS = __webpack_require__(163);
+var pIE = __webpack_require__(164);
+var toObject = __webpack_require__(119);
+var IObject = __webpack_require__(80);
 var $assign = Object.assign;
 
 // should work with symbols and should have deterministic property order (V8 bug)
-module.exports = !$assign || __webpack_require__(101)(function () {
+module.exports = !$assign || __webpack_require__(96)(function () {
   var A = {};
   var B = {};
   // eslint-disable-next-line no-undef
@@ -23032,21 +21513,21 @@ module.exports = !$assign || __webpack_require__(101)(function () {
 
 
 /***/ }),
-/* 168 */
+/* 163 */
 /***/ (function(module, exports) {
 
 exports.f = Object.getOwnPropertySymbols;
 
 
 /***/ }),
-/* 169 */
+/* 164 */
 /***/ (function(module, exports) {
 
 exports.f = {}.propertyIsEnumerable;
 
 
 /***/ }),
-/* 170 */
+/* 165 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23061,7 +21542,7 @@ exports.default = function (instance, Constructor) {
 };
 
 /***/ }),
-/* 171 */
+/* 166 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23069,7 +21550,7 @@ exports.default = function (instance, Constructor) {
 
 exports.__esModule = true;
 
-var _defineProperty = __webpack_require__(172);
+var _defineProperty = __webpack_require__(167);
 
 var _defineProperty2 = _interopRequireDefault(_defineProperty);
 
@@ -23094,82 +21575,82 @@ exports.default = function () {
 }();
 
 /***/ }),
-/* 172 */
+/* 167 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(173), __esModule: true };
+module.exports = { "default": __webpack_require__(168), __esModule: true };
 
 /***/ }),
-/* 173 */
+/* 168 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(174);
-var $Object = __webpack_require__(92).Object;
+__webpack_require__(169);
+var $Object = __webpack_require__(87).Object;
 module.exports = function defineProperty(it, key, desc) {
   return $Object.defineProperty(it, key, desc);
 };
 
 
 /***/ }),
-/* 174 */
+/* 169 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var $export = __webpack_require__(90);
+var $export = __webpack_require__(85);
 // 19.1.2.4 / 15.2.3.6 Object.defineProperty(O, P, Attributes)
-$export($export.S + $export.F * !__webpack_require__(100), 'Object', { defineProperty: __webpack_require__(96).f });
+$export($export.S + $export.F * !__webpack_require__(95), 'Object', { defineProperty: __webpack_require__(91).f });
 
 
 /***/ }),
-/* 175 */
+/* 170 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(176), __esModule: true };
+module.exports = { "default": __webpack_require__(171), __esModule: true };
 
 /***/ }),
-/* 176 */
+/* 171 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(177);
-__webpack_require__(143);
-__webpack_require__(184);
-__webpack_require__(185);
-module.exports = __webpack_require__(92).Symbol;
+__webpack_require__(172);
+__webpack_require__(138);
+__webpack_require__(179);
+__webpack_require__(180);
+module.exports = __webpack_require__(87).Symbol;
 
 
 /***/ }),
-/* 177 */
+/* 172 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // ECMAScript 6 symbols shim
-var global = __webpack_require__(91);
-var has = __webpack_require__(105);
-var DESCRIPTORS = __webpack_require__(100);
-var $export = __webpack_require__(90);
-var redefine = __webpack_require__(106);
-var META = __webpack_require__(150).KEY;
-var $fails = __webpack_require__(101);
-var shared = __webpack_require__(117);
-var setToStringTag = __webpack_require__(121);
-var uid = __webpack_require__(118);
-var wks = __webpack_require__(122);
-var wksExt = __webpack_require__(178);
-var wksDefine = __webpack_require__(179);
-var enumKeys = __webpack_require__(180);
-var isArray = __webpack_require__(156);
-var anObject = __webpack_require__(97);
-var isObject = __webpack_require__(98);
-var toObject = __webpack_require__(124);
-var toIObject = __webpack_require__(84);
-var toPrimitive = __webpack_require__(103);
-var createDesc = __webpack_require__(104);
-var _create = __webpack_require__(108);
-var gOPNExt = __webpack_require__(181);
-var $GOPD = __webpack_require__(183);
-var $GOPS = __webpack_require__(168);
-var $DP = __webpack_require__(96);
-var $keys = __webpack_require__(110);
+var global = __webpack_require__(86);
+var has = __webpack_require__(100);
+var DESCRIPTORS = __webpack_require__(95);
+var $export = __webpack_require__(85);
+var redefine = __webpack_require__(101);
+var META = __webpack_require__(145).KEY;
+var $fails = __webpack_require__(96);
+var shared = __webpack_require__(112);
+var setToStringTag = __webpack_require__(116);
+var uid = __webpack_require__(113);
+var wks = __webpack_require__(117);
+var wksExt = __webpack_require__(173);
+var wksDefine = __webpack_require__(174);
+var enumKeys = __webpack_require__(175);
+var isArray = __webpack_require__(151);
+var anObject = __webpack_require__(92);
+var isObject = __webpack_require__(93);
+var toObject = __webpack_require__(119);
+var toIObject = __webpack_require__(79);
+var toPrimitive = __webpack_require__(98);
+var createDesc = __webpack_require__(99);
+var _create = __webpack_require__(103);
+var gOPNExt = __webpack_require__(176);
+var $GOPD = __webpack_require__(178);
+var $GOPS = __webpack_require__(163);
+var $DP = __webpack_require__(91);
+var $keys = __webpack_require__(105);
 var gOPD = $GOPD.f;
 var dP = $DP.f;
 var gOPN = gOPNExt.f;
@@ -23292,11 +21773,11 @@ if (!USE_NATIVE) {
 
   $GOPD.f = $getOwnPropertyDescriptor;
   $DP.f = $defineProperty;
-  __webpack_require__(182).f = gOPNExt.f = $getOwnPropertyNames;
-  __webpack_require__(169).f = $propertyIsEnumerable;
+  __webpack_require__(177).f = gOPNExt.f = $getOwnPropertyNames;
+  __webpack_require__(164).f = $propertyIsEnumerable;
   $GOPS.f = $getOwnPropertySymbols;
 
-  if (DESCRIPTORS && !__webpack_require__(89)) {
+  if (DESCRIPTORS && !__webpack_require__(84)) {
     redefine(ObjectProto, 'propertyIsEnumerable', $propertyIsEnumerable, true);
   }
 
@@ -23380,7 +21861,7 @@ $JSON && $export($export.S + $export.F * (!USE_NATIVE || $fails(function () {
 });
 
 // 19.4.3.4 Symbol.prototype[@@toPrimitive](hint)
-$Symbol[PROTOTYPE][TO_PRIMITIVE] || __webpack_require__(95)($Symbol[PROTOTYPE], TO_PRIMITIVE, $Symbol[PROTOTYPE].valueOf);
+$Symbol[PROTOTYPE][TO_PRIMITIVE] || __webpack_require__(90)($Symbol[PROTOTYPE], TO_PRIMITIVE, $Symbol[PROTOTYPE].valueOf);
 // 19.4.3.5 Symbol.prototype[@@toStringTag]
 setToStringTag($Symbol, 'Symbol');
 // 20.2.1.9 Math[@@toStringTag]
@@ -23390,21 +21871,21 @@ setToStringTag(global.JSON, 'JSON', true);
 
 
 /***/ }),
-/* 178 */
+/* 173 */
 /***/ (function(module, exports, __webpack_require__) {
 
-exports.f = __webpack_require__(122);
+exports.f = __webpack_require__(117);
 
 
 /***/ }),
-/* 179 */
+/* 174 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(91);
-var core = __webpack_require__(92);
-var LIBRARY = __webpack_require__(89);
-var wksExt = __webpack_require__(178);
-var defineProperty = __webpack_require__(96).f;
+var global = __webpack_require__(86);
+var core = __webpack_require__(87);
+var LIBRARY = __webpack_require__(84);
+var wksExt = __webpack_require__(173);
+var defineProperty = __webpack_require__(91).f;
 module.exports = function (name) {
   var $Symbol = core.Symbol || (core.Symbol = LIBRARY ? {} : global.Symbol || {});
   if (name.charAt(0) != '_' && !(name in $Symbol)) defineProperty($Symbol, name, { value: wksExt.f(name) });
@@ -23412,13 +21893,13 @@ module.exports = function (name) {
 
 
 /***/ }),
-/* 180 */
+/* 175 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // all enumerable object keys, includes symbols
-var getKeys = __webpack_require__(110);
-var gOPS = __webpack_require__(168);
-var pIE = __webpack_require__(169);
+var getKeys = __webpack_require__(105);
+var gOPS = __webpack_require__(163);
+var pIE = __webpack_require__(164);
 module.exports = function (it) {
   var result = getKeys(it);
   var getSymbols = gOPS.f;
@@ -23433,12 +21914,12 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 181 */
+/* 176 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // fallback for IE11 buggy Object.getOwnPropertyNames with iframe and window
-var toIObject = __webpack_require__(84);
-var gOPN = __webpack_require__(182).f;
+var toIObject = __webpack_require__(79);
+var gOPN = __webpack_require__(177).f;
 var toString = {}.toString;
 
 var windowNames = typeof window == 'object' && window && Object.getOwnPropertyNames
@@ -23458,12 +21939,12 @@ module.exports.f = function getOwnPropertyNames(it) {
 
 
 /***/ }),
-/* 182 */
+/* 177 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.7 / 15.2.3.4 Object.getOwnPropertyNames(O)
-var $keys = __webpack_require__(111);
-var hiddenKeys = __webpack_require__(119).concat('length', 'prototype');
+var $keys = __webpack_require__(106);
+var hiddenKeys = __webpack_require__(114).concat('length', 'prototype');
 
 exports.f = Object.getOwnPropertyNames || function getOwnPropertyNames(O) {
   return $keys(O, hiddenKeys);
@@ -23471,18 +21952,18 @@ exports.f = Object.getOwnPropertyNames || function getOwnPropertyNames(O) {
 
 
 /***/ }),
-/* 183 */
+/* 178 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var pIE = __webpack_require__(169);
-var createDesc = __webpack_require__(104);
-var toIObject = __webpack_require__(84);
-var toPrimitive = __webpack_require__(103);
-var has = __webpack_require__(105);
-var IE8_DOM_DEFINE = __webpack_require__(99);
+var pIE = __webpack_require__(164);
+var createDesc = __webpack_require__(99);
+var toIObject = __webpack_require__(79);
+var toPrimitive = __webpack_require__(98);
+var has = __webpack_require__(100);
+var IE8_DOM_DEFINE = __webpack_require__(94);
 var gOPD = Object.getOwnPropertyDescriptor;
 
-exports.f = __webpack_require__(100) ? gOPD : function getOwnPropertyDescriptor(O, P) {
+exports.f = __webpack_require__(95) ? gOPD : function getOwnPropertyDescriptor(O, P) {
   O = toIObject(O);
   P = toPrimitive(P, true);
   if (IE8_DOM_DEFINE) try {
@@ -23493,21 +21974,21 @@ exports.f = __webpack_require__(100) ? gOPD : function getOwnPropertyDescriptor(
 
 
 /***/ }),
-/* 184 */
+/* 179 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(179)('asyncIterator');
+__webpack_require__(174)('asyncIterator');
 
 
 /***/ }),
-/* 185 */
+/* 180 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(179)('observable');
+__webpack_require__(174)('observable');
 
 
 /***/ }),
-/* 186 */
+/* 181 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23547,7 +22028,7 @@ function formatDelay(delay) {
 }
 
 /***/ }),
-/* 187 */
+/* 182 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23571,7 +22052,7 @@ exports.default = {
 };
 
 /***/ }),
-/* 188 */
+/* 183 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23582,21 +22063,21 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.parseEasing = exports.Easings = undefined;
 
-var _slicedToArray2 = __webpack_require__(76);
+var _slicedToArray2 = __webpack_require__(71);
 
 var _slicedToArray3 = _interopRequireDefault(_slicedToArray2);
 
-var _toConsumableArray2 = __webpack_require__(133);
+var _toConsumableArray2 = __webpack_require__(128);
 
 var _toConsumableArray3 = _interopRequireDefault(_toConsumableArray2);
 
-var _map = __webpack_require__(141);
+var _map = __webpack_require__(136);
 
 var _map2 = _interopRequireDefault(_map);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
-var BezierEasing = __webpack_require__(189);
+var BezierEasing = __webpack_require__(184);
 var bezierFuncCache = new _map2.default();
 
 function getBezierEasing() {
@@ -23726,7 +22207,7 @@ exports.Easings = Easings;
 exports.parseEasing = parseEasing;
 
 /***/ }),
-/* 189 */
+/* 184 */
 /***/ (function(module, exports) {
 
 /**
@@ -23839,7 +22320,7 @@ module.exports = function bezier (mX1, mY1, mX2, mY2) {
 
 
 /***/ }),
-/* 190 */
+/* 185 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -23849,37 +22330,37 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _promise = __webpack_require__(191);
+var _promise = __webpack_require__(186);
 
 var _promise2 = _interopRequireDefault(_promise);
 
-var _keys = __webpack_require__(204);
+var _keys = __webpack_require__(199);
 
 var _keys2 = _interopRequireDefault(_keys);
 
-var _assign = __webpack_require__(164);
+var _assign = __webpack_require__(159);
 
 var _assign2 = _interopRequireDefault(_assign);
 
-var _classCallCheck2 = __webpack_require__(170);
+var _classCallCheck2 = __webpack_require__(165);
 
 var _classCallCheck3 = _interopRequireDefault(_classCallCheck2);
 
-var _createClass2 = __webpack_require__(171);
+var _createClass2 = __webpack_require__(166);
 
 var _createClass3 = _interopRequireDefault(_createClass2);
 
-var _symbol = __webpack_require__(175);
+var _symbol = __webpack_require__(170);
 
 var _symbol2 = _interopRequireDefault(_symbol);
 
-var _spriteTimeline = __webpack_require__(75);
+var _spriteTimeline = __webpack_require__(70);
 
 var _spriteTimeline2 = _interopRequireDefault(_spriteTimeline);
 
-var _utils = __webpack_require__(208);
+var _utils = __webpack_require__(203);
 
-var _easing = __webpack_require__(188);
+var _easing = __webpack_require__(183);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -24255,46 +22736,46 @@ var _class = function () {
 exports.default = _class;
 
 /***/ }),
-/* 191 */
+/* 186 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(192), __esModule: true };
+module.exports = { "default": __webpack_require__(187), __esModule: true };
 
 /***/ }),
-/* 192 */
+/* 187 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(143);
-__webpack_require__(125);
-__webpack_require__(79);
-__webpack_require__(193);
-__webpack_require__(202);
-__webpack_require__(203);
-module.exports = __webpack_require__(92).Promise;
+__webpack_require__(138);
+__webpack_require__(120);
+__webpack_require__(74);
+__webpack_require__(188);
+__webpack_require__(197);
+__webpack_require__(198);
+module.exports = __webpack_require__(87).Promise;
 
 
 /***/ }),
-/* 193 */
+/* 188 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
-var LIBRARY = __webpack_require__(89);
-var global = __webpack_require__(91);
-var ctx = __webpack_require__(93);
-var classof = __webpack_require__(128);
-var $export = __webpack_require__(90);
-var isObject = __webpack_require__(98);
-var aFunction = __webpack_require__(94);
-var anInstance = __webpack_require__(147);
-var forOf = __webpack_require__(148);
-var speciesConstructor = __webpack_require__(194);
-var task = __webpack_require__(195).set;
-var microtask = __webpack_require__(197)();
-var newPromiseCapabilityModule = __webpack_require__(198);
-var perform = __webpack_require__(199);
-var userAgent = __webpack_require__(200);
-var promiseResolve = __webpack_require__(201);
+var LIBRARY = __webpack_require__(84);
+var global = __webpack_require__(86);
+var ctx = __webpack_require__(88);
+var classof = __webpack_require__(123);
+var $export = __webpack_require__(85);
+var isObject = __webpack_require__(93);
+var aFunction = __webpack_require__(89);
+var anInstance = __webpack_require__(142);
+var forOf = __webpack_require__(143);
+var speciesConstructor = __webpack_require__(189);
+var task = __webpack_require__(190).set;
+var microtask = __webpack_require__(192)();
+var newPromiseCapabilityModule = __webpack_require__(193);
+var perform = __webpack_require__(194);
+var userAgent = __webpack_require__(195);
+var promiseResolve = __webpack_require__(196);
 var PROMISE = 'Promise';
 var TypeError = global.TypeError;
 var process = global.process;
@@ -24310,7 +22791,7 @@ var USE_NATIVE = !!function () {
   try {
     // correct subclassing with @@species support
     var promise = $Promise.resolve(1);
-    var FakePromise = (promise.constructor = {})[__webpack_require__(122)('species')] = function (exec) {
+    var FakePromise = (promise.constructor = {})[__webpack_require__(117)('species')] = function (exec) {
       exec(empty, empty);
     };
     // unhandled rejections tracking support, NodeJS Promise without it fails @@species test
@@ -24469,7 +22950,7 @@ if (!USE_NATIVE) {
     this._h = 0;              // <- rejection state, 0 - default, 1 - handled, 2 - unhandled
     this._n = false;          // <- notify
   };
-  Internal.prototype = __webpack_require__(146)($Promise.prototype, {
+  Internal.prototype = __webpack_require__(141)($Promise.prototype, {
     // 25.4.5.3 Promise.prototype.then(onFulfilled, onRejected)
     then: function then(onFulfilled, onRejected) {
       var reaction = newPromiseCapability(speciesConstructor(this, $Promise));
@@ -24500,9 +22981,9 @@ if (!USE_NATIVE) {
 }
 
 $export($export.G + $export.W + $export.F * !USE_NATIVE, { Promise: $Promise });
-__webpack_require__(121)($Promise, PROMISE);
-__webpack_require__(149)(PROMISE);
-Wrapper = __webpack_require__(92)[PROMISE];
+__webpack_require__(116)($Promise, PROMISE);
+__webpack_require__(144)(PROMISE);
+Wrapper = __webpack_require__(87)[PROMISE];
 
 // statics
 $export($export.S + $export.F * !USE_NATIVE, PROMISE, {
@@ -24520,7 +23001,7 @@ $export($export.S + $export.F * (LIBRARY || !USE_NATIVE), PROMISE, {
     return promiseResolve(LIBRARY && this === Wrapper ? $Promise : this, x);
   }
 });
-$export($export.S + $export.F * !(USE_NATIVE && __webpack_require__(140)(function (iter) {
+$export($export.S + $export.F * !(USE_NATIVE && __webpack_require__(135)(function (iter) {
   $Promise.all(iter)['catch'](empty);
 })), PROMISE, {
   // 25.4.4.1 Promise.all(iterable)
@@ -24567,13 +23048,13 @@ $export($export.S + $export.F * !(USE_NATIVE && __webpack_require__(140)(functio
 
 
 /***/ }),
-/* 194 */
+/* 189 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 7.3.20 SpeciesConstructor(O, defaultConstructor)
-var anObject = __webpack_require__(97);
-var aFunction = __webpack_require__(94);
-var SPECIES = __webpack_require__(122)('species');
+var anObject = __webpack_require__(92);
+var aFunction = __webpack_require__(89);
+var SPECIES = __webpack_require__(117)('species');
 module.exports = function (O, D) {
   var C = anObject(O).constructor;
   var S;
@@ -24582,14 +23063,14 @@ module.exports = function (O, D) {
 
 
 /***/ }),
-/* 195 */
+/* 190 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ctx = __webpack_require__(93);
-var invoke = __webpack_require__(196);
-var html = __webpack_require__(120);
-var cel = __webpack_require__(102);
-var global = __webpack_require__(91);
+var ctx = __webpack_require__(88);
+var invoke = __webpack_require__(191);
+var html = __webpack_require__(115);
+var cel = __webpack_require__(97);
+var global = __webpack_require__(86);
 var process = global.process;
 var setTask = global.setImmediate;
 var clearTask = global.clearImmediate;
@@ -24628,7 +23109,7 @@ if (!setTask || !clearTask) {
     delete queue[id];
   };
   // Node.js 0.8-
-  if (__webpack_require__(86)(process) == 'process') {
+  if (__webpack_require__(81)(process) == 'process') {
     defer = function (id) {
       process.nextTick(ctx(run, id, 1));
     };
@@ -24672,7 +23153,7 @@ module.exports = {
 
 
 /***/ }),
-/* 196 */
+/* 191 */
 /***/ (function(module, exports) {
 
 // fast apply, http://jsperf.lnkit.com/fast-apply/5
@@ -24694,15 +23175,15 @@ module.exports = function (fn, args, that) {
 
 
 /***/ }),
-/* 197 */
+/* 192 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(91);
-var macrotask = __webpack_require__(195).set;
+var global = __webpack_require__(86);
+var macrotask = __webpack_require__(190).set;
 var Observer = global.MutationObserver || global.WebKitMutationObserver;
 var process = global.process;
 var Promise = global.Promise;
-var isNode = __webpack_require__(86)(process) == 'process';
+var isNode = __webpack_require__(81)(process) == 'process';
 
 module.exports = function () {
   var head, last, notify;
@@ -24769,13 +23250,13 @@ module.exports = function () {
 
 
 /***/ }),
-/* 198 */
+/* 193 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // 25.4.1.5 NewPromiseCapability(C)
-var aFunction = __webpack_require__(94);
+var aFunction = __webpack_require__(89);
 
 function PromiseCapability(C) {
   var resolve, reject;
@@ -24794,7 +23275,7 @@ module.exports.f = function (C) {
 
 
 /***/ }),
-/* 199 */
+/* 194 */
 /***/ (function(module, exports) {
 
 module.exports = function (exec) {
@@ -24807,22 +23288,22 @@ module.exports = function (exec) {
 
 
 /***/ }),
-/* 200 */
+/* 195 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var global = __webpack_require__(91);
+var global = __webpack_require__(86);
 var navigator = global.navigator;
 
 module.exports = navigator && navigator.userAgent || '';
 
 
 /***/ }),
-/* 201 */
+/* 196 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var anObject = __webpack_require__(97);
-var isObject = __webpack_require__(98);
-var newPromiseCapability = __webpack_require__(198);
+var anObject = __webpack_require__(92);
+var isObject = __webpack_require__(93);
+var newPromiseCapability = __webpack_require__(193);
 
 module.exports = function (C, x) {
   anObject(C);
@@ -24835,17 +23316,17 @@ module.exports = function (C, x) {
 
 
 /***/ }),
-/* 202 */
+/* 197 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 // https://github.com/tc39/proposal-promise-finally
 
-var $export = __webpack_require__(90);
-var core = __webpack_require__(92);
-var global = __webpack_require__(91);
-var speciesConstructor = __webpack_require__(194);
-var promiseResolve = __webpack_require__(201);
+var $export = __webpack_require__(85);
+var core = __webpack_require__(87);
+var global = __webpack_require__(86);
+var speciesConstructor = __webpack_require__(189);
+var promiseResolve = __webpack_require__(196);
 
 $export($export.P + $export.R, 'Promise', { 'finally': function (onFinally) {
   var C = speciesConstructor(this, core.Promise || global.Promise);
@@ -24862,15 +23343,15 @@ $export($export.P + $export.R, 'Promise', { 'finally': function (onFinally) {
 
 
 /***/ }),
-/* 203 */
+/* 198 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 // https://github.com/tc39/proposal-promise-try
-var $export = __webpack_require__(90);
-var newPromiseCapability = __webpack_require__(198);
-var perform = __webpack_require__(199);
+var $export = __webpack_require__(85);
+var newPromiseCapability = __webpack_require__(193);
+var perform = __webpack_require__(194);
 
 $export($export.S, 'Promise', { 'try': function (callbackfn) {
   var promiseCapability = newPromiseCapability.f(this);
@@ -24881,28 +23362,28 @@ $export($export.S, 'Promise', { 'try': function (callbackfn) {
 
 
 /***/ }),
-/* 204 */
+/* 199 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(205), __esModule: true };
+module.exports = { "default": __webpack_require__(200), __esModule: true };
 
 /***/ }),
-/* 205 */
+/* 200 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(206);
-module.exports = __webpack_require__(92).Object.keys;
+__webpack_require__(201);
+module.exports = __webpack_require__(87).Object.keys;
 
 
 /***/ }),
-/* 206 */
+/* 201 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // 19.1.2.14 Object.keys(O)
-var toObject = __webpack_require__(124);
-var $keys = __webpack_require__(110);
+var toObject = __webpack_require__(119);
+var $keys = __webpack_require__(105);
 
-__webpack_require__(207)('keys', function () {
+__webpack_require__(202)('keys', function () {
   return function keys(it) {
     return $keys(toObject(it));
   };
@@ -24910,13 +23391,13 @@ __webpack_require__(207)('keys', function () {
 
 
 /***/ }),
-/* 207 */
+/* 202 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // most Object methods by ES6 should accept primitives
-var $export = __webpack_require__(90);
-var core = __webpack_require__(92);
-var fails = __webpack_require__(101);
+var $export = __webpack_require__(85);
+var core = __webpack_require__(87);
+var fails = __webpack_require__(96);
 module.exports = function (KEY, exec) {
   var fn = (core.Object || {})[KEY] || Object[KEY];
   var exp = {};
@@ -24926,7 +23407,7 @@ module.exports = function (KEY, exec) {
 
 
 /***/ }),
-/* 208 */
+/* 203 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24936,19 +23417,19 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 
-var _slicedToArray2 = __webpack_require__(76);
+var _slicedToArray2 = __webpack_require__(71);
 
 var _slicedToArray3 = _interopRequireDefault(_slicedToArray2);
 
-var _entries = __webpack_require__(209);
+var _entries = __webpack_require__(204);
 
 var _entries2 = _interopRequireDefault(_entries);
 
-var _assign = __webpack_require__(164);
+var _assign = __webpack_require__(159);
 
 var _assign2 = _interopRequireDefault(_assign);
 
-var _promise = __webpack_require__(191);
+var _promise = __webpack_require__(186);
 
 var _promise2 = _interopRequireDefault(_promise);
 
@@ -24958,9 +23439,9 @@ exports.calculateFramesOffset = calculateFramesOffset;
 exports.getProgress = getProgress;
 exports.getCurrentFrame = getCurrentFrame;
 
-var _easing2 = __webpack_require__(188);
+var _easing2 = __webpack_require__(183);
 
-var _effect = __webpack_require__(187);
+var _effect = __webpack_require__(182);
 
 var _effect2 = _interopRequireDefault(_effect);
 
@@ -25112,26 +23593,26 @@ function getCurrentFrame(timing, keyframes, effects, p) {
 }
 
 /***/ }),
-/* 209 */
+/* 204 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = { "default": __webpack_require__(210), __esModule: true };
+module.exports = { "default": __webpack_require__(205), __esModule: true };
 
 /***/ }),
-/* 210 */
+/* 205 */
 /***/ (function(module, exports, __webpack_require__) {
 
-__webpack_require__(211);
-module.exports = __webpack_require__(92).Object.entries;
+__webpack_require__(206);
+module.exports = __webpack_require__(87).Object.entries;
 
 
 /***/ }),
-/* 211 */
+/* 206 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // https://github.com/tc39/proposal-object-values-entries
-var $export = __webpack_require__(90);
-var $entries = __webpack_require__(212)(true);
+var $export = __webpack_require__(85);
+var $entries = __webpack_require__(207)(true);
 
 $export($export.S, 'Object', {
   entries: function entries(it) {
@@ -25141,13 +23622,13 @@ $export($export.S, 'Object', {
 
 
 /***/ }),
-/* 212 */
+/* 207 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var DESCRIPTORS = __webpack_require__(100);
-var getKeys = __webpack_require__(110);
-var toIObject = __webpack_require__(84);
-var isEnum = __webpack_require__(169).f;
+var DESCRIPTORS = __webpack_require__(95);
+var getKeys = __webpack_require__(105);
+var toIObject = __webpack_require__(79);
+var isEnum = __webpack_require__(164).f;
 module.exports = function (isEntries) {
   return function (it) {
     var O = toIObject(it);
@@ -25168,15 +23649,13 @@ module.exports = function (isEntries) {
 
 
 /***/ }),
-/* 213 */
+/* 208 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 const nodeMap = new Map();
-
 function createElement(nodeName, attrs = {}, children = []) {
   nodeName = nodeName.toLowerCase();
   const Element = nodeMap.get(nodeName);
@@ -25187,7 +23666,6 @@ function createElement(nodeName, attrs = {}, children = []) {
   });
   return elem;
 }
-
 const ownerDocument = {
   registerNode(Node, nodeName, nodeType = 100) {
     nodeName = nodeName.toLowerCase();
@@ -25211,37 +23689,28 @@ const ownerDocument = {
       }
     });
   },
-
   createElement,
-
   createElementNS(uri, name) {
     return createElement(name);
   },
-
   isSpriteNode(nodeName) {
     return nodeMap.has(nodeName.toLowerCase());
   }
-
 };
 /* harmony default export */ __webpack_exports__["default"] = (ownerDocument);
 
 /***/ }),
-/* 214 */
+/* 209 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Event; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 const _type = Symbol('type');
-
 const _bubbles = Symbol('bubbles');
-
 const _originalEvent = Symbol('originalEvent');
-
 const _detail = Symbol('detail');
-
 class Event {
   constructor(originalEvent, {
     bubbles = null
@@ -25253,53 +23722,43 @@ class Event {
       this[_type] = originalEvent.type;
       this[_originalEvent] = originalEvent;
       this[_bubbles] = bubbles != null ? !!bubbles : !!originalEvent.bubbles;
-
       if (originalEvent.detail) {
         this[_detail] = originalEvent.detail;
       }
     }
-
     if (!this[_type]) throw new TypeError('Invalid event type.');
     this.cancelBubble = false;
   }
-
   setOriginalEvent(originalEvent) {
     this[_originalEvent] = originalEvent;
   }
-
   get originalEvent() {
     return this[_originalEvent];
   }
-
   get type() {
     return this[_type];
   }
-
   get bubbles() {
     return this[_bubbles];
   }
-
   get detail() {
     return this[_detail];
   }
-
   stopPropagation() {
     this.cancelBubble = true;
   }
-
 }
 
 /***/ }),
-/* 215 */
+/* 210 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "parseFilterString", function() { return parseFilterString; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "applyFilters", function() { return applyFilters; });
-/* harmony import */ var _attribute_value__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(72);
+/* harmony import */ var _attribute_value__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 function parseFilterString(filterStr) {
   filterStr = filterStr.trim();
@@ -25307,7 +23766,6 @@ function parseFilterString(filterStr) {
   const filterReg = /^(?:(url|blur|brightness|contrast|drop-shadow|grayscale|hue-rotate|invert|opacity|saturate|sepia)\(([^()]*(?:\(.*\))*[^()]*)\))+$/i;
   const filters = filterStr.match(/(?:(url|blur|brightness|contrast|drop-shadow|grayscale|hue-rotate|invert|opacity|saturate|sepia)\(([^()]*(?:\(.*\))*[^()]*)\))+?/ig);
   const ret = [];
-
   if (filters) {
     filters.forEach(filter => {
       const matched = filter.match(filterReg);
@@ -25316,17 +23774,14 @@ function parseFilterString(filterStr) {
       type = type.toLowerCase();
       args = args.trim().match(/([^( )]+|([^( )]+\(.*\)))(?=\s|$)/g).map((n, i) => {
         let value;
-
         if (type === 'url' || type === 'drop-shadow' && i === 3) {
           value = n;
         } else {
           value = Object(_attribute_value__WEBPACK_IMPORTED_MODULE_0__["toNumber"])(n);
         }
-
         if (/%$/.test(n)) {
           value /= 100;
         }
-
         return value;
       });
       ret.push({
@@ -25335,12 +23790,10 @@ function parseFilterString(filterStr) {
       });
     });
   }
-
   return ret;
 }
 function applyFilters(mesh, filters) {
   mesh.clearFilter();
-
   if (filters) {
     filters.forEach(({
       type,
@@ -25354,19 +23807,17 @@ function applyFilters(mesh, filters) {
 }
 
 /***/ }),
-/* 216 */
+/* 211 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return applyRenderEvent; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function applyRenderEvent(target, mesh) {
   if (!mesh) return;
   const beforeRenderHandlers = target.getListeners('beforerender');
   const afterRenderHandlers = target.getListeners('afterrender');
-
   if (beforeRenderHandlers.length && !mesh.beforeRender) {
     mesh.beforeRender = context => {
       target.dispatchEvent({
@@ -25379,7 +23830,6 @@ function applyRenderEvent(target, mesh) {
   } else if (!beforeRenderHandlers.length) {
     mesh.beforeRender = null;
   }
-
   if (afterRenderHandlers.length && !mesh.afterRender) {
     mesh.afterRender = context => {
       target.dispatchEvent({
@@ -25395,27 +23845,23 @@ function applyRenderEvent(target, mesh) {
 }
 
 /***/ }),
-/* 217 */
+/* 212 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Cloud; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(218);
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(213);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(65);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(208);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
 
-
-
 const _amount = Symbol('amount');
-
 const _meshCloud = Symbol('meshCloud');
-
 class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
   constructor(node, amount = 1) {
     super();
@@ -25424,13 +23870,12 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     this[_amount] = amount;
     this[_meshCloud] = null;
   }
-
   get meshCloud() {
     const meshNode = this.meshNode;
     const amount = this[_amount];
-
     if (!this[_meshCloud] && meshNode.mesh) {
-      this[_meshCloud] = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["MeshCloud"](meshNode.mesh, amount); // const {bgcolor, fillColor} = meshNode.attributes;
+      this[_meshCloud] = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["MeshCloud"](meshNode.mesh, amount);
+      // const {bgcolor, fillColor} = meshNode.attributes;
       // for(let i = 0; i < this[_amount]; i++) {
       //   if(bgcolor) {
       //     this[_meshCloud].setFillColor(i, bgcolor);
@@ -25438,43 +23883,36 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       //     this[_meshCloud].setFillColor(i, fillColor);
       //   }
       // }
-    } // if(this[_meshCloud] && meshNode.mesh !== this[_meshCloud].mesh) {
+    }
+    // if(this[_meshCloud] && meshNode.mesh !== this[_meshCloud].mesh) {
     //   this[_meshCloud].mesh = meshNode.mesh;
     // }
-
-
     return this[_meshCloud];
   }
+
   /* override */
-
-
   get isVisible() {
     return !!this.meshNode && this.meshNode.isVisible;
   }
-
   get amount() {
     return this[_amount];
   }
-
   set amount(value) {
     this[_amount] = value;
     if (this[_meshCloud]) this[_meshCloud].amount = value;
   }
-
   brightness(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.brightness(idx, p);
       this.forceUpdate();
     }
   }
-
   contrast(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.contrast(idx, p);
       this.forceUpdate();
     }
   }
-
   delete(idx) {
     if (this.meshCloud) {
       this.meshCloud.delete(idx);
@@ -25482,75 +23920,61 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       this.forceUpdate();
     }
   }
+
   /* override */
-
-
   draw(meshes = []) {
     super.draw(meshes);
-
     if (this.meshCloud) {
       if (this.program) {
         this.meshCloud.setProgram(this.program);
         const shaderAttrs = this.shaderAttrs;
-
         if (shaderAttrs) {
           Object.entries(shaderAttrs).forEach(([key, setter]) => {
             this.meshCloud.mesh.setAttribute(key, setter);
           });
         }
-
         const uniforms = this.uniforms;
-
         if (this.uniforms) {
           const _uniform = {};
           Object.entries(uniforms).forEach(([key, value]) => {
             if (typeof value === 'function') {
               value = value(this, key);
             }
-
             _uniform[key] = value;
           });
           this.meshCloud.mesh.setUniforms(_uniform);
         }
       }
-
       if (this.meshNode.textureImage) {
         Object(_utils_texture__WEBPACK_IMPORTED_MODULE_1__["drawTexture"])(this.meshNode, this.meshNode.mesh);
       }
-
       meshes.push(this.meshCloud);
     }
-
     return meshes;
   }
-
   getTransform(idx) {
     if (this.meshCloud) return this.meshCloud.getTransform(idx);
   }
-
   grayscale(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.grayscale(idx, p);
       this.forceUpdate();
     }
   }
-
   hueRotate(idx, deg) {
     if (this.meshCloud) {
       this.meshCloud.hueRotate(idx, deg);
       this.forceUpdate();
     }
   }
-
   invert(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.invert(idx, p);
       this.forceUpdate();
     }
   }
+
   /* override */
-
-
   isPointCollision(x, y) {
     if (!this.meshCloud) return false;
     const pointerEvents = this.attributes.pointerEvents;
@@ -25559,24 +23983,19 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     let which = 'both';
     if (pointerEvents === 'visibleFill') which = 'fill';
     if (pointerEvents === 'visibleStroke') which = 'stroke';
-
     for (let i = 0; i < this[_amount]; i++) {
       if (!this.meshCloud.isPointCollision(i, [x, y], which)) return false;
     }
-
     return true;
   }
-
   setOpacity(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.opacity(idx, p);
       this.forceUpdate();
     }
   }
-
   rotate(idx, ang, [ox, oy] = [0, 0]) {
     const rad = Math.PI * ang / 180;
-
     if (this.meshCloud) {
       const {
         x: x0,
@@ -25586,14 +24005,12 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       this.forceUpdate();
     }
   }
-
   saturate(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.saturate(idx, p);
       this.forceUpdate();
     }
   }
-
   scale(idx, [x, y = x], [ox, oy] = [0, 0]) {
     if (this.meshCloud) {
       const {
@@ -25607,14 +24024,12 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       this.forceUpdate();
     }
   }
-
   setColorTransform(idx, m) {
     if (this.meshCloud) {
       this.meshCloud.setColorTransform(idx, m);
       this.forceUpdate();
     }
   }
-
   setFillColor(idx, color) {
     if (this.meshCloud) {
       if (Array.isArray(color)) {
@@ -25623,21 +24038,18 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         color[1] /= 255;
         color[2] /= 255;
       }
-
       this.meshCloud.setFillColor(idx, color);
       this.forceUpdate();
     }
   }
-
   sepia(idx, p) {
     if (this.meshCloud) {
       this.meshCloud.sepia(idx, p);
       this.forceUpdate();
     }
   }
+
   /* override */
-
-
   setResolution({
     width,
     height
@@ -25651,7 +24063,6 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       height
     });
   }
-
   setStrokeColor(idx, color) {
     if (this.meshCloud) {
       if (Array.isArray(color)) {
@@ -25660,19 +24071,16 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         color[1] /= 255;
         color[2] /= 255;
       }
-
       this.meshCloud.setStrokeColor(idx, color);
       this.forceUpdate();
     }
   }
-
   setTransform(idx, m) {
     if (this.meshCloud) {
       this.meshCloud.setTransform(idx, m);
       this.forceUpdate();
     }
   }
-
   skew(idx, [x, y = x], [ox, oy] = [0, 0]) {
     if (this.meshCloud) {
       const {
@@ -25683,40 +24091,35 @@ class Cloud extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       this.forceUpdate();
     }
   }
-
   transform(idx, m) {
     if (this.meshCloud) {
       this.meshCloud.transform(idx, m);
       this.forceUpdate();
     }
   }
-
   transformColor(idx, m) {
     if (this.meshCloud) {
       this.meshCloud.transformColor(idx, m);
       this.forceUpdate();
     }
   }
-
   translate(idx, [x, y]) {
     if (this.meshCloud) {
       this.meshCloud.translate(idx, [x, y]);
       this.forceUpdate();
     }
   }
-
   updateMesh() {
     if (this[_meshCloud]) {
       this[_meshCloud].mesh = this.meshNode.mesh;
       this.forceUpdate();
     }
   }
-
 }
 _document__WEBPACK_IMPORTED_MODULE_3__["default"].registerNode(Cloud, 'cloud');
 
 /***/ }),
-/* 218 */
+/* 213 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -25728,9 +24131,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "drawTexture", function() { return drawTexture; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadFrames", function() { return loadFrames; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 const loadedTextures = {};
@@ -25744,25 +24146,20 @@ function loadTexture(src, alias) {
 }
 async function applyTexture(node, image, updateContours) {
   let textureImage = image;
-
   if (typeof image === 'string') {
     textureImage = loadTexture(image);
   }
-
   if (textureImage && typeof textureImage.then === 'function') {
     textureImage = await textureImage;
   }
-
   if (image === node.attributes.texture) {
     if (textureImage && textureImage.image) {
       if (textureImage.sourceRect) {
         node.attributes.sourceRect = textureImage.sourceRect;
       }
-
       node.textureImageRotated = !!textureImage.rotated;
       textureImage = textureImage.image;
     }
-
     const {
       width,
       height,
@@ -25770,107 +24167,84 @@ async function applyTexture(node, image, updateContours) {
     } = node.attributes;
     const oldImage = node.textureImage;
     node.textureImage = textureImage;
-
     if (updateContours && oldImage !== textureImage && !textureRect && (width == null || height == null)) {
       node.updateContours();
     }
-
     node.forceUpdate();
   }
-
   return textureImage;
 }
-
 const _textureMap = Symbol('textureMap');
-
 function createTexture(image, renderer) {
   renderer[_textureMap] = renderer[_textureMap] || new Map();
-
   if (renderer[_textureMap].has(image)) {
     return renderer[_textureMap].get(image);
   }
-
   const texture = renderer.createTexture(image);
-
   if (!/^blob:/.test(image.src) && typeof image.getContext !== 'function') {
     // no cache blobs
     renderer[_textureMap].set(image, texture);
   }
-
   return texture;
 }
 function deleteTexture(image, renderer) {
   if (renderer[_textureMap] && renderer[_textureMap].has(image)) {
     const texture = renderer[_textureMap].get(image);
-
     renderer.deleteTexture(texture);
-
     renderer[_textureMap].delete(image);
-
     return true;
   }
-
   return false;
 }
-
 const _textureContext = Symbol('textureContext');
-
 function drawTexture(node, mesh) {
   const textureImage = node.textureImage instanceof String // for wechat miniprogram
   ? String(node.textureImage) : node.textureImage;
   const textureImageRotated = node.textureImageRotated;
   const texture = mesh.texture;
   const renderer = node.renderer;
-
   if (textureImage) {
     const contentRect = node.originalContentRect;
     let textureRect = node.attributes.textureRect;
     const textureRepeat = node.attributes.textureRepeat;
     const sourceRect = node.attributes.sourceRect;
-
     if (!texture || node[_textureContext] && node[_textureContext] !== renderer || texture.image !== textureImage || texture.options.repeat !== textureRepeat || !Object(_attribute_value__WEBPACK_IMPORTED_MODULE_1__["compareValue"])(texture.options.rect, textureRect) || !Object(_attribute_value__WEBPACK_IMPORTED_MODULE_1__["compareValue"])(texture.options.srcRect, sourceRect)) {
       const newTexture = createTexture(textureImage, renderer);
-
       if (textureRect) {
         textureRect[0] += contentRect[0];
         textureRect[1] += contentRect[1];
       } else {
         textureRect = contentRect;
       }
-
       let oldTexture = null;
-
       if (texture && !renderer[_textureMap].has(texture.image) && (!texture.options || !texture.options.hidden)) {
         oldTexture = mesh.uniforms.u_texSampler;
       }
-
       mesh.setTexture(newTexture, {
         rect: textureRect,
         repeat: textureRepeat,
         srcRect: sourceRect,
         rotated: textureImageRotated
-      }); // delete uncached texture
-
+      });
+      // delete uncached texture
       if (oldTexture && oldTexture.delete) {
         oldTexture.delete();
       }
-
       node[_textureContext] = renderer;
     }
   } else if (texture) {
     let oldTexture = null;
-
     if (!renderer[_textureMap].has(texture.image) && (!texture.options || !texture.options.hidden)) {
       oldTexture = mesh.uniforms.u_texSampler;
     }
-
-    mesh.setTexture(null); // delete uncached texture
-
+    mesh.setTexture(null);
+    // delete uncached texture
     if (oldTexture && oldTexture.delete) {
       oldTexture.delete();
     }
   }
 }
+
 /**
   u3d-json compatible: https://www.codeandweb.com/texturepacker
   {
@@ -25885,7 +24259,6 @@ function drawTexture(node, mesh) {
     }
   }
   */
-
 async function loadFrames(src, frameData) {
   if (typeof frameData === 'string') {
     const response = await fetch(frameData, {
@@ -25895,7 +24268,6 @@ async function loadFrames(src, frameData) {
     });
     frameData = await response.json();
   }
-
   const texture = await loadTexture(src);
   const frames = frameData.frames;
   Object.entries(frames).forEach(([key, frame]) => {
@@ -25907,11 +24279,9 @@ async function loadFrames(src, frameData) {
     } = frame.frame;
     let sourceRect = [x, y, w, h];
     const rotated = frame.rotated;
-
     if (rotated) {
       sourceRect = [sourceRect[0], sourceRect[1], sourceRect[3], sourceRect[2]];
     }
-
     loadedTextures[key] = {
       image: texture,
       sourceRect,
@@ -25922,7 +24292,7 @@ async function loadFrames(src, frameData) {
 }
 
 /***/ }),
-/* 219 */
+/* 214 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -25930,17 +24300,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Block; });
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(12);
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
-/* harmony import */ var _attribute_block__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(220);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(221);
-/* harmony import */ var _utils_border_radius__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(222);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(213);
-/* harmony import */ var _utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(223);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(65);
+/* harmony import */ var _attribute_block__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(215);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(216);
+/* harmony import */ var _utils_border_radius__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(217);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(208);
+/* harmony import */ var _utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(218);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -25950,12 +24319,10 @@ function _defineProperty(obj, key, value) { if (key in obj) { Object.definePrope
 
 
 const _mesh = Symbol('mesh');
-
 class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
   constructor(attrs = {}) {
     super(attrs);
   }
-
   get borderSize() {
     const {
       paddingTop,
@@ -25966,9 +24333,9 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     } = this.attributes;
     const [width, height] = this.contentSize;
     return [paddingLeft + width + paddingRight + borderWidth, paddingTop + height + paddingBottom + borderWidth];
-  } // content + padding
+  }
 
-
+  // content + padding
   get clientSize() {
     const {
       paddingTop,
@@ -25979,7 +24346,6 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     const [width, height] = this.contentSize;
     return [paddingLeft + width + paddingRight, paddingTop + height + paddingBottom];
   }
-
   get contentSize() {
     let {
       width,
@@ -25992,7 +24358,6 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     } = this.attributes;
     width = width || 0;
     height = height || 0;
-
     if (boxSizing === 'border-box') {
       const bw = 2 * this.attributes.borderWidth;
       width -= bw + paddingRight + paddingLeft;
@@ -26000,29 +24365,23 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       width = Math.max(0, width);
       height = Math.max(0, height);
     }
-
     return [width, height];
   }
-
   get hasBorder() {
     const borderWidth = this.attributes.borderWidth;
     return borderWidth > 0;
   }
+
   /* override */
-
-
   get isVisible() {
     const [width, height] = this.borderSize;
     return width > 0 && height > 0;
   }
-
   get mesh() {
     if (this.attributes.display === 'none') return null;
     const box = this.clientBox;
-
     if (box) {
       let mesh = this[_mesh];
-
       if (!mesh) {
         mesh = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_1__["Mesh2D"](box);
         mesh.box = box;
@@ -26030,7 +24389,6 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         Object(_utils_color__WEBPACK_IMPORTED_MODULE_4__["setFillColor"])(mesh, {
           color: fillColor
         });
-
         if (this.hasBorder) {
           const {
             borderColor,
@@ -26044,12 +24402,10 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
             lineDash: borderDash,
             lineDashOffset: borderDashOffset
           });
-        } // mesh.setOpacity(this.attributes.opacity);
-
-
+        }
+        // mesh.setOpacity(this.attributes.opacity);
         this[_mesh] = mesh;
         const clipPath = this.attributes.clipPath;
-
         if (clipPath) {
           this[_mesh].setClipPath(clipPath);
         }
@@ -26057,21 +24413,17 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         mesh.contours = box.contours;
         mesh.box = box;
       }
-
       const opacity = this.opacity;
-
       if (mesh.getOpacity() !== opacity) {
         mesh.setOpacity(opacity);
       }
-
       mesh.setTransform(...this.renderMatrix);
       return mesh;
     }
-
     return null;
-  } // content + padding + border
+  }
 
-
+  // content + padding + border
   get offsetSize() {
     const {
       paddingTop,
@@ -26084,43 +24436,36 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     const bw2 = 2 * borderWidth;
     return [paddingLeft + width + paddingRight + bw2, paddingTop + height + paddingBottom + bw2];
   }
-
   get originalClientRect() {
     if (this.mesh) {
       const boundingBox = this.mesh.boundingBox;
       return [boundingBox[0][0], boundingBox[0][1], boundingBox[1][0] - boundingBox[0][0], boundingBox[1][1] - boundingBox[0][1]];
     }
-
     return [0, 0, 0, 0];
   }
-
   get originalContentRect() {
     const [left, top, width, height] = this.originalClientRect;
     const padding = this.attributes.padding;
     return [left + padding[0], top + padding[1], width - padding[0] - padding[2], height - padding[1] - padding[3]];
   }
-
   getBoundingClientRect() {
     let m = this.renderMatrix;
-
     if (this.layer && this.layer.layerTransformInvert) {
       m = gl_matrix__WEBPACK_IMPORTED_MODULE_0__["mat2d"].multiply(Array.of(0, 0, 0, 0, 0, 0), this.layer.transformMatrix, m);
     }
-
     let boundingBox = null;
-
     if (this.mesh) {
       boundingBox = [...this.mesh.boundingBox];
       const borderWidth = this.attributes.borderWidth;
-
       if (borderWidth) {
         boundingBox[0] = [boundingBox[0][0] - borderWidth, boundingBox[0][1] - borderWidth];
         boundingBox[1] = [boundingBox[1][0] + borderWidth, boundingBox[1][1] + borderWidth];
       }
     }
-
     return Object(_utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__["default"])(boundingBox, m);
-  } // transformPoint(x, y) {
+  }
+
+  // transformPoint(x, y) {
   //   const m = mat2d.invert(this.renderMatrix);
   //   const newX = x * m[0] + y * m[2] + m[4];
   //   const newY = x * m[1] + y * m[3] + m[5];
@@ -26128,15 +24473,13 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
   // }
 
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     // eslint-disable-line complexity
     super.onPropertyChange(key, newValue, oldValue);
-
     if (key === 'anchorX' || key === 'anchorY' || key === 'boxSizing' || key === 'width' || key === 'height' || key === 'borderWidth' || key === 'paddingLeft' || key === 'paddingRight' || key === 'paddingTop' || key === 'paddingBottom' || /^border(TopLeft|TopRight|BottomRight|BottomLeft)Radius$/.test(key)) {
       this.updateContours();
-    } // if(key === 'opacity') {
+    }
+    // if(key === 'opacity') {
     //   if(this[_mesh]) this[_mesh].setOpacity(this.opacity);
     // }
     // if(key === 'anchorX' || key === 'anchorY' || key === 'boxSizing') {
@@ -26153,18 +24496,14 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     //     }
     //   }
     // }
-
-
     if (this[_mesh] && key === 'clipPath') {
       this[_mesh].setClipPath(newValue);
     }
-
     if (this[_mesh] && key === 'bgcolor') {
       Object(_utils_color__WEBPACK_IMPORTED_MODULE_4__["setFillColor"])(this[_mesh], {
         color: newValue
       });
     }
-
     if (this[_mesh] && (key === 'borderColor' || key === 'borderWidth' || key === 'borderDash' || key === 'borderDashOffset')) {
       const {
         borderColor,
@@ -26180,9 +24519,8 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
       });
     }
   }
+
   /* override */
-
-
   updateContours() {
     const {
       anchorX,
@@ -26198,25 +24536,21 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
     this.clientBox = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_1__["Figure2D"]();
     Object(_utils_border_radius__WEBPACK_IMPORTED_MODULE_5__["createRadiusBox"])(this.clientBox, [left, top, width, height], borderRadius);
   }
-
 }
-
 _defineProperty(Block, "Attr", _attribute_block__WEBPACK_IMPORTED_MODULE_3__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_6__["default"].registerNode(Block, 'block');
 
 /***/ }),
-/* 220 */
+/* 215 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Block; });
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(71);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(221);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(66);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(216);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -26230,15 +24564,12 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_0__["default"] {
     this[setDefault]({
       anchorX: 0,
       anchorY: 0,
-
       /* anchor */
       width: undefined,
       height: undefined,
-
       /* size */
       borderWidth: 0,
       borderColor: 'rgba(0,0,0,1)',
-
       /* border */
       borderDash: undefined,
       borderDashOffset: 0,
@@ -26246,164 +24577,130 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_0__["default"] {
       borderTopRightRadius: [0, 0],
       borderBottomRightRadius: [0, 0],
       borderBottomLeftRadius: [0, 0],
-
       /* borderRadius */
       bgcolor: 'rgba(0,0,0,0)',
       paddingTop: 0,
       paddingRight: 0,
       paddingBottom: 0,
       paddingLeft: 0,
-
       /* padding */
       boxSizing: 'content-box',
       clipPath: undefined
     });
     this[declareAlias]('anchor', 'size', 'border', 'borderRadius', 'padding');
   }
-
   get anchorX() {
     return this[getAttribute]('anchorX');
   }
-
   set anchorX(value) {
     this[setAttribute]('anchorX', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get anchorY() {
     return this[getAttribute]('anchorY');
   }
-
   set anchorY(value) {
     this[setAttribute]('anchorY', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get anchor() {
     return [this.anchorX, this.anchorY];
   }
-
   set anchor(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.anchorX = value[0];
     this.anchorY = value[1];
   }
-
   get width() {
     return this[getAttribute]('width');
   }
-
   set width(value) {
     this[setAttribute]('width', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get height() {
     return this[getAttribute]('height');
   }
-
   set height(value) {
     this[setAttribute]('height', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get size() {
     return [this.width, this.height];
   }
-
   set size(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.width = value[0];
     this.height = value[1];
   }
-
   get borderWidth() {
     return this[getAttribute]('borderWidth');
   }
-
   set borderWidth(value) {
     this[setAttribute]('borderWidth', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get borderColor() {
     return this[getAttribute]('borderColor');
   }
-
   set borderColor(value) {
     this[setAttribute]('borderColor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_2__["parseColor"])(value));
   }
-
   get border() {
     return [this.borderWidth, this.borderColor];
   }
-
   set border(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
     if (!Array.isArray(value)) value = [value];
     this.borderWidth = value[0];
     if (value[1] != null) this.borderColor = value[1];
   }
-
   get borderDash() {
     return this[getAttribute]('borderDash');
   }
-
   set borderDash(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value];
     this[setAttribute]('borderDash', value ? value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"]) : null);
   }
-
   get borderDashOffset() {
     return this[getAttribute]('borderDashOffset');
   }
-
   set borderDashOffset(value) {
     this[setAttribute]('borderDashOffset', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get borderTopLeftRadius() {
     return this[getAttribute]('borderTopLeftRadius');
   }
-
   set borderTopLeftRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this[setAttribute]('borderTopLeftRadius', value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"]));
   }
-
   get borderTopRightRadius() {
     return this[getAttribute]('borderTopRightRadius');
   }
-
   set borderTopRightRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this[setAttribute]('borderTopRightRadius', value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"]));
   }
-
   get borderBottomRightRadius() {
     return this[getAttribute]('borderBottomRightRadius');
   }
-
   set borderBottomRightRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this[setAttribute]('borderBottomRightRadius', value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"]));
   }
-
   get borderBottomLeftRadius() {
     return this[getAttribute]('borderBottomLeftRadius');
   }
-
   set borderBottomLeftRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this[setAttribute]('borderBottomLeftRadius', value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"]));
   }
-
   get borderRadius() {
     return [...this.borderTopLeftRadius, ...this.borderTopRightRadius, ...this.borderBottomRightRadius, ...this.borderBottomLeftRadius];
   }
-
   set borderRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
     if (!Array.isArray(value)) value = Array(8).fill(value);else if (value.length === 2) value = [value[0], value[1], value[0], value[1], value[0], value[1], value[0], value[1]];else if (value.length === 4) value = [value[0], value[1], value[2], value[3], value[0], value[1], value[2], value[3]];else if (value.length === 6) value = [value[0], value[1], value[2], value[3], value[4], value[5], value[2], value[3]];else if (value.length !== 8) throw new TypeError('Invalid borderRadius value.');
@@ -26412,54 +24709,41 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_0__["default"] {
     this.borderBottomRightRadius = [value[4], value[5]];
     this.borderBottomLeftRadius = [value[6], value[7]];
   }
-
   get bgcolor() {
     return this[getAttribute]('bgcolor');
   }
-
   set bgcolor(value) {
     this[setAttribute]('bgcolor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_2__["parseColor"])(value));
   }
-
   get paddingTop() {
     return this[getAttribute]('paddingTop');
   }
-
   set paddingTop(value) {
     this[setAttribute]('paddingTop', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get paddingRight() {
     return this[getAttribute]('paddingRight');
   }
-
   set paddingRight(value) {
     this[setAttribute]('paddingRight', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get paddingBottom() {
     return this[getAttribute]('paddingBottom');
   }
-
   set paddingBottom(value) {
     this[setAttribute]('paddingBottom', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get paddingLeft() {
     return this[getAttribute]('paddingLeft');
   }
-
   set paddingLeft(value) {
     this[setAttribute]('paddingLeft', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get padding() {
     return [this.paddingTop, this.paddingRight, this.paddingBottom, this.paddingLeft];
   }
-
   set padding(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
-
     if (!Array.isArray(value)) {
       value = [value, value, value, value];
     } else if (value.length === 2) {
@@ -26467,37 +24751,30 @@ class Block extends _node__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } else if (value.length === 3) {
       value = [value[0], value[1], value[2], value[1]];
     }
-
     this.paddingTop = value[0];
     this.paddingRight = value[1];
     this.paddingBottom = value[2];
     this.paddingLeft = value[3];
   }
-
   get clipPath() {
     return this[getAttribute]('clipPath');
   }
-
   set clipPath(value) {
     this[setAttribute]('clipPath', value);
   }
-
   get boxSizing() {
     return this[getAttribute]('boxSizing');
   }
-
   set boxSizing(value) {
     if (value != null && value !== 'border-box' && value !== 'content-box') {
       throw new TypeError('Invalid boxSizing type.');
     }
-
     this[setAttribute]('boxSizing', value);
   }
-
 }
 
 /***/ }),
-/* 221 */
+/* 216 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -26512,7 +24789,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var color_rgba__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(color_rgba__WEBPACK_IMPORTED_MODULE_0__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
-
 class Gradient {
   constructor({
     vector,
@@ -26521,7 +24797,6 @@ class Gradient {
     if (!Array.isArray(vector) || vector.length !== 4 && vector.length !== 6 && vector.length !== 3) {
       throw new TypeError('Invalid gradient');
     }
-
     this.vector = vector;
     this.colors = colors.map(({
       offset,
@@ -26533,14 +24808,12 @@ class Gradient {
       };
     });
   }
-
   toString() {
     return JSON.stringify({
       vector: this.vector,
       colors: this.colors
     });
   }
-
 }
 function isTransparent(color) {
   if (color instanceof Gradient) return false;
@@ -26556,16 +24829,13 @@ function parseColor(color) {
   if (!ret || !ret.length) throw new TypeError('Invalid color value.');
   return `rgba(${ret.join()})`;
 }
-
 function applyMeshGradient(mesh, type, color) {
   const vectorOffset = mesh.boundingBox[0];
-
   if (color.vector) {
     let {
       vector,
       colors
     } = color;
-
     if (vector.length === 4) {
       vector = [vector[0] + vectorOffset[0], vector[1] + vectorOffset[1], vector[2] + vectorOffset[0], vector[3] + vectorOffset[1]];
       mesh.setLinearGradient({
@@ -26593,20 +24863,17 @@ function applyMeshGradient(mesh, type, color) {
     delete mesh.uniforms.u_radialGradientVector;
   }
 }
-
 function setFillColor(mesh, {
   color: fillColor,
   rule = 'nonzero'
 }) {
   applyMeshGradient(mesh, 'fill', fillColor);
-
   if (!fillColor.vector) {
     mesh.setFill({
       color: fillColor,
       rule
     });
   }
-
   return mesh;
 }
 function setStrokeColor(mesh, {
@@ -26620,11 +24887,9 @@ function setStrokeColor(mesh, {
   roundSegments
 }) {
   applyMeshGradient(mesh, 'stroke', strokeColor);
-
   if (strokeColor.vector) {
     strokeColor = [0, 0, 0, 1];
   }
-
   mesh.setStroke({
     color: strokeColor,
     thickness: lineWidth,
@@ -26641,68 +24906,53 @@ class Color extends Array {
     if (Array.isArray(r)) {
       [r, g, b, a] = r;
     }
-
     if (typeof r === 'string') {
       [r, g, b, a] = color_rgba__WEBPACK_IMPORTED_MODULE_0___default()(r);
       r /= 255;
       g /= 255;
       b /= 255;
     }
-
     super(r, g, b, a);
     return this;
   }
-
   get r() {
     return Math.round(this[0] * 255);
   }
-
   set r(v) {
     this[0] = v / 255;
   }
-
   get g() {
     return Math.round(this[1] * 255);
   }
-
   set g(v) {
     this[1] = v / 255;
   }
-
   get b() {
     return Math.round(this[2] * 255);
   }
-
   set b(v) {
     this[2] = v / 255;
   }
-
   get a() {
     return this[3];
   }
-
   set a(v) {
     this[3] = v;
   }
-
   get hex() {
     const r = `0${this.r.toString(16)}`.slice(-2);
     const g = `0${this.g.toString(16)}`.slice(-2);
     const b = `0${this.b.toString(16)}`.slice(-2);
     let a;
-
     if (this.a < 1) {
       a = Math.round(this[3] * 255);
       a = `0${a.toString(16)}`.slice(-2);
     }
-
     return `#${r}${g}${b}${a || ''}`;
   }
-
   get rgba() {
     return `rgba(${this.r},${this.g},${this.b},${this.a})`;
   }
-
   fromColor(color) {
     if (typeof color === 'string') {
       color = color_rgba__WEBPACK_IMPORTED_MODULE_0___default()(color);
@@ -26710,38 +24960,35 @@ class Color extends Array {
       color[1] /= 255;
       color[2] /= 255;
     }
-
     this[0] = color[0];
     this[1] = color[1];
     this[2] = color[2];
     this[3] = color[3];
     return this;
   }
-
 }
 
 /***/ }),
-/* 222 */
+/* 217 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createRadiusBox", function() { return createRadiusBox; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 function createEllipseBorder(figure, x, y, w, h, pos = 'leftTop') {
   const kappa = 0.5522848,
-        ox = w / 2 * kappa,
-        // control point offset horizontal
-  oy = h / 2 * kappa,
-        // control point offset vertical
-  xe = x + w,
-        // x-end
-  ye = y + h,
-        // y-end
-  xm = x + w / 2,
-        // x-middle
-  ym = y + h / 2; // y-middle
+    ox = w / 2 * kappa,
+    // control point offset horizontal
+    oy = h / 2 * kappa,
+    // control point offset vertical
+    xe = x + w,
+    // x-end
+    ye = y + h,
+    // y-end
+    xm = x + w / 2,
+    // x-middle
+    ym = y + h / 2; // y-middle
 
   if (pos === 'leftTop') {
     figure.moveTo(x, ym);
@@ -26754,7 +25001,6 @@ function createEllipseBorder(figure, x, y, w, h, pos = 'leftTop') {
     figure.bezierCurveTo(xm - ox, ye, x, ym + oy, x, ym);
   }
 }
-
 function createRadiusBox(figure, [x, y, w, h], radius) {
   if (!radius || Array.isArray(radius) && radius.every(r => r === 0)) {
     figure.beginPath();
@@ -26776,18 +25022,16 @@ function createRadiusBox(figure, [x, y, w, h], radius) {
     createEllipseBorder(figure, x, y + h - bl1 * 2, bl0 * 2, bl1 * 2, 'leftBottom');
     figure.closePath();
   }
-
   return figure;
 }
 
 /***/ }),
-/* 223 */
+/* 218 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 /* harmony default export */ __webpack_exports__["default"] = (function (boundingBox, m) {
   if (!boundingBox) {
     return {
@@ -26801,7 +25045,6 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
       bottom: 0
     };
   }
-
   const [[x1, y1], [x2, y2]] = boundingBox;
   const x11 = x1 * m[0] + y1 * m[2] + m[4];
   const y11 = x1 * m[1] + y1 * m[3] + m[5];
@@ -26828,27 +25071,25 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 });
 
 /***/ }),
-/* 224 */
+/* 219 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Sprite; });
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(218);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(219);
-/* harmony import */ var _attribute_sprite__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(225);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(213);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(213);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(214);
+/* harmony import */ var _attribute_sprite__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(220);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(208);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
 const _textureTask = Symbol('textureTask');
-
 class Sprite extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
   constructor(attrs = {}) {
     if (typeof attrs === 'string') attrs = {
@@ -26856,21 +25097,18 @@ class Sprite extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
     };
     super(attrs);
   }
+
   /* override */
-
-
   get contentSize() {
     let [w, h] = super.contentSize;
     const {
       width,
       height
     } = this.attributes;
-
     if (width == null || height == null) {
       const img = this.textureImage;
       const textureRect = this.attributes.textureRect;
       const sourceRect = this.attributes.sourceRect;
-
       if (textureRect) {
         if (width == null) w = textureRect[0] + textureRect[2];
         if (height == null) h = textureRect[1] + textureRect[3];
@@ -26884,64 +25122,52 @@ class Sprite extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
         if (height == null) h = img.height / ratio;
       }
     }
-
     return [w, h];
   }
-
   get textureImageReady() {
     return this[_textureTask] || Promise.resolve();
   }
+
   /* override */
-
-
   draw(meshes = []) {
     super.draw(meshes);
     const mesh = this.mesh;
-
     if (mesh) {
       Object(_utils_texture__WEBPACK_IMPORTED_MODULE_0__["drawTexture"])(this, mesh);
     }
-
     return meshes;
   }
+
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     super.onPropertyChange(key, newValue, oldValue);
-
     if (key === 'texture') {
-      this[_textureTask] = Object(_utils_texture__WEBPACK_IMPORTED_MODULE_0__["applyTexture"])(this, newValue, true); // this.setTexture(newValue);
+      this[_textureTask] = Object(_utils_texture__WEBPACK_IMPORTED_MODULE_0__["applyTexture"])(this, newValue, true);
+      // this.setTexture(newValue);
     }
-
     if (key === 'textureRect') {
       const {
         width,
         height
       } = this.attributes;
-
       if (width == null || height == null) {
         this.updateContours();
       }
     }
   }
-
 }
-
 _defineProperty(Sprite, "Attr", _attribute_sprite__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_3__["default"].registerNode(Sprite, 'sprite');
 
 /***/ }),
-/* 225 */
+/* 220 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Sprite; });
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(220);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(215);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
@@ -26956,62 +25182,52 @@ class Sprite extends _block__WEBPACK_IMPORTED_MODULE_0__["default"] {
       sourceRect: undefined
     });
   }
-
   get texture() {
     return this[getAttribute]('texture');
   }
-
   set texture(value) {
     this[setAttribute]('texture', value);
   }
-
   get textureRect() {
     return this[getAttribute]('textureRect');
   }
-
   set textureRect(value) {
     this[setAttribute]('textureRect', value);
   }
-
   get sourceRect() {
     return this[getAttribute]('sourceRect');
   }
-
   set sourceRect(value) {
     this[setAttribute]('sourceRect', value);
   }
-
   get textureRepeat() {
     return this[getAttribute]('textureRepeat');
   }
-
   set textureRepeat(value) {
     this[setAttribute]('textureRepeat', !!value);
   }
-
 }
 
 /***/ }),
-/* 226 */
+/* 221 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Path; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var pasition__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(227);
+/* harmony import */ var pasition__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(222);
 /* harmony import */ var pasition__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(pasition__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
-/* harmony import */ var _attribute_path__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(228);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(221);
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(218);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(213);
-/* harmony import */ var _utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(223);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(65);
+/* harmony import */ var _attribute_path__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(223);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(216);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(213);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(208);
+/* harmony import */ var _utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(218);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -27021,7 +25237,6 @@ function _defineProperty(obj, key, value) { if (key in obj) { Object.definePrope
 
 
 const _mesh = Symbol('mesh');
-
 class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
   constructor(attrs = {}) {
     if (typeof attrs === 'string') attrs = {
@@ -27033,49 +25248,38 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         const ep = (p - s) / (e - s);
         if (ep <= 0) return from;
         if (ep >= 1) return to;
-
         const shapes = pasition__WEBPACK_IMPORTED_MODULE_1___default.a._preprocessing(pasition__WEBPACK_IMPORTED_MODULE_1___default.a.path2shapes(from), pasition__WEBPACK_IMPORTED_MODULE_1___default.a.path2shapes(to));
-
         const shape = pasition__WEBPACK_IMPORTED_MODULE_1___default.a._lerp(...shapes, ep)[0];
-
         const path = shape.reduce((str, c) => {
           return `${str}${c.slice(2).join(' ')} `;
         }, `M${shape[0][0]} ${shape[0][1]}C`).trim();
         return path;
       }
-
     };
   }
+
   /* override */
-
-
   get isVisible() {
     return !!this.d;
   }
-
   get mesh() {
     if (this.attributes.display === 'none') return null;
     const path = this.path;
-
     if (path) {
       let mesh = this[_mesh];
-
       if (!mesh) {
         mesh = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Mesh2D"](this.path);
         mesh.path = path;
         const fillColor = this.attributes.fillColor;
         const fillRule = this.attributes.fillRule;
-
         if (fillColor) {
           Object(_utils_color__WEBPACK_IMPORTED_MODULE_4__["setFillColor"])(mesh, {
             color: fillColor,
             rule: fillRule
           });
         }
-
         const lineWidth = this.attributes.lineWidth;
         const strokeColor = this.attributes.strokeColor;
-
         if (strokeColor && lineWidth > 0) {
           const {
             lineCap,
@@ -27095,12 +25299,10 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
             lineDashOffset,
             roundSegments
           });
-        } // mesh.setOpacity(this.attributes.opacity);
-
-
+        }
+        // mesh.setOpacity(this.attributes.opacity);
         this[_mesh] = mesh;
         const clipPath = this.attributes.clipPath;
-
         if (clipPath) {
           this[_mesh].setClipPath(clipPath);
         }
@@ -27108,105 +25310,81 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         mesh.contours = path.contours;
         mesh.path = path;
       }
-
       const opacity = this.opacity;
-
       if (mesh.getOpacity() !== opacity) {
         mesh.setOpacity(opacity);
       }
-
       mesh.setTransform(...this.renderMatrix);
       return mesh;
     }
-
     return null;
   }
-
   get originalContentRect() {
     if (this.path) {
       const boundingBox = this.path.boundingBox;
       return [boundingBox[0][0], boundingBox[0][1], boundingBox[1][0] - boundingBox[0][0], boundingBox[1][1] - boundingBox[0][1]];
     }
-
     return [0, 0, 0, 0];
   }
-
   get originalClientRect() {
     if (this.mesh) {
       const boundingBox = this.mesh.boundingBox;
       return [boundingBox[0][0], boundingBox[0][1], boundingBox[1][0] - boundingBox[0][0], boundingBox[1][1] - boundingBox[0][1]];
     }
-
     return [0, 0, 0, 0];
   }
-
   get originalClientCenter() {
     if (this.mesh) {
       return this.mesh.boundingCenter;
     }
-
     return [0, 0];
   }
-
   set d(value) {
     this.attributes.d = value;
   }
-
   get d() {
     return this.attributes.d;
   }
+
   /* override */
-
-
   draw(meshes = []) {
     super.draw(meshes);
     const mesh = this.mesh;
-
     if (mesh) {
       Object(_utils_texture__WEBPACK_IMPORTED_MODULE_5__["drawTexture"])(this, mesh);
     }
-
     return meshes;
   }
-
   getBoundingClientRect() {
     let boundingBox = null;
     if (this.mesh) boundingBox = this.mesh.boundingBox;
     return Object(_utils_bounding_box__WEBPACK_IMPORTED_MODULE_7__["default"])(boundingBox, this.renderMatrix);
   }
-
   getPathLength() {
     if (this.mesh) {
       return this.mesh.getTotalLength();
     }
-
     return 0;
   }
-
   getPointAtLength(len) {
     if (this.mesh) {
       const point = this.mesh.getPointAtLength(len);
-
       if (point) {
         return [point.x, point.y];
       }
     }
-
     return [0, 0];
   }
+
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     super.onPropertyChange(key, newValue, oldValue);
-
     if (key === 'd' || key === 'normalize') {
       this.updateContours();
-    } // if(key === 'opacity') {
+    }
+    // if(key === 'opacity') {
     //   if(this[_mesh]) this[_mesh].setOpacity(this.opacity);
     // }
-
-
     if (this[_mesh] && (key === 'fillColor' || key === 'fillRule')) {
       const {
         fillColor,
@@ -27217,13 +25395,11 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         rule: fillRule
       });
     }
-
     if (this[_mesh] && (key === 'strokeColor' || key === 'lineWidth' || key === 'lineCap' || key === 'lineJoin' || key === 'lineDash' || key === 'lineDashOffset' || key === 'roundSegments')) {
       const {
         strokeColor,
         lineWidth
       } = this.attributes;
-
       if (strokeColor && lineWidth > 0) {
         const {
           lineCap,
@@ -27245,35 +25421,28 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_2__["default"] {
         });
       }
     }
-
     if (this[_mesh] && key === 'clipPath') {
       this[_mesh].setClipPath(newValue);
     }
-
     if (key === 'texture') {
       Object(_utils_texture__WEBPACK_IMPORTED_MODULE_5__["applyTexture"])(this, newValue);
     }
   }
+
   /* override */
-
-
   updateContours() {
     this.path = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Figure2D"]();
     this.path.addPath(this.attributes.d);
-
     if (this.attributes.normalize) {
       this.path.normalize(...this.path.boundingCenter);
     }
   }
-
 }
-
 _defineProperty(Path, "Attr", _attribute_path__WEBPACK_IMPORTED_MODULE_3__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_6__["default"].registerNode(Path, 'path');
 
 /***/ }),
-/* 227 */
+/* 222 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /**
@@ -28131,17 +26300,16 @@ return pasition;
 
 
 /***/ }),
-/* 228 */
+/* 223 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Path; });
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(71);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(221);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(72);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(66);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(216);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -28174,164 +26342,129 @@ class Path extends _node__WEBPACK_IMPORTED_MODULE_0__["default"] {
       clipPath: undefined
     });
   }
-
   get d() {
     return this[getAttribute]('d');
   }
-
   set d(value) {
     this[setAttribute]('d', value);
   }
-
   get normalize() {
     return this[getAttribute]('normalize');
   }
-
   set normalize(value) {
     this[setAttribute]('normalize', !!value);
   }
-
   get fillColor() {
     return this[getAttribute]('fillColor');
   }
-
   set fillColor(value) {
     this[setAttribute]('fillColor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_1__["parseColor"])(value));
   }
-
   get fillRule() {
     return this[getAttribute]('fillRule');
   }
-
   set fillRule(value) {
     if (value != null && value !== 'nonzero' && value !== 'evenodd') throw new TypeError('Invalid fill rule.');
     this[setAttribute]('fillRule', value);
   }
-
   get strokeColor() {
     return this[getAttribute]('strokeColor');
   }
-
   set strokeColor(value) {
     this[setAttribute]('strokeColor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_1__["parseColor"])(value));
   }
-
   get lineWidth() {
     return this[getAttribute]('lineWidth');
   }
-
   set lineWidth(value) {
     this[setAttribute]('lineWidth', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value));
   }
-
   get lineJoin() {
     return this[getAttribute]('lineJoin');
   }
-
   set lineJoin(value) {
     if (value != null && value !== 'miter' && value !== 'bevel' && value !== 'round') throw new TypeError('Invalid lineJoin type.');
     this[setAttribute]('lineJoin', value);
   }
-
   get lineCap() {
     return this[getAttribute]('lineCap');
   }
-
   set lineCap(value) {
     if (value != null && value !== 'butt' && value !== 'square' && value !== 'round') throw new TypeError('Invalid lineCap type.');
     this[setAttribute]('lineCap', value);
   }
-
   get lineDash() {
     return this[getAttribute]('lineDash');
   }
-
   set lineDash(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value];
     this[setAttribute]('lineDash', value ? value.map(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"]) : null);
   }
-
   get lineDashOffset() {
     return this[getAttribute]('lineDashOffset');
   }
-
   set lineDashOffset(value) {
     this[setAttribute]('lineDashOffset', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value));
   }
-
   get miterLimit() {
     return this[getAttribute]('miterLimit');
   }
-
   set miterLimit(value) {
     this[setAttribute]('miterLimit', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value));
   }
-
   get roundSegments() {
     return this[getAttribute]('roundSegments');
   }
-
   set roundSegments(value) {
     this[setAttribute]('roundSegments', value);
   }
-
   get texture() {
     return this[getAttribute]('texture');
   }
-
   set texture(value) {
     this[setAttribute]('texture', value);
   }
-
   get textureRect() {
     return this[getAttribute]('textureRect');
   }
-
   set textureRect(value) {
     this[setAttribute]('textureRect', value);
   }
-
   get sourceRect() {
     return this[getAttribute]('sourceRect');
   }
-
   set sourceRect(value) {
     this[setAttribute]('sourceRect', value);
   }
-
   get textureRepeat() {
     return this[getAttribute]('textureRepeat');
   }
-
   set textureRepeat(value) {
     this[setAttribute]('textureRepeat', !!value);
   }
-
   get clipPath() {
     return this[getAttribute]('clipPath');
   }
-
   set clipPath(value) {
     this[setAttribute]('clipPath', value);
   }
-
 }
 
 /***/ }),
-/* 229 */
+/* 224 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Rect; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_rect__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(230);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(221);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_rect__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(225);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -28344,31 +26477,26 @@ class Rect extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return width > 0 && height > 0 && super.isVisible;
   }
-
 }
-
 _defineProperty(Rect, "Attr", _attribute_rect__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Rect, 'rect');
 
 /***/ }),
-/* 230 */
+/* 225 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Rect; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(223);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const declareAlias = Symbol.for('spritejs_declareAlias');
-
 function getPath(attr) {
   const {
     width,
@@ -28376,7 +26504,6 @@ function getPath(attr) {
   } = attr;
   return `M${0} ${0}L${width} ${0}L${width} ${height}L${0} ${height}Z`;
 }
-
 class Rect extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -28384,72 +26511,61 @@ class Rect extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
       width: 0,
       height: 0
       /* size */
-
     });
     this[declareAlias]('size');
-  } // readonly
+  }
 
-
+  // readonly
   get d() {
     return this[getAttribute]('d');
   }
-
   set d(value) {} // eslint-disable-line no-empty-function
-
 
   get width() {
     return this[getAttribute]('width');
   }
-
   set width(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('width', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get height() {
     return this[getAttribute]('height');
   }
-
   set height(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('height', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get size() {
     return [this.width, this.height];
   }
-
   set size(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.width = value[0];
     this.height = value[1];
   }
-
 }
 
 /***/ }),
-/* 231 */
+/* 226 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Triangle; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_triangle__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(235);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(227);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_triangle__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(230);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -28460,27 +26576,24 @@ class Triangle extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return sides[0] > 0 && sides[1] > 0 && super.isVisible;
   }
-
 }
-
 _defineProperty(Triangle, "Attr", _attribute_triangle__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Triangle, 'triangle');
 
 /***/ }),
-/* 232 */
+/* 227 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Polyline; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_polyline__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(233);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(221);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_polyline__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(228);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -28492,25 +26605,21 @@ class Polyline extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return points.length > 0 && super.isVisible;
   }
-
 }
-
 _defineProperty(Polyline, "Attr", _attribute_polyline__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Polyline, 'polyline');
 
 /***/ }),
-/* 233 */
+/* 228 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Polyline; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
-/* harmony import */ var _utils_smooth_curve__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(234);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(223);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
+/* harmony import */ var _utils_smooth_curve__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(229);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -28518,7 +26627,6 @@ const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const declareAlias = Symbol.for('spritejs_declareAlias');
-
 function getPath(attr) {
   const {
     points,
@@ -28527,13 +26635,10 @@ function getPath(attr) {
     close
   } = attr;
   const p = [];
-
   for (let i = 0; i < points.length; i += 2) {
     p.push([points[i], points[i + 1]]);
   }
-
   let d = '';
-
   if (smooth) {
     // if(close) {
     //   p.push([...p[0]]);
@@ -28542,14 +26647,11 @@ function getPath(attr) {
   } else if (p.length) {
     d = `M${p.map(v => v.join(' ')).join('L')}`;
   }
-
   if (d && close) {
     d += 'Z';
   }
-
   return d;
 }
-
 class Polyline extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -28558,61 +26660,48 @@ class Polyline extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
       smooth: false,
       smoothRange: [0],
       closeType: 'none' // none | normal
-
       /* close */
-
     });
     this[declareAlias]('close');
-  } // readonly
+  }
 
-
+  // readonly
   get d() {
     return this[getAttribute]('d');
   }
-
   set d(value) {} // eslint-disable-line no-empty-function
-
 
   get close() {
     return this.closeType !== 'none';
   }
-
   set close(value) {
     value = value ? 'normal' : 'none';
     this.closeType = value;
   }
-
   get closeType() {
     return this[getAttribute]('closeType');
   }
-
   set closeType(value) {
     if (value != null && value !== 'none' && value !== 'normal') throw new TypeError('Invalid closeType type.');
-
     if (this[setAttribute]('closeType', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get smooth() {
     return this[getAttribute]('smooth');
   }
-
   set smooth(value) {
     if (this[setAttribute]('smooth', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get smoothRange() {
     return this[getAttribute]('smoothRange');
   }
-
   set smoothRange(value) {
     if (value && !Array.isArray(value)) value = [value];
-
     if (this[setAttribute]('smoothRange', value)) {
       if (this.smooth) {
         const d = getPath(this);
@@ -28620,43 +26709,35 @@ class Polyline extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
       }
     }
   }
-
   get points() {
     return this[getAttribute]('points');
   }
-
   set points(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value);
-
     if (Array.isArray(value)) {
       value = value.reduce((a, b) => {
         if (Array.isArray(b)) {
           return [...a, ...b.map(v => Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(v))];
         }
-
         return [...a, Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(b)];
       }, []);
     }
-
     if (this[setAttribute]('points', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
 }
 
 /***/ }),
-/* 234 */
+/* 229 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "makeSmoothCurveLine", function() { return makeSmoothCurveLine; });
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 /* istanbul ignore file */
-
 /**
  * 使用 贝塞尔曲线 模拟绘制平滑曲线
  * @param {*} points 绘制点
@@ -28673,12 +26754,10 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
     let y0;
     let x1;
     let y1;
-
     if (points[i].x === points[i + 1].x || points[i].y === points[i + 1].y) {
       a = 0;
       b = 0;
     }
-
     if (i < 1) {
       x0 = points[0].x + (points[1].x - points[0].x) * a;
       y0 = points[0].y + (points[1].y - points[0].y) * a;
@@ -28686,7 +26765,6 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
       x0 = points[i].x + (points[i + 1].x - points[i - 1].x) * a;
       y0 = points[i].y + (points[i + 1].y - points[i - 1].y) * a;
     }
-
     if (i > points.length - 3) {
       const last = points.length - 1;
       x1 = points[last].x - (points[last].x - points[last - 1].x) * b;
@@ -28695,7 +26773,6 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
       x1 = points[i + 1].x - (points[i + 2].x - points[i].x) * b;
       y1 = points[i + 1].y - (points[i + 2].y - points[i].y) * b;
     }
-
     return [{
       x: x0,
       y: y0
@@ -28704,7 +26781,6 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
       y: y1
     }];
   }
-
   points = points.map(([x, y]) => ({
     x,
     y
@@ -28718,7 +26794,6 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
       while (i > smoothRange[j]) {
         j++;
       }
-
       if (j % 2) {
         const [A, B] = getCtrlPoint(i - 1);
         d += `C${[A.x, A.y, B.x, B.y, point.x, point.y].join(' ')}`;
@@ -28731,22 +26806,20 @@ function makeSmoothCurveLine(points, smoothRange = [0]) {
 }
 
 /***/ }),
-/* 235 */
+/* 230 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Triangle; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(233);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
-
 function getPoints(attr) {
   const [a, b] = attr.sides;
   let angle = attr.angle % 360;
@@ -28754,7 +26827,6 @@ function getPoints(attr) {
   angle = Math.PI * angle / 180;
   return [0, 0, a, 0, b * Math.cos(angle), b * Math.sin(angle)];
 }
-
 class Triangle extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -28763,59 +26835,51 @@ class Triangle extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
       angle: 60,
       closeType: 'normal'
     });
-  } // readonly
+  }
 
-
+  // readonly
   get points() {
     return super.points;
   }
-
   set points(value) {} // eslint-disable-line no-empty-function
-
 
   get sides() {
     return this[getAttribute]('sides');
   }
-
   set sides(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value, value];
-
     if (this[setAttribute]('sides', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get angle() {
     return this[getAttribute]('angle');
   }
-
   set angle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('angle', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
 }
 
 /***/ }),
-/* 236 */
+/* 231 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Parallel; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_parallel__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(237);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(227);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_parallel__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(232);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -28827,31 +26891,26 @@ class Parallel extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return sides[0] > 0 && sides[1] > 0 && super.isVisible;
   }
-
 }
-
 _defineProperty(Parallel, "Attr", _attribute_parallel__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Parallel, 'parallel');
 
 /***/ }),
-/* 237 */
+/* 232 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Parallel; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(233);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // 平行四边形
 
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
-
 function getPoints(attr) {
   const [a, b] = attr.sides;
   let angle = attr.angle % 360;
@@ -28861,7 +26920,6 @@ function getPoints(attr) {
   const y1 = b * Math.sin(angle);
   return [0, 0, a, 0, x1 + a, y1, x1, y1];
 }
-
 class Parallel extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -28870,86 +26928,74 @@ class Parallel extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
       angle: 90,
       closeType: 'normal'
     });
-  } // readonly
+  }
 
-
+  // readonly
   get points() {
     return super.points;
   }
-
   set points(value) {} // eslint-disable-line no-empty-function
-
 
   get sides() {
     return this[getAttribute]('sides');
   }
-
   set sides(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (value != null && !Array.isArray(value)) value = [value, value];
-
     if (this[setAttribute]('sides', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get angle() {
     return this[getAttribute]('angle');
   }
-
   set angle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('angle', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
 }
 
 /***/ }),
-/* 238 */
+/* 233 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Regular; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_regular__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(239);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(227);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_regular__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(234);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 class Regular extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {}
-
 _defineProperty(Regular, "Attr", _attribute_regular__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Regular, 'regular');
 
 /***/ }),
-/* 239 */
+/* 234 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Regular; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(233);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // 正多边形
 
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
-
 function getPoints(attr) {
   const {
     edges,
@@ -28959,17 +27005,14 @@ function getPoints(attr) {
   const offset = Math.PI * offsetAngle / 180 - 0.5 * Math.PI;
   if (edges < 3 || radius <= 0) return [];
   const points = [];
-
   for (let i = 0; i < edges; i++) {
     const angle = i * 2 * Math.PI / edges + offset;
     const x = radius * Math.cos(angle);
     const y = radius * Math.sin(angle);
     points.push(x, y);
   }
-
   return points;
 }
-
 class Regular extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -28979,98 +27022,83 @@ class Regular extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
       offsetAngle: 0,
       closeType: 'normal'
     });
-  } // readonly
+  }
 
-
+  // readonly
   get points() {
     return super.points;
   }
-
   set points(value) {} // eslint-disable-line no-empty-function
-
 
   get edges() {
     return this[getAttribute]('edges');
   }
-
   set edges(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('edges', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get radius() {
     return this[getAttribute]('radius');
   }
-
   set radius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('radius', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get offsetAngle() {
     return this[getAttribute]('offsetAngle');
   }
-
   set offsetAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('offsetAngle', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
 }
 
 /***/ }),
-/* 240 */
+/* 235 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Star; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(232);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_star__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(241);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(227);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_star__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(236);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 class Star extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {}
-
 _defineProperty(Star, "Attr", _attribute_star__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Star, 'star');
 
 /***/ }),
-/* 241 */
+/* 236 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Star; });
-/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(233);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _polyline__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(228);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 // 多角星
 
 
 const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
-
 function getPoints(attr) {
   const {
     angles,
@@ -29081,7 +27109,6 @@ function getPoints(attr) {
   const offset = Math.PI * offsetAngle / 180 - 0.5 * Math.PI;
   if (angles < 3 || innerRadius <= 0 || outerRadius <= 0) return [];
   const points = [];
-
   for (let i = 0; i < angles * 2; i++) {
     const angle = i * Math.PI / angles + offset;
     const radius = i % 2 ? innerRadius : outerRadius;
@@ -29089,10 +27116,8 @@ function getPoints(attr) {
     const y = radius * Math.sin(angle);
     points.push(x, y);
   }
-
   return points;
 }
-
 class Star extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(subject) {
     super(subject);
@@ -29100,100 +27125,83 @@ class Star extends _polyline__WEBPACK_IMPORTED_MODULE_0__["default"] {
       angles: 5,
       innerRadius: 0,
       outerRadius: 0,
-
       /* radius */
       offsetAngle: 0,
       closeType: 'normal'
     });
-  } // readonly
+  }
 
-
+  // readonly
   get points() {
     return super.points;
   }
-
   set points(value) {} // eslint-disable-line no-empty-function
-
 
   get angles() {
     return this[getAttribute]('angles');
   }
-
   set angles(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('angles', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get innerRadius() {
     return this[getAttribute]('innerRadius');
   }
-
   set innerRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('innerRadius', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get outerRadius() {
     return this[getAttribute]('outerRadius');
   }
-
   set outerRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('outerRadius', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
   get radius() {
     return [this.innerRadius, this.outerRadius];
   }
-
   set radius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this.innerRadius = value[0];
     this.outerRadius = value[1];
   }
-
   get offsetAngle() {
     return this[getAttribute]('offsetAngle');
   }
-
   set offsetAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
-
     if (this[setAttribute]('offsetAngle', value)) {
       const points = getPoints(this);
       super.points = points;
     }
   }
-
 }
 
 /***/ }),
-/* 242 */
+/* 237 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Ellipse; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_ellipse__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(243);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(221);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_ellipse__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(238);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -29208,25 +27216,21 @@ class Ellipse extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return radiusX > 0 && radiusY > 0 && startAngle !== endAngle && super.isVisible;
   }
-
 }
-
 _defineProperty(Ellipse, "Attr", _attribute_ellipse__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Ellipse, 'ellipse');
 
 /***/ }),
-/* 243 */
+/* 238 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Ellipse; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(228);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(72);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(223);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -29234,7 +27238,6 @@ const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const declareAlias = Symbol.for('spritejs_declareAlias');
-
 function getPath(attr) {
   const {
     radiusX,
@@ -29246,213 +27249,177 @@ function getPath(attr) {
   } = attr;
   const anticlockwise = direction === 'anitclockwise';
   const f = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Figure2D"]();
-
   if (closeType === 'sector') {
     f.moveTo(0, 0);
   }
-
   f.ellipse(0, 0, radiusX, radiusY, 0, Math.PI * startAngle / 180, Math.PI * endAngle / 180, anticlockwise);
-
   if (closeType !== 'none') {
     f.closePath();
   }
-
   const path = f.path;
   const ret = path.reduce((a, b) => {
     return a + b.join(' ');
   }, '');
   return ret;
 }
-
 class Ellipse extends _path__WEBPACK_IMPORTED_MODULE_1__["default"] {
   constructor(subject) {
     super(subject);
     this[setDefault]({
       radiusX: 0,
       radiusY: 0,
-
       /* radius */
       startAngle: 0,
       endAngle: 360,
-
       /* angle */
       direction: 'clockwise',
       // clockwise | anticlockwise
       closeType: 'none' // none | sector | normal
-
     });
     this[declareAlias]('radius', 'angle');
-  } // readonly
+  }
 
-
+  // readonly
   get d() {
     return this[getAttribute]('d');
   }
-
   set d(value) {} // eslint-disable-line no-empty-function
-
 
   get radiusX() {
     return this[getAttribute]('radiusX');
   }
-
   set radiusX(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('radiusX', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get radiusY() {
     return this[getAttribute]('radiusY');
   }
-
   set radiusY(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('radiusY', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get radius() {
     return [this.radiusX, this.radiusY];
   }
-
   set radius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this.radiusX = value[0];
     this.radiusY = value[1];
   }
-
   get angle() {
     return [this.startAngle, this.endAngle];
   }
-
   set angle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.startAngle = value[0];
     this.endAngle = value[1];
   }
-
   get direction() {
     return this[getAttribute]('direction');
   }
-
   set direction(value) {
     if (value != null && value !== 'clockwise' && value !== 'anticlockwise') throw new TypeError('Invalid direction type.');
     this[setAttribute]('direction', value);
   }
-
   get startAngle() {
     return this[getAttribute]('startAngle');
   }
-
   set startAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('startAngle', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get endAngle() {
     return this[getAttribute]('endAngle');
   }
-
   set endAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('endAngle', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get closeType() {
     return this[getAttribute]('closeType');
   }
-
   set closeType(value) {
     if (value != null && value !== 'none' && value !== 'sector' && value !== 'normal') throw new TypeError('Invalid closeType type.');
-
     if (this[setAttribute]('closeType', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
 }
 
 /***/ }),
-/* 244 */
+/* 239 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Arc; });
-/* harmony import */ var _ellipse__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(242);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_arc__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(245);
+/* harmony import */ var _ellipse__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(237);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_arc__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(240);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 class Arc extends _ellipse__WEBPACK_IMPORTED_MODULE_0__["default"] {}
-
 _defineProperty(Arc, "Attr", _attribute_arc__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Arc, 'arc');
 
 /***/ }),
-/* 245 */
+/* 240 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Arc; });
-/* harmony import */ var _ellipse__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(243);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
+/* harmony import */ var _ellipse__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(238);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 class Arc extends _ellipse__WEBPACK_IMPORTED_MODULE_0__["default"] {
   get radius() {
     return super.radiusX;
   }
-
   set radius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value);
     super.radiusX = value;
     super.radiusY = value;
   }
-
 }
 
 /***/ }),
-/* 246 */
+/* 241 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Ring; });
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(226);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
-/* harmony import */ var _attribute_ring__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(247);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(221);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var _attribute_ring__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(242);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
@@ -29467,25 +27434,21 @@ class Ring extends _path__WEBPACK_IMPORTED_MODULE_0__["default"] {
     } = this.attributes;
     return (innerRadius > 0 || outerRadius > 0) && startAngle !== endAngle && super.isVisible;
   }
-
 }
-
 _defineProperty(Ring, "Attr", _attribute_ring__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_1__["default"].registerNode(Ring, 'ring');
 
 /***/ }),
-/* 247 */
+/* 242 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Ring; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(228);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(72);
+/* harmony import */ var _path__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(223);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -29493,7 +27456,6 @@ const setDefault = Symbol.for('spritejs_setAttributeDefault');
 const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const declareAlias = Symbol.for('spritejs_declareAlias');
-
 function getPath(attr) {
   let {
     innerRadius,
@@ -29504,31 +27466,23 @@ function getPath(attr) {
   const f = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Figure2D"]();
   startAngle = Math.PI * startAngle / 180;
   endAngle = Math.PI * endAngle / 180;
-
   if (innerRadius > outerRadius) {
     [innerRadius, outerRadius] = [outerRadius, innerRadius];
   }
-
   if (innerRadius <= 0) {
     f.moveTo(0, 0);
   }
-
   f.arc(0, 0, outerRadius, startAngle, endAngle, false);
-
   if (innerRadius > 0) {
     const PI2 = Math.PI * 2;
-
     if (endAngle < startAngle) {
       endAngle = startAngle + PI2 + (endAngle - startAngle) % PI2;
     }
-
     if (endAngle - startAngle >= PI2) {
       endAngle = startAngle + PI2 - 1e-6;
     }
-
     f.arc(0, 0, innerRadius, endAngle, startAngle, true);
   }
-
   f.closePath();
   const path = f.path;
   const ret = path.reduce((a, b) => {
@@ -29536,139 +27490,112 @@ function getPath(attr) {
   }, '');
   return ret;
 }
-
 class Ring extends _path__WEBPACK_IMPORTED_MODULE_1__["default"] {
   constructor(subject) {
     super(subject);
     this[setDefault]({
       innerRadius: 0,
       outerRadius: 0,
-
       /* radius */
       startAngle: 0,
       endAngle: 360
       /* angle */
-
     });
     this[declareAlias]('radius', 'angle');
-  } // readonly
+  }
 
-
+  // readonly
   get d() {
     return this[getAttribute]('d');
   }
-
   set d(value) {} // eslint-disable-line no-empty-function
-
 
   get innerRadius() {
     return this[getAttribute]('innerRadius');
   }
-
   set innerRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('innerRadius', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get outerRadius() {
     return this[getAttribute]('outerRadius');
   }
-
   set outerRadius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('outerRadius', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get radius() {
     return [this.innerRadius, this.outerRadius];
   }
-
   set radius(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value, true);
     if (!Array.isArray(value)) value = [value, value];
     this.innerRadius = value[0];
     this.outerRadius = value[1];
   }
-
   get startAngle() {
     return this[getAttribute]('startAngle');
   }
-
   set startAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('startAngle', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get endAngle() {
     return this[getAttribute]('endAngle');
   }
-
   set endAngle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toNumber"])(value);
-
     if (this[setAttribute]('endAngle', value)) {
       const d = getPath(this);
       this[setAttribute]('d', d);
     }
   }
-
   get angle() {
     return [this.startAngle, this.endAngle];
   }
-
   set angle(value) {
     value = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_2__["toArray"])(value);
     if (!Array.isArray(value)) value = [value, value];
     this.startAngle = value[0];
     this.endAngle = value[1];
   }
-
 }
 
 /***/ }),
-/* 248 */
+/* 243 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Label; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(218);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(219);
-/* harmony import */ var _attribute_label__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(249);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(213);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(214);
+/* harmony import */ var _attribute_label__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(244);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(208);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
 
 const _textImage = Symbol('textImage');
-
 const _textImageTask = Symbol('textImageTask');
-
 const _textureContext = Symbol('textureContext');
-
 const _updateTextureRect = Symbol('updateTextureRect');
-
 const _textCanvas = Symbol('textCanvas');
-
 class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
   constructor(attrs = {}) {
     if (typeof attrs === 'string') attrs = {
@@ -29676,64 +27603,50 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
     };
     super(attrs);
   }
+
   /* override */
-
-
   get contentSize() {
     let [w, h] = super.contentSize;
     const {
       width,
       height
     } = this.attributes;
-
     if (width == null || height == null) {
       const img = this[_textImage];
-
       if (img) {
         if (width == null) w = img.rect[2];
         if (height == null) h = img.rect[3];
       }
     }
-
     return [w, h];
   }
-
   get text() {
     return this.attributes.text;
   }
-
   set text(value) {
     this.attributes.text = value;
   }
-
   get textContent() {
     return this.attributes.text;
   }
-
   set textContent(value) {
     this.attributes.text = value;
   }
-
   get textImage() {
     return this[_textImage] || {};
   }
-
   get textImageReady() {
     return this[_textImageTask] || Promise.resolve();
   }
+
   /* override */
-
-
   draw(meshes) {
     super.draw(meshes);
     const mesh = this.mesh;
-
     if (mesh) {
       const textImage = this[_textImage];
-
       if (textImage) {
         let texture = mesh.texture;
-
         if (!texture || this[_textureContext] && this[_textureContext] !== this.renderer || textImage.needsUpdate) {
           textImage.needsUpdate = false;
           Object(_utils_texture__WEBPACK_IMPORTED_MODULE_1__["deleteTexture"])(textImage.image, this.renderer);
@@ -29742,30 +27655,25 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
         } else {
           texture = mesh.uniforms.u_texSampler;
         }
-
         if (this[_updateTextureRect]) {
           const [width, height] = textImage.rect.slice(2);
           const [w, h] = this.contentSize;
           const textAlign = this.attributes.textAlign;
           const verticalAlign = this.attributes.verticalAlign;
           let x = 0;
-
           if (textAlign === 'center') {
             x = (w - width) / 2;
           } else if (textAlign === 'right' || textAlign === 'end') {
             x = w - width;
           }
-
           const fontHeight = this.attributes.fontSize;
           const lineHeight = this.attributes.lineHeight;
           let y = 0; // middle
-
           if (verticalAlign === 'top') {
             y = (fontHeight - lineHeight) / 2;
           } else if (verticalAlign === 'bottom') {
             y = (lineHeight - fontHeight) / 2;
           }
-
           const {
             paddingLeft,
             paddingTop
@@ -29789,12 +27697,10 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
         }
       }
     }
-
     return meshes;
   }
+
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     if (key === 'text' || key === 'fontSize' || key === 'fontFamily' || key === 'fontStyle' || key === 'fontVariant' || key === 'fontWeight' || key === 'fontStretch' || key === 'lineHeight' || key === 'strokeColor' || key === 'fillColor' || key === 'strokeWidth') {
       this.updateText();
@@ -29802,18 +27708,15 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
       if (key === 'textAlign' || key === 'verticalAlign') {
         this[_updateTextureRect] = true;
       }
-
       super.onPropertyChange(key, newValue, oldValue);
     }
   }
+
   /* override */
-
-
   updateContours() {
     super.updateContours();
     this[_updateTextureRect] = true;
   }
-
   updateText() {
     if (!this[_textImageTask]) {
       this[_textImageTask] = Promise.resolve().then(() => {
@@ -29843,26 +27746,22 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_2__["default"] {
       });
     }
   }
-
 }
-
 _defineProperty(Label, "Attr", _attribute_label__WEBPACK_IMPORTED_MODULE_3__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_4__["default"].registerNode(Label, 'label');
 
 /***/ }),
-/* 249 */
+/* 244 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Label; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(221);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(220);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(67);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(216);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(215);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 
 
@@ -29883,7 +27782,6 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_3__["default"] {
       fontWeight: 'normal',
       fontStretch: 'normal',
       lineHeight: '',
-
       /* font */
       textAlign: 'left',
       strokeColor: undefined,
@@ -29893,111 +27791,84 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_3__["default"] {
     });
     this[declareAlias]('font');
   }
-
   get text() {
     return this[getAttribute]('text') || ' ';
   }
-
   set text(value) {
     this[setAttribute]('text', value);
   }
-
   get fontSize() {
     return this[getAttribute]('fontSize');
   }
-
   set fontSize(value) {
     this[setAttribute]('fontSize', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get fontFamily() {
     return this[getAttribute]('fontFamily');
   }
-
   set fontFamily(value) {
     this[setAttribute]('fontFamily', value);
   }
-
   get fontStyle() {
     return this[getAttribute]('fontStyle');
   }
-
   set fontStyle(value) {
     this[setAttribute]('fontStyle', value);
   }
-
   get fontVariant() {
     return this[getAttribute]('fontVariant');
   }
-
   set fontVariant(value) {
     this[setAttribute]('fontVariant', value);
   }
-
   get fontWeight() {
     return this[getAttribute]('fontWeight');
   }
-
   set fontWeight(value) {
     this[setAttribute]('fontWeight', value);
   }
-
   get fontStretch() {
     return this[getAttribute]('fontStretch');
   }
-
   set fontStretch(value) {
     this[setAttribute]('fontStretch', value);
   }
-
   get lineHeight() {
     return this[getAttribute]('lineHeight') || this.fontSize;
   }
-
   set lineHeight(value) {
     this[setAttribute]('lineHeight', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get textAlign() {
     return this[getAttribute]('textAlign');
   }
-
   set textAlign(value) {
     this[setAttribute]('textAlign', value);
   }
-
   get strokeColor() {
     return this[getAttribute]('strokeColor');
   }
-
   set strokeColor(value) {
     this[setAttribute]('strokeColor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_2__["parseColor"])(value));
   }
-
   get strokeWidth() {
     return this[getAttribute]('strokeWidth');
   }
-
   set strokeWidth(value) {
     this[setAttribute]('strokeWidth', Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(value));
   }
-
   get verticalAlign() {
     return this[getAttribute]('verticalAlign');
   }
-
   set verticalAlign(value) {
     this[setAttribute]('verticalAlign', value);
   }
-
   get fillColor() {
     return this[getAttribute]('fillColor');
   }
-
   set fillColor(value) {
     this[setAttribute]('fillColor', Object(_utils_color__WEBPACK_IMPORTED_MODULE_2__["parseColor"])(value));
   }
-
   get font() {
     const {
       fontStyle,
@@ -30010,7 +27881,6 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_3__["default"] {
     } = this;
     return `${fontStyle} ${fontVariant} ${fontWeight} ${fontStretch} ${fontSize}px/${lineHeight}px ${fontFamily}`;
   }
-
   set font(value) {
     if (value == null) {
       this.fontStyle = null;
@@ -30027,47 +27897,39 @@ class Label extends _block__WEBPACK_IMPORTED_MODULE_3__["default"] {
       this.fontWeight = fontInfo.weight;
       this.fontStretch = fontInfo.stretch;
       this.fontSize = Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_1__["toNumber"])(`${fontInfo.size}${fontInfo.unit}`);
-
       if (fontInfo.lineHeight) {
         this.lineHeight = fontInfo.pxLineHeight;
       }
-
       this.fontFamily = fontInfo.family;
     }
   }
-
 }
 
 /***/ }),
-/* 250 */
+/* 245 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Group; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(219);
-/* harmony import */ var _attribute_group__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(251);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(213);
-/* harmony import */ var _selector__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(252);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(214);
+/* harmony import */ var _attribute_group__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(246);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(208);
+/* harmony import */ var _selector__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(247);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
 
 const _zOrder = Symbol('zOrder');
-
 const _ordered = Symbol('ordered');
-
 const _children = Symbol('children');
-
 const _sealed = Symbol('sealed');
-
 class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
   constructor(attrs = {}) {
     super(attrs);
@@ -30075,40 +27937,30 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
     this[_ordered] = null;
     this[_zOrder] = 0;
   }
-
   get childNodes() {
     return this[_children];
   }
-
   get children() {
     return this[_children];
   }
-
   get orderedChildren() {
     if (!this[_ordered]) {
       this[_ordered] = [...this[_children]];
-
       this[_ordered].sort((a, b) => {
         return a.zIndex - b.zIndex || a.zOrder - b.zOrder;
       });
     }
-
     return this[_ordered];
   }
-
   append(...els) {
     return els.map(el => {
       return this.appendChild(el);
     });
   }
-
   appendChild(el) {
     el.remove();
-
     this[_children].push(el);
-
     el.connect(this, this[_zOrder]++);
-
     if (this[_ordered]) {
       if (this[_ordered].length && el.zIndex < this[_ordered][this[_ordered].length - 1].zIndex) {
         this.reorder();
@@ -30116,90 +27968,70 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
         this[_ordered].push(el);
       }
     }
-
     return el;
   }
+
   /* override */
   // get isVisible() {
   //   return this.attributes.opacity > 0 && this[_children].length > 0;
   // }
 
   /* override */
-
-
   cloneNode(deep = false) {
     const node = super.cloneNode();
-
     if (deep) {
       this[_children].forEach(child => {
         const childNode = child.cloneNode(deep);
         node.appendChild(childNode);
       });
     }
-
     return node;
   }
+
   /* override */
-
-
   dispatchPointerEvent(event) {
     const children = this.orderedChildren;
-
     for (let i = children.length - 1; i >= 0; i--) {
       const child = children[i];
       if (child.dispatchPointerEvent(event)) return true;
     }
-
     return super.dispatchPointerEvent(event);
   }
+
   /* override */
-
-
   draw(meshes = []) {
     this.__cacheRenderMatrix = this.renderMatrix;
     super.draw(meshes);
-
     if (!this[_sealed] && this.attributes.display !== 'none') {
       const children = this.orderedChildren;
-
       for (let i = 0; i < children.length; i++) {
         const child = children[i];
         child.draw(meshes);
       }
     }
-
     this.__cacheRenderMatrix = null;
     return meshes;
   }
-
   getElementById(id) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelector"])(`#${id}`, this);
   }
-
   getElementsByClassName(className) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelectorAll"])(`.${className}`, this);
   }
-
   getElementsByName(name) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelectorAll"])(`[name="${name}"]`, this);
   }
-
   getElementsByTagName(tagName) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelectorAll"])(tagName, this);
   }
-
   insertBefore(el, ref) {
     if (ref == null) return this.appendChild(el);
     el.remove();
-
     const refIdx = this[_children].indexOf(ref);
-
     if (refIdx < 0) {
       throw new Error('Invalid reference node.');
     }
-
     const zOrder = ref.zOrder;
-
     for (let i = refIdx; i < this[_children].length; i++) {
       const order = this[_children][i].zOrder;
       const child = this[_children][i];
@@ -30210,133 +28042,99 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
         configurable: true
       });
     }
-
     this[_children].splice(refIdx, 0, el);
-
     el.connect(this, zOrder);
-
     if (this[_ordered]) {
       if (el.zIndex !== ref.zIndex) {
         this.reorder();
       } else {
         const idx = this[_ordered].indexOf(ref);
-
         this[_ordered].splice(idx, 0, el);
       }
     }
-
     return el;
   }
-
   querySelector(selector) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelector"])(selector, this);
   }
-
   querySelectorAll(selector) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_4__["querySelectorAll"])(selector, this);
   }
-
   replaceChild(el, ref) {
     el.remove();
-
     const refIdx = this[_children].indexOf(ref);
-
     if (refIdx < 0) {
       throw new Error('Invalid reference node.');
     }
-
     this[_children][refIdx] = el;
     el.connect(this, ref.zOrder);
-
     if (this[_ordered]) {
       if (el.zIndex !== ref.zIndex) {
         this.reorder();
       } else {
         const idx = this[_ordered].indexOf(ref);
-
         this[_ordered][idx] = el;
       }
     }
-
     ref.disconnect(this);
     return el;
   }
-
   removeAllChildren() {
     const children = this[_children];
-
     for (let i = children.length - 1; i >= 0; i--) {
       children[i].remove();
     }
   }
-
   removeChild(el) {
     const idx = this[_children].indexOf(el);
-
     if (idx >= 0) {
       this[_children].splice(idx, 1);
-
       if (this[_ordered]) {
         const _idx = this[_ordered].indexOf(el);
-
         this[_ordered].splice(_idx, 1);
       }
-
       el.disconnect(this);
       return el;
     }
-
     return null;
   }
-
   reorder() {
     this[_ordered] = null;
   }
-
   seal() {
     function transform(path, m) {
       const ret = [];
-
       for (let i = 0; i < path.length; i++) {
         const cmd = [...path[i]];
-
         for (let j = 1; j < cmd.length; j += 2) {
           const x = cmd[j];
           const y = cmd[j + 1];
           cmd[j] = x * m[0] + y * m[2] + m[4];
           cmd[j + 1] = x * m[1] + y * m[3] + m[5];
         }
-
         ret.push(cmd);
       }
-
       return ret;
     }
-
     const children = this.orderedChildren;
     const clientBox = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Figure2D"]();
     const localMatrix = this.localMatrix;
-
     for (let i = 0; i < children.length; i++) {
       let child = children[i];
-
       if (child instanceof Group) {
         child = child.seal();
       }
-
       if (child.clientBox) {
         let path = child.clientBox.contours.path;
         path = transform(path, child.localMatrix);
         clientBox.addPath(path);
       }
-
       if (child.path) {
         let path = child.path.contours.path;
         path = transform(path, child.localMatrix);
         clientBox.addPath(path);
       }
     }
-
     this[_sealed] = true;
     this.clientBox = clientBox;
     return {
@@ -30344,9 +28142,8 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
       localMatrix
     };
   }
+
   /* override */
-
-
   setResolution({
     width,
     height
@@ -30355,7 +28152,6 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
       width,
       height
     });
-
     this[_children].forEach(child => {
       child.setResolution({
         width,
@@ -30363,32 +28159,30 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_1__["default"] {
       });
     });
   }
+
   /* override */
-
-
   updateContours() {
     if (!this[_sealed]) super.updateContours();
   }
-
 }
-
 _defineProperty(Group, "Attr", _attribute_group__WEBPACK_IMPORTED_MODULE_2__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_3__["default"].registerNode(Group, 'group');
 
 /***/ }),
-/* 251 */
+/* 246 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Group; });
-/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(220);
+/* harmony import */ var _block__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(215);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
- // const setDefault = Symbol.for('spritejs_setAttributeDefault');
 
-class Group extends _block__WEBPACK_IMPORTED_MODULE_0__["default"] {// constructor(subject) {
+// const setDefault = Symbol.for('spritejs_setAttributeDefault');
+
+class Group extends _block__WEBPACK_IMPORTED_MODULE_0__["default"] {
+  // constructor(subject) {
   //   super(subject);
   //   this[setDefault]({
   //     pointerEvents: 'all',
@@ -30397,7 +28191,7 @@ class Group extends _block__WEBPACK_IMPORTED_MODULE_0__["default"] {// construct
 }
 
 /***/ }),
-/* 252 */
+/* 247 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -30406,135 +28200,111 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "querySelector", function() { return querySelector; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isMatched", function() { return isMatched; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "compile", function() { return compile; });
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(221);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(213);
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(216);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(208);
+/* harmony import */ var css_select__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(248);
+/* harmony import */ var css_select__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(css_select__WEBPACK_IMPORTED_MODULE_2__);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 /* istanbul ignore file */
 
 
 
-const CSSselect = __webpack_require__(253);
-
 function isTag(elem) {
   return elem.nodeType === 1 || _document__WEBPACK_IMPORTED_MODULE_1__["default"].isSpriteNode(elem.nodeName);
 }
-
 function getChildren(elem) {
   return Array.from(elem.childNodes || []);
 }
-
 function getParent(elem) {
   if (_document__WEBPACK_IMPORTED_MODULE_1__["default"].isSpriteNode(elem.nodeName)) {
     return elem.parent || elem.canvas || elem.container;
   }
-
   return elem.parentElement;
 }
-
 function removeSubsets(nodes) {
   let idx = nodes.length,
-      node,
-      ancestor,
-      replace; // Check if each node (or one of its ancestors) is already contained in the
+    node,
+    ancestor,
+    replace;
+
+  // Check if each node (or one of its ancestors) is already contained in the
   // array.
-
   while (--idx > -1) {
-    node = ancestor = nodes[idx]; // Temporarily remove the node under consideration
+    node = ancestor = nodes[idx];
 
+    // Temporarily remove the node under consideration
     nodes[idx] = null;
     replace = true;
-
     while (ancestor) {
       if (nodes.indexOf(ancestor) > -1) {
         replace = false;
         nodes.splice(idx, 1);
         break;
       }
-
       ancestor = getParent(ancestor);
-    } // If the node has been found to be unique, re-insert it.
+    }
 
-
+    // If the node has been found to be unique, re-insert it.
     if (replace) {
       nodes[idx] = node;
     }
   }
-
   return nodes;
 }
-
 const adapter = {
   isTag,
-
   existsOne(test, elems) {
     return elems.some(elem => {
       return isTag(elem) ? test(elem) || adapter.existsOne(test, getChildren(elem)) : false;
     });
   },
-
   getSiblings(elem) {
     const parent = getParent(elem);
     return parent && getChildren(parent);
   },
-
   getChildren,
   getParent,
-
   getAttributeValue(elem, name) {
     if (elem.nodeType === 1 && name === 'class' || name === 'id') {
       return elem[name];
     }
-
     if (this.hasAttrib(elem, name)) {
       let val = elem.attributes[name];
-
       if (Array.isArray(val)) {
         val = `[${val.join()}]`;
       }
-
       return String(val);
     }
   },
-
   hasAttrib(elem, name) {
     return elem.attributes[name] != null;
   },
-
   removeSubsets,
-
   getName(elem) {
     return elem.tagName ? elem.tagName.toLowerCase() : null;
   },
-
   findOne: function findOne(test, arr) {
     let elem = null;
-
     for (let i = 0, l = arr.length; i < l && !elem; i++) {
       if (test(arr[i])) {
         elem = arr[i];
       } else {
         const childs = getChildren(arr[i]);
-
         if (childs && childs.length > 0) {
           elem = findOne(test, childs);
         }
       }
     }
-
     return elem;
   },
   findAll: function findAll(test, elems) {
     let result = [];
-
     for (let i = 0, j = elems.length; i < j; i++) {
       if (!isTag(elems[i])) continue; // eslint-disable-line
-
       if (test(elems[i])) result.push(elems[i]);
       const childs = getChildren(elems[i]);
       if (childs) result = result.concat(findAll(test, childs));
     }
-
     return result;
   },
   getText: function getText(elem) {
@@ -30545,11 +28315,9 @@ const adapter = {
     return '';
   }
 };
-
 function resolveQuery(query) {
   if (typeof query !== 'string') return query;
   let matches = query.match(/\[(bgcolor|fillColor|strokeColor|color)\s*=\s*['"]?\w+['"]?\]/g);
-
   if (matches) {
     matches = matches.map(matched => {
       const kv = matched.slice(1, -1).split('=');
@@ -30560,9 +28328,7 @@ function resolveQuery(query) {
       query = query.replace(r, p);
     });
   }
-
   matches = query.match(/\[\w+\s*=\s*['"]\[.+?\]['"]\]/g);
-
   if (matches) {
     matches = matches.map(matched => {
       const kv = matched.slice(1, -1).split('=');
@@ -30573,33 +28339,31 @@ function resolveQuery(query) {
       query = query.replace(r, p);
     });
   }
-
   return query;
 }
-
 function querySelectorAll(query, elems) {
-  return CSSselect.selectAll(resolveQuery(query), elems, {
+  return css_select__WEBPACK_IMPORTED_MODULE_2___default.a.selectAll(resolveQuery(query), elems, {
     adapter
   });
 }
 function querySelector(query, elems) {
-  return CSSselect.selectOne(resolveQuery(query), elems, {
+  return css_select__WEBPACK_IMPORTED_MODULE_2___default.a.selectOne(resolveQuery(query), elems, {
     adapter
   });
 }
 function isMatched(elem, query) {
-  return CSSselect.is(elem, resolveQuery(query), {
+  return css_select__WEBPACK_IMPORTED_MODULE_2___default.a.is(elem, resolveQuery(query), {
     adapter
   });
 }
 function compile(query) {
-  return CSSselect.compile(resolveQuery(query), {
+  return css_select__WEBPACK_IMPORTED_MODULE_2___default.a.compile(resolveQuery(query), {
     adapter
   });
 }
 
 /***/ }),
-/* 253 */
+/* 248 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30607,9 +28371,9 @@ function compile(query) {
 
 module.exports = CSSselect;
 
-var DomUtils = __webpack_require__(254);
-var falseFunc = __webpack_require__(273).falseFunc;
-var compileRaw = __webpack_require__(274);
+var DomUtils = __webpack_require__(249);
+var falseFunc = __webpack_require__(268).falseFunc;
+var compileRaw = __webpack_require__(269);
 
 function wrapCompile(func) {
     return function addAdapter(selector, options, context) {
@@ -30700,18 +28464,18 @@ CSSselect._compileToken = compileRaw.compileToken;
 
 
 /***/ }),
-/* 254 */
+/* 249 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var DomUtils = module.exports;
 
 [
-	__webpack_require__(255),
-	__webpack_require__(268),
-	__webpack_require__(269),
-	__webpack_require__(270),
-	__webpack_require__(271),
-	__webpack_require__(272)
+	__webpack_require__(250),
+	__webpack_require__(263),
+	__webpack_require__(264),
+	__webpack_require__(265),
+	__webpack_require__(266),
+	__webpack_require__(267)
 ].forEach(function(ext){
 	Object.keys(ext).forEach(function(key){
 		DomUtils[key] = ext[key].bind(DomUtils);
@@ -30720,11 +28484,11 @@ var DomUtils = module.exports;
 
 
 /***/ }),
-/* 255 */
+/* 250 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ElementType = __webpack_require__(256),
-    getOuterHTML = __webpack_require__(257),
+var ElementType = __webpack_require__(251),
+    getOuterHTML = __webpack_require__(252),
     isTag = ElementType.isTag;
 
 module.exports = {
@@ -30749,7 +28513,7 @@ function getText(elem){
 
 
 /***/ }),
-/* 256 */
+/* 251 */
 /***/ (function(module, exports) {
 
 //Types of elements found in the DOM
@@ -30770,20 +28534,20 @@ module.exports = {
 
 
 /***/ }),
-/* 257 */
+/* 252 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /*
   Module dependencies
 */
-var ElementType = __webpack_require__(258);
-var entities = __webpack_require__(259);
+var ElementType = __webpack_require__(253);
+var entities = __webpack_require__(254);
 
 /* mixed-case SVG and MathML tags & attributes
    recognized by the HTML parser, see
    https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inforeign
 */
-var foreignNames = __webpack_require__(267);
+var foreignNames = __webpack_require__(262);
 foreignNames.elementNames.__proto__ = null; /* use as a simple dictionary */
 foreignNames.attributeNames.__proto__ = null;
 
@@ -30959,49 +28723,91 @@ function renderComment(elem) {
 
 
 /***/ }),
-/* 258 */
-/***/ (function(module, exports, __webpack_require__) {
+/* 253 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-
-Object.defineProperty(exports, "__esModule", { value: true });
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ElementType", function() { return ElementType; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isTag", function() { return isTag; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Root", function() { return Root; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Text", function() { return Text; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Directive", function() { return Directive; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Comment", function() { return Comment; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Script", function() { return Script; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Style", function() { return Style; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Tag", function() { return Tag; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CDATA", function() { return CDATA; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Doctype", function() { return Doctype; });
+/** Types of elements found in htmlparser2's DOM */
+var ElementType;
+(function (ElementType) {
+    /** Type for the root element of a document */
+    ElementType["Root"] = "root";
+    /** Type for Text */
+    ElementType["Text"] = "text";
+    /** Type for <? ... ?> */
+    ElementType["Directive"] = "directive";
+    /** Type for <!-- ... --> */
+    ElementType["Comment"] = "comment";
+    /** Type for <script> tags */
+    ElementType["Script"] = "script";
+    /** Type for <style> tags */
+    ElementType["Style"] = "style";
+    /** Type for Any tag */
+    ElementType["Tag"] = "tag";
+    /** Type for <![CDATA[ ... ]]> */
+    ElementType["CDATA"] = "cdata";
+    /** Type for <!doctype ...> */
+    ElementType["Doctype"] = "doctype";
+})(ElementType || (ElementType = {}));
 /**
  * Tests whether an element is a tag or not.
  *
  * @param elem Element to test
  */
 function isTag(elem) {
-    return (elem.type === "tag" /* Tag */ ||
-        elem.type === "script" /* Script */ ||
-        elem.type === "style" /* Style */);
+    return (elem.type === ElementType.Tag ||
+        elem.type === ElementType.Script ||
+        elem.type === ElementType.Style);
 }
-exports.isTag = isTag;
 // Exports for backwards compatibility
-exports.Text = "text" /* Text */; //Text
-exports.Directive = "directive" /* Directive */; //<? ... ?>
-exports.Comment = "comment" /* Comment */; //<!-- ... -->
-exports.Script = "script" /* Script */; //<script> tags
-exports.Style = "style" /* Style */; //<style> tags
-exports.Tag = "tag" /* Tag */; //Any tag
-exports.CDATA = "cdata" /* CDATA */; //<![CDATA[ ... ]]>
-exports.Doctype = "doctype" /* Doctype */;
+/** Type for the root element of a document */
+const Root = ElementType.Root;
+/** Type for Text */
+const Text = ElementType.Text;
+/** Type for <? ... ?> */
+const Directive = ElementType.Directive;
+/** Type for <!-- ... --> */
+const Comment = ElementType.Comment;
+/** Type for <script> tags */
+const Script = ElementType.Script;
+/** Type for <style> tags */
+const Style = ElementType.Style;
+/** Type for Any tag */
+const Tag = ElementType.Tag;
+/** Type for <![CDATA[ ... ]]> */
+const CDATA = ElementType.CDATA;
+/** Type for <!doctype ...> */
+const Doctype = ElementType.Doctype;
 
 
 /***/ }),
-/* 259 */
+/* 254 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.encode = exports.decodeStrict = exports.decode = void 0;
-var decode_1 = __webpack_require__(260);
-var encode_1 = __webpack_require__(266);
+exports.decodeXMLStrict = exports.decodeHTML5Strict = exports.decodeHTML4Strict = exports.decodeHTML5 = exports.decodeHTML4 = exports.decodeHTMLStrict = exports.decodeHTML = exports.decodeXML = exports.encodeHTML5 = exports.encodeHTML4 = exports.escapeUTF8 = exports.escape = exports.encodeNonAsciiHTML = exports.encodeHTML = exports.encodeXML = exports.encode = exports.decodeStrict = exports.decode = void 0;
+var decode_1 = __webpack_require__(255);
+var encode_1 = __webpack_require__(261);
 /**
  * Decodes a string with entities.
  *
  * @param data String to decode.
  * @param level Optional level to decode at. 0 = XML, 1 = HTML. Default is 0.
+ * @deprecated Use `decodeXML` or `decodeHTML` directly.
  */
 function decode(data, level) {
     return (!level || level <= 0 ? decode_1.decodeXML : decode_1.decodeHTML)(data);
@@ -31012,6 +28818,7 @@ exports.decode = decode;
  *
  * @param data String to decode.
  * @param level Optional level to decode at. 0 = XML, 1 = HTML. Default is 0.
+ * @deprecated Use `decodeHTMLStrict` or `decodeXML` directly.
  */
 function decodeStrict(data, level) {
     return (!level || level <= 0 ? decode_1.decodeXML : decode_1.decodeHTMLStrict)(data);
@@ -31022,23 +28829,26 @@ exports.decodeStrict = decodeStrict;
  *
  * @param data String to encode.
  * @param level Optional level to encode at. 0 = XML, 1 = HTML. Default is 0.
+ * @deprecated Use `encodeHTML`, `encodeXML` or `encodeNonAsciiHTML` directly.
  */
 function encode(data, level) {
     return (!level || level <= 0 ? encode_1.encodeXML : encode_1.encodeHTML)(data);
 }
 exports.encode = encode;
-var encode_2 = __webpack_require__(266);
+var encode_2 = __webpack_require__(261);
 Object.defineProperty(exports, "encodeXML", { enumerable: true, get: function () { return encode_2.encodeXML; } });
 Object.defineProperty(exports, "encodeHTML", { enumerable: true, get: function () { return encode_2.encodeHTML; } });
+Object.defineProperty(exports, "encodeNonAsciiHTML", { enumerable: true, get: function () { return encode_2.encodeNonAsciiHTML; } });
 Object.defineProperty(exports, "escape", { enumerable: true, get: function () { return encode_2.escape; } });
-// Legacy aliases
+Object.defineProperty(exports, "escapeUTF8", { enumerable: true, get: function () { return encode_2.escapeUTF8; } });
+// Legacy aliases (deprecated)
 Object.defineProperty(exports, "encodeHTML4", { enumerable: true, get: function () { return encode_2.encodeHTML; } });
 Object.defineProperty(exports, "encodeHTML5", { enumerable: true, get: function () { return encode_2.encodeHTML; } });
-var decode_2 = __webpack_require__(260);
+var decode_2 = __webpack_require__(255);
 Object.defineProperty(exports, "decodeXML", { enumerable: true, get: function () { return decode_2.decodeXML; } });
 Object.defineProperty(exports, "decodeHTML", { enumerable: true, get: function () { return decode_2.decodeHTML; } });
 Object.defineProperty(exports, "decodeHTMLStrict", { enumerable: true, get: function () { return decode_2.decodeHTMLStrict; } });
-// Legacy aliases
+// Legacy aliases (deprecated)
 Object.defineProperty(exports, "decodeHTML4", { enumerable: true, get: function () { return decode_2.decodeHTML; } });
 Object.defineProperty(exports, "decodeHTML5", { enumerable: true, get: function () { return decode_2.decodeHTML; } });
 Object.defineProperty(exports, "decodeHTML4Strict", { enumerable: true, get: function () { return decode_2.decodeHTMLStrict; } });
@@ -31047,7 +28857,7 @@ Object.defineProperty(exports, "decodeXMLStrict", { enumerable: true, get: funct
 
 
 /***/ }),
-/* 260 */
+/* 255 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31057,18 +28867,16 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.decodeHTML = exports.decodeHTMLStrict = exports.decodeXML = void 0;
-var entities_json_1 = __importDefault(__webpack_require__(261));
-var legacy_json_1 = __importDefault(__webpack_require__(262));
-var xml_json_1 = __importDefault(__webpack_require__(263));
-var decode_codepoint_1 = __importDefault(__webpack_require__(264));
+var entities_json_1 = __importDefault(__webpack_require__(256));
+var legacy_json_1 = __importDefault(__webpack_require__(257));
+var xml_json_1 = __importDefault(__webpack_require__(258));
+var decode_codepoint_1 = __importDefault(__webpack_require__(259));
+var strictEntityRe = /&(?:[a-zA-Z0-9]+|#[xX][\da-fA-F]+|#\d+);/g;
 exports.decodeXML = getStrictDecoder(xml_json_1.default);
 exports.decodeHTMLStrict = getStrictDecoder(entities_json_1.default);
 function getStrictDecoder(map) {
-    var keys = Object.keys(map).join("|");
     var replace = getReplacer(map);
-    keys += "|#[xX][\\da-fA-F]+|#\\d+";
-    var re = new RegExp("&(?:" + keys + ");", "g");
-    return function (str) { return String(str).replace(re, replace); };
+    return function (str) { return String(str).replace(strictEntityRe, replace); };
 }
 var sorter = function (a, b) { return (a < b ? 1 : -1); };
 exports.decodeHTML = (function () {
@@ -31090,7 +28898,7 @@ exports.decodeHTML = (function () {
             str += ";";
         return replace(str);
     }
-    //TODO consider creating a merged map
+    // TODO consider creating a merged map
     return function (str) { return String(str).replace(re, replacer); };
 })();
 function getReplacer(map) {
@@ -31102,31 +28910,32 @@ function getReplacer(map) {
             }
             return decode_codepoint_1.default(parseInt(str.substr(2), 10));
         }
-        return map[str.slice(1, -1)];
+        // eslint-disable-next-line @typescript-eslint/prefer-nullish-coalescing
+        return map[str.slice(1, -1)] || str;
     };
 }
 
 
 /***/ }),
-/* 261 */
+/* 256 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"Aacute\":\"Á\",\"aacute\":\"á\",\"Abreve\":\"Ă\",\"abreve\":\"ă\",\"ac\":\"∾\",\"acd\":\"∿\",\"acE\":\"∾̳\",\"Acirc\":\"Â\",\"acirc\":\"â\",\"acute\":\"´\",\"Acy\":\"А\",\"acy\":\"а\",\"AElig\":\"Æ\",\"aelig\":\"æ\",\"af\":\"⁡\",\"Afr\":\"𝔄\",\"afr\":\"𝔞\",\"Agrave\":\"À\",\"agrave\":\"à\",\"alefsym\":\"ℵ\",\"aleph\":\"ℵ\",\"Alpha\":\"Α\",\"alpha\":\"α\",\"Amacr\":\"Ā\",\"amacr\":\"ā\",\"amalg\":\"⨿\",\"amp\":\"&\",\"AMP\":\"&\",\"andand\":\"⩕\",\"And\":\"⩓\",\"and\":\"∧\",\"andd\":\"⩜\",\"andslope\":\"⩘\",\"andv\":\"⩚\",\"ang\":\"∠\",\"ange\":\"⦤\",\"angle\":\"∠\",\"angmsdaa\":\"⦨\",\"angmsdab\":\"⦩\",\"angmsdac\":\"⦪\",\"angmsdad\":\"⦫\",\"angmsdae\":\"⦬\",\"angmsdaf\":\"⦭\",\"angmsdag\":\"⦮\",\"angmsdah\":\"⦯\",\"angmsd\":\"∡\",\"angrt\":\"∟\",\"angrtvb\":\"⊾\",\"angrtvbd\":\"⦝\",\"angsph\":\"∢\",\"angst\":\"Å\",\"angzarr\":\"⍼\",\"Aogon\":\"Ą\",\"aogon\":\"ą\",\"Aopf\":\"𝔸\",\"aopf\":\"𝕒\",\"apacir\":\"⩯\",\"ap\":\"≈\",\"apE\":\"⩰\",\"ape\":\"≊\",\"apid\":\"≋\",\"apos\":\"'\",\"ApplyFunction\":\"⁡\",\"approx\":\"≈\",\"approxeq\":\"≊\",\"Aring\":\"Å\",\"aring\":\"å\",\"Ascr\":\"𝒜\",\"ascr\":\"𝒶\",\"Assign\":\"≔\",\"ast\":\"*\",\"asymp\":\"≈\",\"asympeq\":\"≍\",\"Atilde\":\"Ã\",\"atilde\":\"ã\",\"Auml\":\"Ä\",\"auml\":\"ä\",\"awconint\":\"∳\",\"awint\":\"⨑\",\"backcong\":\"≌\",\"backepsilon\":\"϶\",\"backprime\":\"‵\",\"backsim\":\"∽\",\"backsimeq\":\"⋍\",\"Backslash\":\"∖\",\"Barv\":\"⫧\",\"barvee\":\"⊽\",\"barwed\":\"⌅\",\"Barwed\":\"⌆\",\"barwedge\":\"⌅\",\"bbrk\":\"⎵\",\"bbrktbrk\":\"⎶\",\"bcong\":\"≌\",\"Bcy\":\"Б\",\"bcy\":\"б\",\"bdquo\":\"„\",\"becaus\":\"∵\",\"because\":\"∵\",\"Because\":\"∵\",\"bemptyv\":\"⦰\",\"bepsi\":\"϶\",\"bernou\":\"ℬ\",\"Bernoullis\":\"ℬ\",\"Beta\":\"Β\",\"beta\":\"β\",\"beth\":\"ℶ\",\"between\":\"≬\",\"Bfr\":\"𝔅\",\"bfr\":\"𝔟\",\"bigcap\":\"⋂\",\"bigcirc\":\"◯\",\"bigcup\":\"⋃\",\"bigodot\":\"⨀\",\"bigoplus\":\"⨁\",\"bigotimes\":\"⨂\",\"bigsqcup\":\"⨆\",\"bigstar\":\"★\",\"bigtriangledown\":\"▽\",\"bigtriangleup\":\"△\",\"biguplus\":\"⨄\",\"bigvee\":\"⋁\",\"bigwedge\":\"⋀\",\"bkarow\":\"⤍\",\"blacklozenge\":\"⧫\",\"blacksquare\":\"▪\",\"blacktriangle\":\"▴\",\"blacktriangledown\":\"▾\",\"blacktriangleleft\":\"◂\",\"blacktriangleright\":\"▸\",\"blank\":\"␣\",\"blk12\":\"▒\",\"blk14\":\"░\",\"blk34\":\"▓\",\"block\":\"█\",\"bne\":\"=⃥\",\"bnequiv\":\"≡⃥\",\"bNot\":\"⫭\",\"bnot\":\"⌐\",\"Bopf\":\"𝔹\",\"bopf\":\"𝕓\",\"bot\":\"⊥\",\"bottom\":\"⊥\",\"bowtie\":\"⋈\",\"boxbox\":\"⧉\",\"boxdl\":\"┐\",\"boxdL\":\"╕\",\"boxDl\":\"╖\",\"boxDL\":\"╗\",\"boxdr\":\"┌\",\"boxdR\":\"╒\",\"boxDr\":\"╓\",\"boxDR\":\"╔\",\"boxh\":\"─\",\"boxH\":\"═\",\"boxhd\":\"┬\",\"boxHd\":\"╤\",\"boxhD\":\"╥\",\"boxHD\":\"╦\",\"boxhu\":\"┴\",\"boxHu\":\"╧\",\"boxhU\":\"╨\",\"boxHU\":\"╩\",\"boxminus\":\"⊟\",\"boxplus\":\"⊞\",\"boxtimes\":\"⊠\",\"boxul\":\"┘\",\"boxuL\":\"╛\",\"boxUl\":\"╜\",\"boxUL\":\"╝\",\"boxur\":\"└\",\"boxuR\":\"╘\",\"boxUr\":\"╙\",\"boxUR\":\"╚\",\"boxv\":\"│\",\"boxV\":\"║\",\"boxvh\":\"┼\",\"boxvH\":\"╪\",\"boxVh\":\"╫\",\"boxVH\":\"╬\",\"boxvl\":\"┤\",\"boxvL\":\"╡\",\"boxVl\":\"╢\",\"boxVL\":\"╣\",\"boxvr\":\"├\",\"boxvR\":\"╞\",\"boxVr\":\"╟\",\"boxVR\":\"╠\",\"bprime\":\"‵\",\"breve\":\"˘\",\"Breve\":\"˘\",\"brvbar\":\"¦\",\"bscr\":\"𝒷\",\"Bscr\":\"ℬ\",\"bsemi\":\"⁏\",\"bsim\":\"∽\",\"bsime\":\"⋍\",\"bsolb\":\"⧅\",\"bsol\":\"\\\\\",\"bsolhsub\":\"⟈\",\"bull\":\"•\",\"bullet\":\"•\",\"bump\":\"≎\",\"bumpE\":\"⪮\",\"bumpe\":\"≏\",\"Bumpeq\":\"≎\",\"bumpeq\":\"≏\",\"Cacute\":\"Ć\",\"cacute\":\"ć\",\"capand\":\"⩄\",\"capbrcup\":\"⩉\",\"capcap\":\"⩋\",\"cap\":\"∩\",\"Cap\":\"⋒\",\"capcup\":\"⩇\",\"capdot\":\"⩀\",\"CapitalDifferentialD\":\"ⅅ\",\"caps\":\"∩︀\",\"caret\":\"⁁\",\"caron\":\"ˇ\",\"Cayleys\":\"ℭ\",\"ccaps\":\"⩍\",\"Ccaron\":\"Č\",\"ccaron\":\"č\",\"Ccedil\":\"Ç\",\"ccedil\":\"ç\",\"Ccirc\":\"Ĉ\",\"ccirc\":\"ĉ\",\"Cconint\":\"∰\",\"ccups\":\"⩌\",\"ccupssm\":\"⩐\",\"Cdot\":\"Ċ\",\"cdot\":\"ċ\",\"cedil\":\"¸\",\"Cedilla\":\"¸\",\"cemptyv\":\"⦲\",\"cent\":\"¢\",\"centerdot\":\"·\",\"CenterDot\":\"·\",\"cfr\":\"𝔠\",\"Cfr\":\"ℭ\",\"CHcy\":\"Ч\",\"chcy\":\"ч\",\"check\":\"✓\",\"checkmark\":\"✓\",\"Chi\":\"Χ\",\"chi\":\"χ\",\"circ\":\"ˆ\",\"circeq\":\"≗\",\"circlearrowleft\":\"↺\",\"circlearrowright\":\"↻\",\"circledast\":\"⊛\",\"circledcirc\":\"⊚\",\"circleddash\":\"⊝\",\"CircleDot\":\"⊙\",\"circledR\":\"®\",\"circledS\":\"Ⓢ\",\"CircleMinus\":\"⊖\",\"CirclePlus\":\"⊕\",\"CircleTimes\":\"⊗\",\"cir\":\"○\",\"cirE\":\"⧃\",\"cire\":\"≗\",\"cirfnint\":\"⨐\",\"cirmid\":\"⫯\",\"cirscir\":\"⧂\",\"ClockwiseContourIntegral\":\"∲\",\"CloseCurlyDoubleQuote\":\"”\",\"CloseCurlyQuote\":\"’\",\"clubs\":\"♣\",\"clubsuit\":\"♣\",\"colon\":\":\",\"Colon\":\"∷\",\"Colone\":\"⩴\",\"colone\":\"≔\",\"coloneq\":\"≔\",\"comma\":\",\",\"commat\":\"@\",\"comp\":\"∁\",\"compfn\":\"∘\",\"complement\":\"∁\",\"complexes\":\"ℂ\",\"cong\":\"≅\",\"congdot\":\"⩭\",\"Congruent\":\"≡\",\"conint\":\"∮\",\"Conint\":\"∯\",\"ContourIntegral\":\"∮\",\"copf\":\"𝕔\",\"Copf\":\"ℂ\",\"coprod\":\"∐\",\"Coproduct\":\"∐\",\"copy\":\"©\",\"COPY\":\"©\",\"copysr\":\"℗\",\"CounterClockwiseContourIntegral\":\"∳\",\"crarr\":\"↵\",\"cross\":\"✗\",\"Cross\":\"⨯\",\"Cscr\":\"𝒞\",\"cscr\":\"𝒸\",\"csub\":\"⫏\",\"csube\":\"⫑\",\"csup\":\"⫐\",\"csupe\":\"⫒\",\"ctdot\":\"⋯\",\"cudarrl\":\"⤸\",\"cudarrr\":\"⤵\",\"cuepr\":\"⋞\",\"cuesc\":\"⋟\",\"cularr\":\"↶\",\"cularrp\":\"⤽\",\"cupbrcap\":\"⩈\",\"cupcap\":\"⩆\",\"CupCap\":\"≍\",\"cup\":\"∪\",\"Cup\":\"⋓\",\"cupcup\":\"⩊\",\"cupdot\":\"⊍\",\"cupor\":\"⩅\",\"cups\":\"∪︀\",\"curarr\":\"↷\",\"curarrm\":\"⤼\",\"curlyeqprec\":\"⋞\",\"curlyeqsucc\":\"⋟\",\"curlyvee\":\"⋎\",\"curlywedge\":\"⋏\",\"curren\":\"¤\",\"curvearrowleft\":\"↶\",\"curvearrowright\":\"↷\",\"cuvee\":\"⋎\",\"cuwed\":\"⋏\",\"cwconint\":\"∲\",\"cwint\":\"∱\",\"cylcty\":\"⌭\",\"dagger\":\"†\",\"Dagger\":\"‡\",\"daleth\":\"ℸ\",\"darr\":\"↓\",\"Darr\":\"↡\",\"dArr\":\"⇓\",\"dash\":\"‐\",\"Dashv\":\"⫤\",\"dashv\":\"⊣\",\"dbkarow\":\"⤏\",\"dblac\":\"˝\",\"Dcaron\":\"Ď\",\"dcaron\":\"ď\",\"Dcy\":\"Д\",\"dcy\":\"д\",\"ddagger\":\"‡\",\"ddarr\":\"⇊\",\"DD\":\"ⅅ\",\"dd\":\"ⅆ\",\"DDotrahd\":\"⤑\",\"ddotseq\":\"⩷\",\"deg\":\"°\",\"Del\":\"∇\",\"Delta\":\"Δ\",\"delta\":\"δ\",\"demptyv\":\"⦱\",\"dfisht\":\"⥿\",\"Dfr\":\"𝔇\",\"dfr\":\"𝔡\",\"dHar\":\"⥥\",\"dharl\":\"⇃\",\"dharr\":\"⇂\",\"DiacriticalAcute\":\"´\",\"DiacriticalDot\":\"˙\",\"DiacriticalDoubleAcute\":\"˝\",\"DiacriticalGrave\":\"`\",\"DiacriticalTilde\":\"˜\",\"diam\":\"⋄\",\"diamond\":\"⋄\",\"Diamond\":\"⋄\",\"diamondsuit\":\"♦\",\"diams\":\"♦\",\"die\":\"¨\",\"DifferentialD\":\"ⅆ\",\"digamma\":\"ϝ\",\"disin\":\"⋲\",\"div\":\"÷\",\"divide\":\"÷\",\"divideontimes\":\"⋇\",\"divonx\":\"⋇\",\"DJcy\":\"Ђ\",\"djcy\":\"ђ\",\"dlcorn\":\"⌞\",\"dlcrop\":\"⌍\",\"dollar\":\"$\",\"Dopf\":\"𝔻\",\"dopf\":\"𝕕\",\"Dot\":\"¨\",\"dot\":\"˙\",\"DotDot\":\"⃜\",\"doteq\":\"≐\",\"doteqdot\":\"≑\",\"DotEqual\":\"≐\",\"dotminus\":\"∸\",\"dotplus\":\"∔\",\"dotsquare\":\"⊡\",\"doublebarwedge\":\"⌆\",\"DoubleContourIntegral\":\"∯\",\"DoubleDot\":\"¨\",\"DoubleDownArrow\":\"⇓\",\"DoubleLeftArrow\":\"⇐\",\"DoubleLeftRightArrow\":\"⇔\",\"DoubleLeftTee\":\"⫤\",\"DoubleLongLeftArrow\":\"⟸\",\"DoubleLongLeftRightArrow\":\"⟺\",\"DoubleLongRightArrow\":\"⟹\",\"DoubleRightArrow\":\"⇒\",\"DoubleRightTee\":\"⊨\",\"DoubleUpArrow\":\"⇑\",\"DoubleUpDownArrow\":\"⇕\",\"DoubleVerticalBar\":\"∥\",\"DownArrowBar\":\"⤓\",\"downarrow\":\"↓\",\"DownArrow\":\"↓\",\"Downarrow\":\"⇓\",\"DownArrowUpArrow\":\"⇵\",\"DownBreve\":\"̑\",\"downdownarrows\":\"⇊\",\"downharpoonleft\":\"⇃\",\"downharpoonright\":\"⇂\",\"DownLeftRightVector\":\"⥐\",\"DownLeftTeeVector\":\"⥞\",\"DownLeftVectorBar\":\"⥖\",\"DownLeftVector\":\"↽\",\"DownRightTeeVector\":\"⥟\",\"DownRightVectorBar\":\"⥗\",\"DownRightVector\":\"⇁\",\"DownTeeArrow\":\"↧\",\"DownTee\":\"⊤\",\"drbkarow\":\"⤐\",\"drcorn\":\"⌟\",\"drcrop\":\"⌌\",\"Dscr\":\"𝒟\",\"dscr\":\"𝒹\",\"DScy\":\"Ѕ\",\"dscy\":\"ѕ\",\"dsol\":\"⧶\",\"Dstrok\":\"Đ\",\"dstrok\":\"đ\",\"dtdot\":\"⋱\",\"dtri\":\"▿\",\"dtrif\":\"▾\",\"duarr\":\"⇵\",\"duhar\":\"⥯\",\"dwangle\":\"⦦\",\"DZcy\":\"Џ\",\"dzcy\":\"џ\",\"dzigrarr\":\"⟿\",\"Eacute\":\"É\",\"eacute\":\"é\",\"easter\":\"⩮\",\"Ecaron\":\"Ě\",\"ecaron\":\"ě\",\"Ecirc\":\"Ê\",\"ecirc\":\"ê\",\"ecir\":\"≖\",\"ecolon\":\"≕\",\"Ecy\":\"Э\",\"ecy\":\"э\",\"eDDot\":\"⩷\",\"Edot\":\"Ė\",\"edot\":\"ė\",\"eDot\":\"≑\",\"ee\":\"ⅇ\",\"efDot\":\"≒\",\"Efr\":\"𝔈\",\"efr\":\"𝔢\",\"eg\":\"⪚\",\"Egrave\":\"È\",\"egrave\":\"è\",\"egs\":\"⪖\",\"egsdot\":\"⪘\",\"el\":\"⪙\",\"Element\":\"∈\",\"elinters\":\"⏧\",\"ell\":\"ℓ\",\"els\":\"⪕\",\"elsdot\":\"⪗\",\"Emacr\":\"Ē\",\"emacr\":\"ē\",\"empty\":\"∅\",\"emptyset\":\"∅\",\"EmptySmallSquare\":\"◻\",\"emptyv\":\"∅\",\"EmptyVerySmallSquare\":\"▫\",\"emsp13\":\" \",\"emsp14\":\" \",\"emsp\":\" \",\"ENG\":\"Ŋ\",\"eng\":\"ŋ\",\"ensp\":\" \",\"Eogon\":\"Ę\",\"eogon\":\"ę\",\"Eopf\":\"𝔼\",\"eopf\":\"𝕖\",\"epar\":\"⋕\",\"eparsl\":\"⧣\",\"eplus\":\"⩱\",\"epsi\":\"ε\",\"Epsilon\":\"Ε\",\"epsilon\":\"ε\",\"epsiv\":\"ϵ\",\"eqcirc\":\"≖\",\"eqcolon\":\"≕\",\"eqsim\":\"≂\",\"eqslantgtr\":\"⪖\",\"eqslantless\":\"⪕\",\"Equal\":\"⩵\",\"equals\":\"=\",\"EqualTilde\":\"≂\",\"equest\":\"≟\",\"Equilibrium\":\"⇌\",\"equiv\":\"≡\",\"equivDD\":\"⩸\",\"eqvparsl\":\"⧥\",\"erarr\":\"⥱\",\"erDot\":\"≓\",\"escr\":\"ℯ\",\"Escr\":\"ℰ\",\"esdot\":\"≐\",\"Esim\":\"⩳\",\"esim\":\"≂\",\"Eta\":\"Η\",\"eta\":\"η\",\"ETH\":\"Ð\",\"eth\":\"ð\",\"Euml\":\"Ë\",\"euml\":\"ë\",\"euro\":\"€\",\"excl\":\"!\",\"exist\":\"∃\",\"Exists\":\"∃\",\"expectation\":\"ℰ\",\"exponentiale\":\"ⅇ\",\"ExponentialE\":\"ⅇ\",\"fallingdotseq\":\"≒\",\"Fcy\":\"Ф\",\"fcy\":\"ф\",\"female\":\"♀\",\"ffilig\":\"ﬃ\",\"fflig\":\"ﬀ\",\"ffllig\":\"ﬄ\",\"Ffr\":\"𝔉\",\"ffr\":\"𝔣\",\"filig\":\"ﬁ\",\"FilledSmallSquare\":\"◼\",\"FilledVerySmallSquare\":\"▪\",\"fjlig\":\"fj\",\"flat\":\"♭\",\"fllig\":\"ﬂ\",\"fltns\":\"▱\",\"fnof\":\"ƒ\",\"Fopf\":\"𝔽\",\"fopf\":\"𝕗\",\"forall\":\"∀\",\"ForAll\":\"∀\",\"fork\":\"⋔\",\"forkv\":\"⫙\",\"Fouriertrf\":\"ℱ\",\"fpartint\":\"⨍\",\"frac12\":\"½\",\"frac13\":\"⅓\",\"frac14\":\"¼\",\"frac15\":\"⅕\",\"frac16\":\"⅙\",\"frac18\":\"⅛\",\"frac23\":\"⅔\",\"frac25\":\"⅖\",\"frac34\":\"¾\",\"frac35\":\"⅗\",\"frac38\":\"⅜\",\"frac45\":\"⅘\",\"frac56\":\"⅚\",\"frac58\":\"⅝\",\"frac78\":\"⅞\",\"frasl\":\"⁄\",\"frown\":\"⌢\",\"fscr\":\"𝒻\",\"Fscr\":\"ℱ\",\"gacute\":\"ǵ\",\"Gamma\":\"Γ\",\"gamma\":\"γ\",\"Gammad\":\"Ϝ\",\"gammad\":\"ϝ\",\"gap\":\"⪆\",\"Gbreve\":\"Ğ\",\"gbreve\":\"ğ\",\"Gcedil\":\"Ģ\",\"Gcirc\":\"Ĝ\",\"gcirc\":\"ĝ\",\"Gcy\":\"Г\",\"gcy\":\"г\",\"Gdot\":\"Ġ\",\"gdot\":\"ġ\",\"ge\":\"≥\",\"gE\":\"≧\",\"gEl\":\"⪌\",\"gel\":\"⋛\",\"geq\":\"≥\",\"geqq\":\"≧\",\"geqslant\":\"⩾\",\"gescc\":\"⪩\",\"ges\":\"⩾\",\"gesdot\":\"⪀\",\"gesdoto\":\"⪂\",\"gesdotol\":\"⪄\",\"gesl\":\"⋛︀\",\"gesles\":\"⪔\",\"Gfr\":\"𝔊\",\"gfr\":\"𝔤\",\"gg\":\"≫\",\"Gg\":\"⋙\",\"ggg\":\"⋙\",\"gimel\":\"ℷ\",\"GJcy\":\"Ѓ\",\"gjcy\":\"ѓ\",\"gla\":\"⪥\",\"gl\":\"≷\",\"glE\":\"⪒\",\"glj\":\"⪤\",\"gnap\":\"⪊\",\"gnapprox\":\"⪊\",\"gne\":\"⪈\",\"gnE\":\"≩\",\"gneq\":\"⪈\",\"gneqq\":\"≩\",\"gnsim\":\"⋧\",\"Gopf\":\"𝔾\",\"gopf\":\"𝕘\",\"grave\":\"`\",\"GreaterEqual\":\"≥\",\"GreaterEqualLess\":\"⋛\",\"GreaterFullEqual\":\"≧\",\"GreaterGreater\":\"⪢\",\"GreaterLess\":\"≷\",\"GreaterSlantEqual\":\"⩾\",\"GreaterTilde\":\"≳\",\"Gscr\":\"𝒢\",\"gscr\":\"ℊ\",\"gsim\":\"≳\",\"gsime\":\"⪎\",\"gsiml\":\"⪐\",\"gtcc\":\"⪧\",\"gtcir\":\"⩺\",\"gt\":\">\",\"GT\":\">\",\"Gt\":\"≫\",\"gtdot\":\"⋗\",\"gtlPar\":\"⦕\",\"gtquest\":\"⩼\",\"gtrapprox\":\"⪆\",\"gtrarr\":\"⥸\",\"gtrdot\":\"⋗\",\"gtreqless\":\"⋛\",\"gtreqqless\":\"⪌\",\"gtrless\":\"≷\",\"gtrsim\":\"≳\",\"gvertneqq\":\"≩︀\",\"gvnE\":\"≩︀\",\"Hacek\":\"ˇ\",\"hairsp\":\" \",\"half\":\"½\",\"hamilt\":\"ℋ\",\"HARDcy\":\"Ъ\",\"hardcy\":\"ъ\",\"harrcir\":\"⥈\",\"harr\":\"↔\",\"hArr\":\"⇔\",\"harrw\":\"↭\",\"Hat\":\"^\",\"hbar\":\"ℏ\",\"Hcirc\":\"Ĥ\",\"hcirc\":\"ĥ\",\"hearts\":\"♥\",\"heartsuit\":\"♥\",\"hellip\":\"…\",\"hercon\":\"⊹\",\"hfr\":\"𝔥\",\"Hfr\":\"ℌ\",\"HilbertSpace\":\"ℋ\",\"hksearow\":\"⤥\",\"hkswarow\":\"⤦\",\"hoarr\":\"⇿\",\"homtht\":\"∻\",\"hookleftarrow\":\"↩\",\"hookrightarrow\":\"↪\",\"hopf\":\"𝕙\",\"Hopf\":\"ℍ\",\"horbar\":\"―\",\"HorizontalLine\":\"─\",\"hscr\":\"𝒽\",\"Hscr\":\"ℋ\",\"hslash\":\"ℏ\",\"Hstrok\":\"Ħ\",\"hstrok\":\"ħ\",\"HumpDownHump\":\"≎\",\"HumpEqual\":\"≏\",\"hybull\":\"⁃\",\"hyphen\":\"‐\",\"Iacute\":\"Í\",\"iacute\":\"í\",\"ic\":\"⁣\",\"Icirc\":\"Î\",\"icirc\":\"î\",\"Icy\":\"И\",\"icy\":\"и\",\"Idot\":\"İ\",\"IEcy\":\"Е\",\"iecy\":\"е\",\"iexcl\":\"¡\",\"iff\":\"⇔\",\"ifr\":\"𝔦\",\"Ifr\":\"ℑ\",\"Igrave\":\"Ì\",\"igrave\":\"ì\",\"ii\":\"ⅈ\",\"iiiint\":\"⨌\",\"iiint\":\"∭\",\"iinfin\":\"⧜\",\"iiota\":\"℩\",\"IJlig\":\"Ĳ\",\"ijlig\":\"ĳ\",\"Imacr\":\"Ī\",\"imacr\":\"ī\",\"image\":\"ℑ\",\"ImaginaryI\":\"ⅈ\",\"imagline\":\"ℐ\",\"imagpart\":\"ℑ\",\"imath\":\"ı\",\"Im\":\"ℑ\",\"imof\":\"⊷\",\"imped\":\"Ƶ\",\"Implies\":\"⇒\",\"incare\":\"℅\",\"in\":\"∈\",\"infin\":\"∞\",\"infintie\":\"⧝\",\"inodot\":\"ı\",\"intcal\":\"⊺\",\"int\":\"∫\",\"Int\":\"∬\",\"integers\":\"ℤ\",\"Integral\":\"∫\",\"intercal\":\"⊺\",\"Intersection\":\"⋂\",\"intlarhk\":\"⨗\",\"intprod\":\"⨼\",\"InvisibleComma\":\"⁣\",\"InvisibleTimes\":\"⁢\",\"IOcy\":\"Ё\",\"iocy\":\"ё\",\"Iogon\":\"Į\",\"iogon\":\"į\",\"Iopf\":\"𝕀\",\"iopf\":\"𝕚\",\"Iota\":\"Ι\",\"iota\":\"ι\",\"iprod\":\"⨼\",\"iquest\":\"¿\",\"iscr\":\"𝒾\",\"Iscr\":\"ℐ\",\"isin\":\"∈\",\"isindot\":\"⋵\",\"isinE\":\"⋹\",\"isins\":\"⋴\",\"isinsv\":\"⋳\",\"isinv\":\"∈\",\"it\":\"⁢\",\"Itilde\":\"Ĩ\",\"itilde\":\"ĩ\",\"Iukcy\":\"І\",\"iukcy\":\"і\",\"Iuml\":\"Ï\",\"iuml\":\"ï\",\"Jcirc\":\"Ĵ\",\"jcirc\":\"ĵ\",\"Jcy\":\"Й\",\"jcy\":\"й\",\"Jfr\":\"𝔍\",\"jfr\":\"𝔧\",\"jmath\":\"ȷ\",\"Jopf\":\"𝕁\",\"jopf\":\"𝕛\",\"Jscr\":\"𝒥\",\"jscr\":\"𝒿\",\"Jsercy\":\"Ј\",\"jsercy\":\"ј\",\"Jukcy\":\"Є\",\"jukcy\":\"є\",\"Kappa\":\"Κ\",\"kappa\":\"κ\",\"kappav\":\"ϰ\",\"Kcedil\":\"Ķ\",\"kcedil\":\"ķ\",\"Kcy\":\"К\",\"kcy\":\"к\",\"Kfr\":\"𝔎\",\"kfr\":\"𝔨\",\"kgreen\":\"ĸ\",\"KHcy\":\"Х\",\"khcy\":\"х\",\"KJcy\":\"Ќ\",\"kjcy\":\"ќ\",\"Kopf\":\"𝕂\",\"kopf\":\"𝕜\",\"Kscr\":\"𝒦\",\"kscr\":\"𝓀\",\"lAarr\":\"⇚\",\"Lacute\":\"Ĺ\",\"lacute\":\"ĺ\",\"laemptyv\":\"⦴\",\"lagran\":\"ℒ\",\"Lambda\":\"Λ\",\"lambda\":\"λ\",\"lang\":\"⟨\",\"Lang\":\"⟪\",\"langd\":\"⦑\",\"langle\":\"⟨\",\"lap\":\"⪅\",\"Laplacetrf\":\"ℒ\",\"laquo\":\"«\",\"larrb\":\"⇤\",\"larrbfs\":\"⤟\",\"larr\":\"←\",\"Larr\":\"↞\",\"lArr\":\"⇐\",\"larrfs\":\"⤝\",\"larrhk\":\"↩\",\"larrlp\":\"↫\",\"larrpl\":\"⤹\",\"larrsim\":\"⥳\",\"larrtl\":\"↢\",\"latail\":\"⤙\",\"lAtail\":\"⤛\",\"lat\":\"⪫\",\"late\":\"⪭\",\"lates\":\"⪭︀\",\"lbarr\":\"⤌\",\"lBarr\":\"⤎\",\"lbbrk\":\"❲\",\"lbrace\":\"{\",\"lbrack\":\"[\",\"lbrke\":\"⦋\",\"lbrksld\":\"⦏\",\"lbrkslu\":\"⦍\",\"Lcaron\":\"Ľ\",\"lcaron\":\"ľ\",\"Lcedil\":\"Ļ\",\"lcedil\":\"ļ\",\"lceil\":\"⌈\",\"lcub\":\"{\",\"Lcy\":\"Л\",\"lcy\":\"л\",\"ldca\":\"⤶\",\"ldquo\":\"“\",\"ldquor\":\"„\",\"ldrdhar\":\"⥧\",\"ldrushar\":\"⥋\",\"ldsh\":\"↲\",\"le\":\"≤\",\"lE\":\"≦\",\"LeftAngleBracket\":\"⟨\",\"LeftArrowBar\":\"⇤\",\"leftarrow\":\"←\",\"LeftArrow\":\"←\",\"Leftarrow\":\"⇐\",\"LeftArrowRightArrow\":\"⇆\",\"leftarrowtail\":\"↢\",\"LeftCeiling\":\"⌈\",\"LeftDoubleBracket\":\"⟦\",\"LeftDownTeeVector\":\"⥡\",\"LeftDownVectorBar\":\"⥙\",\"LeftDownVector\":\"⇃\",\"LeftFloor\":\"⌊\",\"leftharpoondown\":\"↽\",\"leftharpoonup\":\"↼\",\"leftleftarrows\":\"⇇\",\"leftrightarrow\":\"↔\",\"LeftRightArrow\":\"↔\",\"Leftrightarrow\":\"⇔\",\"leftrightarrows\":\"⇆\",\"leftrightharpoons\":\"⇋\",\"leftrightsquigarrow\":\"↭\",\"LeftRightVector\":\"⥎\",\"LeftTeeArrow\":\"↤\",\"LeftTee\":\"⊣\",\"LeftTeeVector\":\"⥚\",\"leftthreetimes\":\"⋋\",\"LeftTriangleBar\":\"⧏\",\"LeftTriangle\":\"⊲\",\"LeftTriangleEqual\":\"⊴\",\"LeftUpDownVector\":\"⥑\",\"LeftUpTeeVector\":\"⥠\",\"LeftUpVectorBar\":\"⥘\",\"LeftUpVector\":\"↿\",\"LeftVectorBar\":\"⥒\",\"LeftVector\":\"↼\",\"lEg\":\"⪋\",\"leg\":\"⋚\",\"leq\":\"≤\",\"leqq\":\"≦\",\"leqslant\":\"⩽\",\"lescc\":\"⪨\",\"les\":\"⩽\",\"lesdot\":\"⩿\",\"lesdoto\":\"⪁\",\"lesdotor\":\"⪃\",\"lesg\":\"⋚︀\",\"lesges\":\"⪓\",\"lessapprox\":\"⪅\",\"lessdot\":\"⋖\",\"lesseqgtr\":\"⋚\",\"lesseqqgtr\":\"⪋\",\"LessEqualGreater\":\"⋚\",\"LessFullEqual\":\"≦\",\"LessGreater\":\"≶\",\"lessgtr\":\"≶\",\"LessLess\":\"⪡\",\"lesssim\":\"≲\",\"LessSlantEqual\":\"⩽\",\"LessTilde\":\"≲\",\"lfisht\":\"⥼\",\"lfloor\":\"⌊\",\"Lfr\":\"𝔏\",\"lfr\":\"𝔩\",\"lg\":\"≶\",\"lgE\":\"⪑\",\"lHar\":\"⥢\",\"lhard\":\"↽\",\"lharu\":\"↼\",\"lharul\":\"⥪\",\"lhblk\":\"▄\",\"LJcy\":\"Љ\",\"ljcy\":\"љ\",\"llarr\":\"⇇\",\"ll\":\"≪\",\"Ll\":\"⋘\",\"llcorner\":\"⌞\",\"Lleftarrow\":\"⇚\",\"llhard\":\"⥫\",\"lltri\":\"◺\",\"Lmidot\":\"Ŀ\",\"lmidot\":\"ŀ\",\"lmoustache\":\"⎰\",\"lmoust\":\"⎰\",\"lnap\":\"⪉\",\"lnapprox\":\"⪉\",\"lne\":\"⪇\",\"lnE\":\"≨\",\"lneq\":\"⪇\",\"lneqq\":\"≨\",\"lnsim\":\"⋦\",\"loang\":\"⟬\",\"loarr\":\"⇽\",\"lobrk\":\"⟦\",\"longleftarrow\":\"⟵\",\"LongLeftArrow\":\"⟵\",\"Longleftarrow\":\"⟸\",\"longleftrightarrow\":\"⟷\",\"LongLeftRightArrow\":\"⟷\",\"Longleftrightarrow\":\"⟺\",\"longmapsto\":\"⟼\",\"longrightarrow\":\"⟶\",\"LongRightArrow\":\"⟶\",\"Longrightarrow\":\"⟹\",\"looparrowleft\":\"↫\",\"looparrowright\":\"↬\",\"lopar\":\"⦅\",\"Lopf\":\"𝕃\",\"lopf\":\"𝕝\",\"loplus\":\"⨭\",\"lotimes\":\"⨴\",\"lowast\":\"∗\",\"lowbar\":\"_\",\"LowerLeftArrow\":\"↙\",\"LowerRightArrow\":\"↘\",\"loz\":\"◊\",\"lozenge\":\"◊\",\"lozf\":\"⧫\",\"lpar\":\"(\",\"lparlt\":\"⦓\",\"lrarr\":\"⇆\",\"lrcorner\":\"⌟\",\"lrhar\":\"⇋\",\"lrhard\":\"⥭\",\"lrm\":\"‎\",\"lrtri\":\"⊿\",\"lsaquo\":\"‹\",\"lscr\":\"𝓁\",\"Lscr\":\"ℒ\",\"lsh\":\"↰\",\"Lsh\":\"↰\",\"lsim\":\"≲\",\"lsime\":\"⪍\",\"lsimg\":\"⪏\",\"lsqb\":\"[\",\"lsquo\":\"‘\",\"lsquor\":\"‚\",\"Lstrok\":\"Ł\",\"lstrok\":\"ł\",\"ltcc\":\"⪦\",\"ltcir\":\"⩹\",\"lt\":\"<\",\"LT\":\"<\",\"Lt\":\"≪\",\"ltdot\":\"⋖\",\"lthree\":\"⋋\",\"ltimes\":\"⋉\",\"ltlarr\":\"⥶\",\"ltquest\":\"⩻\",\"ltri\":\"◃\",\"ltrie\":\"⊴\",\"ltrif\":\"◂\",\"ltrPar\":\"⦖\",\"lurdshar\":\"⥊\",\"luruhar\":\"⥦\",\"lvertneqq\":\"≨︀\",\"lvnE\":\"≨︀\",\"macr\":\"¯\",\"male\":\"♂\",\"malt\":\"✠\",\"maltese\":\"✠\",\"Map\":\"⤅\",\"map\":\"↦\",\"mapsto\":\"↦\",\"mapstodown\":\"↧\",\"mapstoleft\":\"↤\",\"mapstoup\":\"↥\",\"marker\":\"▮\",\"mcomma\":\"⨩\",\"Mcy\":\"М\",\"mcy\":\"м\",\"mdash\":\"—\",\"mDDot\":\"∺\",\"measuredangle\":\"∡\",\"MediumSpace\":\" \",\"Mellintrf\":\"ℳ\",\"Mfr\":\"𝔐\",\"mfr\":\"𝔪\",\"mho\":\"℧\",\"micro\":\"µ\",\"midast\":\"*\",\"midcir\":\"⫰\",\"mid\":\"∣\",\"middot\":\"·\",\"minusb\":\"⊟\",\"minus\":\"−\",\"minusd\":\"∸\",\"minusdu\":\"⨪\",\"MinusPlus\":\"∓\",\"mlcp\":\"⫛\",\"mldr\":\"…\",\"mnplus\":\"∓\",\"models\":\"⊧\",\"Mopf\":\"𝕄\",\"mopf\":\"𝕞\",\"mp\":\"∓\",\"mscr\":\"𝓂\",\"Mscr\":\"ℳ\",\"mstpos\":\"∾\",\"Mu\":\"Μ\",\"mu\":\"μ\",\"multimap\":\"⊸\",\"mumap\":\"⊸\",\"nabla\":\"∇\",\"Nacute\":\"Ń\",\"nacute\":\"ń\",\"nang\":\"∠⃒\",\"nap\":\"≉\",\"napE\":\"⩰̸\",\"napid\":\"≋̸\",\"napos\":\"ŉ\",\"napprox\":\"≉\",\"natural\":\"♮\",\"naturals\":\"ℕ\",\"natur\":\"♮\",\"nbsp\":\" \",\"nbump\":\"≎̸\",\"nbumpe\":\"≏̸\",\"ncap\":\"⩃\",\"Ncaron\":\"Ň\",\"ncaron\":\"ň\",\"Ncedil\":\"Ņ\",\"ncedil\":\"ņ\",\"ncong\":\"≇\",\"ncongdot\":\"⩭̸\",\"ncup\":\"⩂\",\"Ncy\":\"Н\",\"ncy\":\"н\",\"ndash\":\"–\",\"nearhk\":\"⤤\",\"nearr\":\"↗\",\"neArr\":\"⇗\",\"nearrow\":\"↗\",\"ne\":\"≠\",\"nedot\":\"≐̸\",\"NegativeMediumSpace\":\"​\",\"NegativeThickSpace\":\"​\",\"NegativeThinSpace\":\"​\",\"NegativeVeryThinSpace\":\"​\",\"nequiv\":\"≢\",\"nesear\":\"⤨\",\"nesim\":\"≂̸\",\"NestedGreaterGreater\":\"≫\",\"NestedLessLess\":\"≪\",\"NewLine\":\"\\n\",\"nexist\":\"∄\",\"nexists\":\"∄\",\"Nfr\":\"𝔑\",\"nfr\":\"𝔫\",\"ngE\":\"≧̸\",\"nge\":\"≱\",\"ngeq\":\"≱\",\"ngeqq\":\"≧̸\",\"ngeqslant\":\"⩾̸\",\"nges\":\"⩾̸\",\"nGg\":\"⋙̸\",\"ngsim\":\"≵\",\"nGt\":\"≫⃒\",\"ngt\":\"≯\",\"ngtr\":\"≯\",\"nGtv\":\"≫̸\",\"nharr\":\"↮\",\"nhArr\":\"⇎\",\"nhpar\":\"⫲\",\"ni\":\"∋\",\"nis\":\"⋼\",\"nisd\":\"⋺\",\"niv\":\"∋\",\"NJcy\":\"Њ\",\"njcy\":\"њ\",\"nlarr\":\"↚\",\"nlArr\":\"⇍\",\"nldr\":\"‥\",\"nlE\":\"≦̸\",\"nle\":\"≰\",\"nleftarrow\":\"↚\",\"nLeftarrow\":\"⇍\",\"nleftrightarrow\":\"↮\",\"nLeftrightarrow\":\"⇎\",\"nleq\":\"≰\",\"nleqq\":\"≦̸\",\"nleqslant\":\"⩽̸\",\"nles\":\"⩽̸\",\"nless\":\"≮\",\"nLl\":\"⋘̸\",\"nlsim\":\"≴\",\"nLt\":\"≪⃒\",\"nlt\":\"≮\",\"nltri\":\"⋪\",\"nltrie\":\"⋬\",\"nLtv\":\"≪̸\",\"nmid\":\"∤\",\"NoBreak\":\"⁠\",\"NonBreakingSpace\":\" \",\"nopf\":\"𝕟\",\"Nopf\":\"ℕ\",\"Not\":\"⫬\",\"not\":\"¬\",\"NotCongruent\":\"≢\",\"NotCupCap\":\"≭\",\"NotDoubleVerticalBar\":\"∦\",\"NotElement\":\"∉\",\"NotEqual\":\"≠\",\"NotEqualTilde\":\"≂̸\",\"NotExists\":\"∄\",\"NotGreater\":\"≯\",\"NotGreaterEqual\":\"≱\",\"NotGreaterFullEqual\":\"≧̸\",\"NotGreaterGreater\":\"≫̸\",\"NotGreaterLess\":\"≹\",\"NotGreaterSlantEqual\":\"⩾̸\",\"NotGreaterTilde\":\"≵\",\"NotHumpDownHump\":\"≎̸\",\"NotHumpEqual\":\"≏̸\",\"notin\":\"∉\",\"notindot\":\"⋵̸\",\"notinE\":\"⋹̸\",\"notinva\":\"∉\",\"notinvb\":\"⋷\",\"notinvc\":\"⋶\",\"NotLeftTriangleBar\":\"⧏̸\",\"NotLeftTriangle\":\"⋪\",\"NotLeftTriangleEqual\":\"⋬\",\"NotLess\":\"≮\",\"NotLessEqual\":\"≰\",\"NotLessGreater\":\"≸\",\"NotLessLess\":\"≪̸\",\"NotLessSlantEqual\":\"⩽̸\",\"NotLessTilde\":\"≴\",\"NotNestedGreaterGreater\":\"⪢̸\",\"NotNestedLessLess\":\"⪡̸\",\"notni\":\"∌\",\"notniva\":\"∌\",\"notnivb\":\"⋾\",\"notnivc\":\"⋽\",\"NotPrecedes\":\"⊀\",\"NotPrecedesEqual\":\"⪯̸\",\"NotPrecedesSlantEqual\":\"⋠\",\"NotReverseElement\":\"∌\",\"NotRightTriangleBar\":\"⧐̸\",\"NotRightTriangle\":\"⋫\",\"NotRightTriangleEqual\":\"⋭\",\"NotSquareSubset\":\"⊏̸\",\"NotSquareSubsetEqual\":\"⋢\",\"NotSquareSuperset\":\"⊐̸\",\"NotSquareSupersetEqual\":\"⋣\",\"NotSubset\":\"⊂⃒\",\"NotSubsetEqual\":\"⊈\",\"NotSucceeds\":\"⊁\",\"NotSucceedsEqual\":\"⪰̸\",\"NotSucceedsSlantEqual\":\"⋡\",\"NotSucceedsTilde\":\"≿̸\",\"NotSuperset\":\"⊃⃒\",\"NotSupersetEqual\":\"⊉\",\"NotTilde\":\"≁\",\"NotTildeEqual\":\"≄\",\"NotTildeFullEqual\":\"≇\",\"NotTildeTilde\":\"≉\",\"NotVerticalBar\":\"∤\",\"nparallel\":\"∦\",\"npar\":\"∦\",\"nparsl\":\"⫽⃥\",\"npart\":\"∂̸\",\"npolint\":\"⨔\",\"npr\":\"⊀\",\"nprcue\":\"⋠\",\"nprec\":\"⊀\",\"npreceq\":\"⪯̸\",\"npre\":\"⪯̸\",\"nrarrc\":\"⤳̸\",\"nrarr\":\"↛\",\"nrArr\":\"⇏\",\"nrarrw\":\"↝̸\",\"nrightarrow\":\"↛\",\"nRightarrow\":\"⇏\",\"nrtri\":\"⋫\",\"nrtrie\":\"⋭\",\"nsc\":\"⊁\",\"nsccue\":\"⋡\",\"nsce\":\"⪰̸\",\"Nscr\":\"𝒩\",\"nscr\":\"𝓃\",\"nshortmid\":\"∤\",\"nshortparallel\":\"∦\",\"nsim\":\"≁\",\"nsime\":\"≄\",\"nsimeq\":\"≄\",\"nsmid\":\"∤\",\"nspar\":\"∦\",\"nsqsube\":\"⋢\",\"nsqsupe\":\"⋣\",\"nsub\":\"⊄\",\"nsubE\":\"⫅̸\",\"nsube\":\"⊈\",\"nsubset\":\"⊂⃒\",\"nsubseteq\":\"⊈\",\"nsubseteqq\":\"⫅̸\",\"nsucc\":\"⊁\",\"nsucceq\":\"⪰̸\",\"nsup\":\"⊅\",\"nsupE\":\"⫆̸\",\"nsupe\":\"⊉\",\"nsupset\":\"⊃⃒\",\"nsupseteq\":\"⊉\",\"nsupseteqq\":\"⫆̸\",\"ntgl\":\"≹\",\"Ntilde\":\"Ñ\",\"ntilde\":\"ñ\",\"ntlg\":\"≸\",\"ntriangleleft\":\"⋪\",\"ntrianglelefteq\":\"⋬\",\"ntriangleright\":\"⋫\",\"ntrianglerighteq\":\"⋭\",\"Nu\":\"Ν\",\"nu\":\"ν\",\"num\":\"#\",\"numero\":\"№\",\"numsp\":\" \",\"nvap\":\"≍⃒\",\"nvdash\":\"⊬\",\"nvDash\":\"⊭\",\"nVdash\":\"⊮\",\"nVDash\":\"⊯\",\"nvge\":\"≥⃒\",\"nvgt\":\">⃒\",\"nvHarr\":\"⤄\",\"nvinfin\":\"⧞\",\"nvlArr\":\"⤂\",\"nvle\":\"≤⃒\",\"nvlt\":\"<⃒\",\"nvltrie\":\"⊴⃒\",\"nvrArr\":\"⤃\",\"nvrtrie\":\"⊵⃒\",\"nvsim\":\"∼⃒\",\"nwarhk\":\"⤣\",\"nwarr\":\"↖\",\"nwArr\":\"⇖\",\"nwarrow\":\"↖\",\"nwnear\":\"⤧\",\"Oacute\":\"Ó\",\"oacute\":\"ó\",\"oast\":\"⊛\",\"Ocirc\":\"Ô\",\"ocirc\":\"ô\",\"ocir\":\"⊚\",\"Ocy\":\"О\",\"ocy\":\"о\",\"odash\":\"⊝\",\"Odblac\":\"Ő\",\"odblac\":\"ő\",\"odiv\":\"⨸\",\"odot\":\"⊙\",\"odsold\":\"⦼\",\"OElig\":\"Œ\",\"oelig\":\"œ\",\"ofcir\":\"⦿\",\"Ofr\":\"𝔒\",\"ofr\":\"𝔬\",\"ogon\":\"˛\",\"Ograve\":\"Ò\",\"ograve\":\"ò\",\"ogt\":\"⧁\",\"ohbar\":\"⦵\",\"ohm\":\"Ω\",\"oint\":\"∮\",\"olarr\":\"↺\",\"olcir\":\"⦾\",\"olcross\":\"⦻\",\"oline\":\"‾\",\"olt\":\"⧀\",\"Omacr\":\"Ō\",\"omacr\":\"ō\",\"Omega\":\"Ω\",\"omega\":\"ω\",\"Omicron\":\"Ο\",\"omicron\":\"ο\",\"omid\":\"⦶\",\"ominus\":\"⊖\",\"Oopf\":\"𝕆\",\"oopf\":\"𝕠\",\"opar\":\"⦷\",\"OpenCurlyDoubleQuote\":\"“\",\"OpenCurlyQuote\":\"‘\",\"operp\":\"⦹\",\"oplus\":\"⊕\",\"orarr\":\"↻\",\"Or\":\"⩔\",\"or\":\"∨\",\"ord\":\"⩝\",\"order\":\"ℴ\",\"orderof\":\"ℴ\",\"ordf\":\"ª\",\"ordm\":\"º\",\"origof\":\"⊶\",\"oror\":\"⩖\",\"orslope\":\"⩗\",\"orv\":\"⩛\",\"oS\":\"Ⓢ\",\"Oscr\":\"𝒪\",\"oscr\":\"ℴ\",\"Oslash\":\"Ø\",\"oslash\":\"ø\",\"osol\":\"⊘\",\"Otilde\":\"Õ\",\"otilde\":\"õ\",\"otimesas\":\"⨶\",\"Otimes\":\"⨷\",\"otimes\":\"⊗\",\"Ouml\":\"Ö\",\"ouml\":\"ö\",\"ovbar\":\"⌽\",\"OverBar\":\"‾\",\"OverBrace\":\"⏞\",\"OverBracket\":\"⎴\",\"OverParenthesis\":\"⏜\",\"para\":\"¶\",\"parallel\":\"∥\",\"par\":\"∥\",\"parsim\":\"⫳\",\"parsl\":\"⫽\",\"part\":\"∂\",\"PartialD\":\"∂\",\"Pcy\":\"П\",\"pcy\":\"п\",\"percnt\":\"%\",\"period\":\".\",\"permil\":\"‰\",\"perp\":\"⊥\",\"pertenk\":\"‱\",\"Pfr\":\"𝔓\",\"pfr\":\"𝔭\",\"Phi\":\"Φ\",\"phi\":\"φ\",\"phiv\":\"ϕ\",\"phmmat\":\"ℳ\",\"phone\":\"☎\",\"Pi\":\"Π\",\"pi\":\"π\",\"pitchfork\":\"⋔\",\"piv\":\"ϖ\",\"planck\":\"ℏ\",\"planckh\":\"ℎ\",\"plankv\":\"ℏ\",\"plusacir\":\"⨣\",\"plusb\":\"⊞\",\"pluscir\":\"⨢\",\"plus\":\"+\",\"plusdo\":\"∔\",\"plusdu\":\"⨥\",\"pluse\":\"⩲\",\"PlusMinus\":\"±\",\"plusmn\":\"±\",\"plussim\":\"⨦\",\"plustwo\":\"⨧\",\"pm\":\"±\",\"Poincareplane\":\"ℌ\",\"pointint\":\"⨕\",\"popf\":\"𝕡\",\"Popf\":\"ℙ\",\"pound\":\"£\",\"prap\":\"⪷\",\"Pr\":\"⪻\",\"pr\":\"≺\",\"prcue\":\"≼\",\"precapprox\":\"⪷\",\"prec\":\"≺\",\"preccurlyeq\":\"≼\",\"Precedes\":\"≺\",\"PrecedesEqual\":\"⪯\",\"PrecedesSlantEqual\":\"≼\",\"PrecedesTilde\":\"≾\",\"preceq\":\"⪯\",\"precnapprox\":\"⪹\",\"precneqq\":\"⪵\",\"precnsim\":\"⋨\",\"pre\":\"⪯\",\"prE\":\"⪳\",\"precsim\":\"≾\",\"prime\":\"′\",\"Prime\":\"″\",\"primes\":\"ℙ\",\"prnap\":\"⪹\",\"prnE\":\"⪵\",\"prnsim\":\"⋨\",\"prod\":\"∏\",\"Product\":\"∏\",\"profalar\":\"⌮\",\"profline\":\"⌒\",\"profsurf\":\"⌓\",\"prop\":\"∝\",\"Proportional\":\"∝\",\"Proportion\":\"∷\",\"propto\":\"∝\",\"prsim\":\"≾\",\"prurel\":\"⊰\",\"Pscr\":\"𝒫\",\"pscr\":\"𝓅\",\"Psi\":\"Ψ\",\"psi\":\"ψ\",\"puncsp\":\" \",\"Qfr\":\"𝔔\",\"qfr\":\"𝔮\",\"qint\":\"⨌\",\"qopf\":\"𝕢\",\"Qopf\":\"ℚ\",\"qprime\":\"⁗\",\"Qscr\":\"𝒬\",\"qscr\":\"𝓆\",\"quaternions\":\"ℍ\",\"quatint\":\"⨖\",\"quest\":\"?\",\"questeq\":\"≟\",\"quot\":\"\\\"\",\"QUOT\":\"\\\"\",\"rAarr\":\"⇛\",\"race\":\"∽̱\",\"Racute\":\"Ŕ\",\"racute\":\"ŕ\",\"radic\":\"√\",\"raemptyv\":\"⦳\",\"rang\":\"⟩\",\"Rang\":\"⟫\",\"rangd\":\"⦒\",\"range\":\"⦥\",\"rangle\":\"⟩\",\"raquo\":\"»\",\"rarrap\":\"⥵\",\"rarrb\":\"⇥\",\"rarrbfs\":\"⤠\",\"rarrc\":\"⤳\",\"rarr\":\"→\",\"Rarr\":\"↠\",\"rArr\":\"⇒\",\"rarrfs\":\"⤞\",\"rarrhk\":\"↪\",\"rarrlp\":\"↬\",\"rarrpl\":\"⥅\",\"rarrsim\":\"⥴\",\"Rarrtl\":\"⤖\",\"rarrtl\":\"↣\",\"rarrw\":\"↝\",\"ratail\":\"⤚\",\"rAtail\":\"⤜\",\"ratio\":\"∶\",\"rationals\":\"ℚ\",\"rbarr\":\"⤍\",\"rBarr\":\"⤏\",\"RBarr\":\"⤐\",\"rbbrk\":\"❳\",\"rbrace\":\"}\",\"rbrack\":\"]\",\"rbrke\":\"⦌\",\"rbrksld\":\"⦎\",\"rbrkslu\":\"⦐\",\"Rcaron\":\"Ř\",\"rcaron\":\"ř\",\"Rcedil\":\"Ŗ\",\"rcedil\":\"ŗ\",\"rceil\":\"⌉\",\"rcub\":\"}\",\"Rcy\":\"Р\",\"rcy\":\"р\",\"rdca\":\"⤷\",\"rdldhar\":\"⥩\",\"rdquo\":\"”\",\"rdquor\":\"”\",\"rdsh\":\"↳\",\"real\":\"ℜ\",\"realine\":\"ℛ\",\"realpart\":\"ℜ\",\"reals\":\"ℝ\",\"Re\":\"ℜ\",\"rect\":\"▭\",\"reg\":\"®\",\"REG\":\"®\",\"ReverseElement\":\"∋\",\"ReverseEquilibrium\":\"⇋\",\"ReverseUpEquilibrium\":\"⥯\",\"rfisht\":\"⥽\",\"rfloor\":\"⌋\",\"rfr\":\"𝔯\",\"Rfr\":\"ℜ\",\"rHar\":\"⥤\",\"rhard\":\"⇁\",\"rharu\":\"⇀\",\"rharul\":\"⥬\",\"Rho\":\"Ρ\",\"rho\":\"ρ\",\"rhov\":\"ϱ\",\"RightAngleBracket\":\"⟩\",\"RightArrowBar\":\"⇥\",\"rightarrow\":\"→\",\"RightArrow\":\"→\",\"Rightarrow\":\"⇒\",\"RightArrowLeftArrow\":\"⇄\",\"rightarrowtail\":\"↣\",\"RightCeiling\":\"⌉\",\"RightDoubleBracket\":\"⟧\",\"RightDownTeeVector\":\"⥝\",\"RightDownVectorBar\":\"⥕\",\"RightDownVector\":\"⇂\",\"RightFloor\":\"⌋\",\"rightharpoondown\":\"⇁\",\"rightharpoonup\":\"⇀\",\"rightleftarrows\":\"⇄\",\"rightleftharpoons\":\"⇌\",\"rightrightarrows\":\"⇉\",\"rightsquigarrow\":\"↝\",\"RightTeeArrow\":\"↦\",\"RightTee\":\"⊢\",\"RightTeeVector\":\"⥛\",\"rightthreetimes\":\"⋌\",\"RightTriangleBar\":\"⧐\",\"RightTriangle\":\"⊳\",\"RightTriangleEqual\":\"⊵\",\"RightUpDownVector\":\"⥏\",\"RightUpTeeVector\":\"⥜\",\"RightUpVectorBar\":\"⥔\",\"RightUpVector\":\"↾\",\"RightVectorBar\":\"⥓\",\"RightVector\":\"⇀\",\"ring\":\"˚\",\"risingdotseq\":\"≓\",\"rlarr\":\"⇄\",\"rlhar\":\"⇌\",\"rlm\":\"‏\",\"rmoustache\":\"⎱\",\"rmoust\":\"⎱\",\"rnmid\":\"⫮\",\"roang\":\"⟭\",\"roarr\":\"⇾\",\"robrk\":\"⟧\",\"ropar\":\"⦆\",\"ropf\":\"𝕣\",\"Ropf\":\"ℝ\",\"roplus\":\"⨮\",\"rotimes\":\"⨵\",\"RoundImplies\":\"⥰\",\"rpar\":\")\",\"rpargt\":\"⦔\",\"rppolint\":\"⨒\",\"rrarr\":\"⇉\",\"Rrightarrow\":\"⇛\",\"rsaquo\":\"›\",\"rscr\":\"𝓇\",\"Rscr\":\"ℛ\",\"rsh\":\"↱\",\"Rsh\":\"↱\",\"rsqb\":\"]\",\"rsquo\":\"’\",\"rsquor\":\"’\",\"rthree\":\"⋌\",\"rtimes\":\"⋊\",\"rtri\":\"▹\",\"rtrie\":\"⊵\",\"rtrif\":\"▸\",\"rtriltri\":\"⧎\",\"RuleDelayed\":\"⧴\",\"ruluhar\":\"⥨\",\"rx\":\"℞\",\"Sacute\":\"Ś\",\"sacute\":\"ś\",\"sbquo\":\"‚\",\"scap\":\"⪸\",\"Scaron\":\"Š\",\"scaron\":\"š\",\"Sc\":\"⪼\",\"sc\":\"≻\",\"sccue\":\"≽\",\"sce\":\"⪰\",\"scE\":\"⪴\",\"Scedil\":\"Ş\",\"scedil\":\"ş\",\"Scirc\":\"Ŝ\",\"scirc\":\"ŝ\",\"scnap\":\"⪺\",\"scnE\":\"⪶\",\"scnsim\":\"⋩\",\"scpolint\":\"⨓\",\"scsim\":\"≿\",\"Scy\":\"С\",\"scy\":\"с\",\"sdotb\":\"⊡\",\"sdot\":\"⋅\",\"sdote\":\"⩦\",\"searhk\":\"⤥\",\"searr\":\"↘\",\"seArr\":\"⇘\",\"searrow\":\"↘\",\"sect\":\"§\",\"semi\":\";\",\"seswar\":\"⤩\",\"setminus\":\"∖\",\"setmn\":\"∖\",\"sext\":\"✶\",\"Sfr\":\"𝔖\",\"sfr\":\"𝔰\",\"sfrown\":\"⌢\",\"sharp\":\"♯\",\"SHCHcy\":\"Щ\",\"shchcy\":\"щ\",\"SHcy\":\"Ш\",\"shcy\":\"ш\",\"ShortDownArrow\":\"↓\",\"ShortLeftArrow\":\"←\",\"shortmid\":\"∣\",\"shortparallel\":\"∥\",\"ShortRightArrow\":\"→\",\"ShortUpArrow\":\"↑\",\"shy\":\"­\",\"Sigma\":\"Σ\",\"sigma\":\"σ\",\"sigmaf\":\"ς\",\"sigmav\":\"ς\",\"sim\":\"∼\",\"simdot\":\"⩪\",\"sime\":\"≃\",\"simeq\":\"≃\",\"simg\":\"⪞\",\"simgE\":\"⪠\",\"siml\":\"⪝\",\"simlE\":\"⪟\",\"simne\":\"≆\",\"simplus\":\"⨤\",\"simrarr\":\"⥲\",\"slarr\":\"←\",\"SmallCircle\":\"∘\",\"smallsetminus\":\"∖\",\"smashp\":\"⨳\",\"smeparsl\":\"⧤\",\"smid\":\"∣\",\"smile\":\"⌣\",\"smt\":\"⪪\",\"smte\":\"⪬\",\"smtes\":\"⪬︀\",\"SOFTcy\":\"Ь\",\"softcy\":\"ь\",\"solbar\":\"⌿\",\"solb\":\"⧄\",\"sol\":\"/\",\"Sopf\":\"𝕊\",\"sopf\":\"𝕤\",\"spades\":\"♠\",\"spadesuit\":\"♠\",\"spar\":\"∥\",\"sqcap\":\"⊓\",\"sqcaps\":\"⊓︀\",\"sqcup\":\"⊔\",\"sqcups\":\"⊔︀\",\"Sqrt\":\"√\",\"sqsub\":\"⊏\",\"sqsube\":\"⊑\",\"sqsubset\":\"⊏\",\"sqsubseteq\":\"⊑\",\"sqsup\":\"⊐\",\"sqsupe\":\"⊒\",\"sqsupset\":\"⊐\",\"sqsupseteq\":\"⊒\",\"square\":\"□\",\"Square\":\"□\",\"SquareIntersection\":\"⊓\",\"SquareSubset\":\"⊏\",\"SquareSubsetEqual\":\"⊑\",\"SquareSuperset\":\"⊐\",\"SquareSupersetEqual\":\"⊒\",\"SquareUnion\":\"⊔\",\"squarf\":\"▪\",\"squ\":\"□\",\"squf\":\"▪\",\"srarr\":\"→\",\"Sscr\":\"𝒮\",\"sscr\":\"𝓈\",\"ssetmn\":\"∖\",\"ssmile\":\"⌣\",\"sstarf\":\"⋆\",\"Star\":\"⋆\",\"star\":\"☆\",\"starf\":\"★\",\"straightepsilon\":\"ϵ\",\"straightphi\":\"ϕ\",\"strns\":\"¯\",\"sub\":\"⊂\",\"Sub\":\"⋐\",\"subdot\":\"⪽\",\"subE\":\"⫅\",\"sube\":\"⊆\",\"subedot\":\"⫃\",\"submult\":\"⫁\",\"subnE\":\"⫋\",\"subne\":\"⊊\",\"subplus\":\"⪿\",\"subrarr\":\"⥹\",\"subset\":\"⊂\",\"Subset\":\"⋐\",\"subseteq\":\"⊆\",\"subseteqq\":\"⫅\",\"SubsetEqual\":\"⊆\",\"subsetneq\":\"⊊\",\"subsetneqq\":\"⫋\",\"subsim\":\"⫇\",\"subsub\":\"⫕\",\"subsup\":\"⫓\",\"succapprox\":\"⪸\",\"succ\":\"≻\",\"succcurlyeq\":\"≽\",\"Succeeds\":\"≻\",\"SucceedsEqual\":\"⪰\",\"SucceedsSlantEqual\":\"≽\",\"SucceedsTilde\":\"≿\",\"succeq\":\"⪰\",\"succnapprox\":\"⪺\",\"succneqq\":\"⪶\",\"succnsim\":\"⋩\",\"succsim\":\"≿\",\"SuchThat\":\"∋\",\"sum\":\"∑\",\"Sum\":\"∑\",\"sung\":\"♪\",\"sup1\":\"¹\",\"sup2\":\"²\",\"sup3\":\"³\",\"sup\":\"⊃\",\"Sup\":\"⋑\",\"supdot\":\"⪾\",\"supdsub\":\"⫘\",\"supE\":\"⫆\",\"supe\":\"⊇\",\"supedot\":\"⫄\",\"Superset\":\"⊃\",\"SupersetEqual\":\"⊇\",\"suphsol\":\"⟉\",\"suphsub\":\"⫗\",\"suplarr\":\"⥻\",\"supmult\":\"⫂\",\"supnE\":\"⫌\",\"supne\":\"⊋\",\"supplus\":\"⫀\",\"supset\":\"⊃\",\"Supset\":\"⋑\",\"supseteq\":\"⊇\",\"supseteqq\":\"⫆\",\"supsetneq\":\"⊋\",\"supsetneqq\":\"⫌\",\"supsim\":\"⫈\",\"supsub\":\"⫔\",\"supsup\":\"⫖\",\"swarhk\":\"⤦\",\"swarr\":\"↙\",\"swArr\":\"⇙\",\"swarrow\":\"↙\",\"swnwar\":\"⤪\",\"szlig\":\"ß\",\"Tab\":\"\\t\",\"target\":\"⌖\",\"Tau\":\"Τ\",\"tau\":\"τ\",\"tbrk\":\"⎴\",\"Tcaron\":\"Ť\",\"tcaron\":\"ť\",\"Tcedil\":\"Ţ\",\"tcedil\":\"ţ\",\"Tcy\":\"Т\",\"tcy\":\"т\",\"tdot\":\"⃛\",\"telrec\":\"⌕\",\"Tfr\":\"𝔗\",\"tfr\":\"𝔱\",\"there4\":\"∴\",\"therefore\":\"∴\",\"Therefore\":\"∴\",\"Theta\":\"Θ\",\"theta\":\"θ\",\"thetasym\":\"ϑ\",\"thetav\":\"ϑ\",\"thickapprox\":\"≈\",\"thicksim\":\"∼\",\"ThickSpace\":\"  \",\"ThinSpace\":\" \",\"thinsp\":\" \",\"thkap\":\"≈\",\"thksim\":\"∼\",\"THORN\":\"Þ\",\"thorn\":\"þ\",\"tilde\":\"˜\",\"Tilde\":\"∼\",\"TildeEqual\":\"≃\",\"TildeFullEqual\":\"≅\",\"TildeTilde\":\"≈\",\"timesbar\":\"⨱\",\"timesb\":\"⊠\",\"times\":\"×\",\"timesd\":\"⨰\",\"tint\":\"∭\",\"toea\":\"⤨\",\"topbot\":\"⌶\",\"topcir\":\"⫱\",\"top\":\"⊤\",\"Topf\":\"𝕋\",\"topf\":\"𝕥\",\"topfork\":\"⫚\",\"tosa\":\"⤩\",\"tprime\":\"‴\",\"trade\":\"™\",\"TRADE\":\"™\",\"triangle\":\"▵\",\"triangledown\":\"▿\",\"triangleleft\":\"◃\",\"trianglelefteq\":\"⊴\",\"triangleq\":\"≜\",\"triangleright\":\"▹\",\"trianglerighteq\":\"⊵\",\"tridot\":\"◬\",\"trie\":\"≜\",\"triminus\":\"⨺\",\"TripleDot\":\"⃛\",\"triplus\":\"⨹\",\"trisb\":\"⧍\",\"tritime\":\"⨻\",\"trpezium\":\"⏢\",\"Tscr\":\"𝒯\",\"tscr\":\"𝓉\",\"TScy\":\"Ц\",\"tscy\":\"ц\",\"TSHcy\":\"Ћ\",\"tshcy\":\"ћ\",\"Tstrok\":\"Ŧ\",\"tstrok\":\"ŧ\",\"twixt\":\"≬\",\"twoheadleftarrow\":\"↞\",\"twoheadrightarrow\":\"↠\",\"Uacute\":\"Ú\",\"uacute\":\"ú\",\"uarr\":\"↑\",\"Uarr\":\"↟\",\"uArr\":\"⇑\",\"Uarrocir\":\"⥉\",\"Ubrcy\":\"Ў\",\"ubrcy\":\"ў\",\"Ubreve\":\"Ŭ\",\"ubreve\":\"ŭ\",\"Ucirc\":\"Û\",\"ucirc\":\"û\",\"Ucy\":\"У\",\"ucy\":\"у\",\"udarr\":\"⇅\",\"Udblac\":\"Ű\",\"udblac\":\"ű\",\"udhar\":\"⥮\",\"ufisht\":\"⥾\",\"Ufr\":\"𝔘\",\"ufr\":\"𝔲\",\"Ugrave\":\"Ù\",\"ugrave\":\"ù\",\"uHar\":\"⥣\",\"uharl\":\"↿\",\"uharr\":\"↾\",\"uhblk\":\"▀\",\"ulcorn\":\"⌜\",\"ulcorner\":\"⌜\",\"ulcrop\":\"⌏\",\"ultri\":\"◸\",\"Umacr\":\"Ū\",\"umacr\":\"ū\",\"uml\":\"¨\",\"UnderBar\":\"_\",\"UnderBrace\":\"⏟\",\"UnderBracket\":\"⎵\",\"UnderParenthesis\":\"⏝\",\"Union\":\"⋃\",\"UnionPlus\":\"⊎\",\"Uogon\":\"Ų\",\"uogon\":\"ų\",\"Uopf\":\"𝕌\",\"uopf\":\"𝕦\",\"UpArrowBar\":\"⤒\",\"uparrow\":\"↑\",\"UpArrow\":\"↑\",\"Uparrow\":\"⇑\",\"UpArrowDownArrow\":\"⇅\",\"updownarrow\":\"↕\",\"UpDownArrow\":\"↕\",\"Updownarrow\":\"⇕\",\"UpEquilibrium\":\"⥮\",\"upharpoonleft\":\"↿\",\"upharpoonright\":\"↾\",\"uplus\":\"⊎\",\"UpperLeftArrow\":\"↖\",\"UpperRightArrow\":\"↗\",\"upsi\":\"υ\",\"Upsi\":\"ϒ\",\"upsih\":\"ϒ\",\"Upsilon\":\"Υ\",\"upsilon\":\"υ\",\"UpTeeArrow\":\"↥\",\"UpTee\":\"⊥\",\"upuparrows\":\"⇈\",\"urcorn\":\"⌝\",\"urcorner\":\"⌝\",\"urcrop\":\"⌎\",\"Uring\":\"Ů\",\"uring\":\"ů\",\"urtri\":\"◹\",\"Uscr\":\"𝒰\",\"uscr\":\"𝓊\",\"utdot\":\"⋰\",\"Utilde\":\"Ũ\",\"utilde\":\"ũ\",\"utri\":\"▵\",\"utrif\":\"▴\",\"uuarr\":\"⇈\",\"Uuml\":\"Ü\",\"uuml\":\"ü\",\"uwangle\":\"⦧\",\"vangrt\":\"⦜\",\"varepsilon\":\"ϵ\",\"varkappa\":\"ϰ\",\"varnothing\":\"∅\",\"varphi\":\"ϕ\",\"varpi\":\"ϖ\",\"varpropto\":\"∝\",\"varr\":\"↕\",\"vArr\":\"⇕\",\"varrho\":\"ϱ\",\"varsigma\":\"ς\",\"varsubsetneq\":\"⊊︀\",\"varsubsetneqq\":\"⫋︀\",\"varsupsetneq\":\"⊋︀\",\"varsupsetneqq\":\"⫌︀\",\"vartheta\":\"ϑ\",\"vartriangleleft\":\"⊲\",\"vartriangleright\":\"⊳\",\"vBar\":\"⫨\",\"Vbar\":\"⫫\",\"vBarv\":\"⫩\",\"Vcy\":\"В\",\"vcy\":\"в\",\"vdash\":\"⊢\",\"vDash\":\"⊨\",\"Vdash\":\"⊩\",\"VDash\":\"⊫\",\"Vdashl\":\"⫦\",\"veebar\":\"⊻\",\"vee\":\"∨\",\"Vee\":\"⋁\",\"veeeq\":\"≚\",\"vellip\":\"⋮\",\"verbar\":\"|\",\"Verbar\":\"‖\",\"vert\":\"|\",\"Vert\":\"‖\",\"VerticalBar\":\"∣\",\"VerticalLine\":\"|\",\"VerticalSeparator\":\"❘\",\"VerticalTilde\":\"≀\",\"VeryThinSpace\":\" \",\"Vfr\":\"𝔙\",\"vfr\":\"𝔳\",\"vltri\":\"⊲\",\"vnsub\":\"⊂⃒\",\"vnsup\":\"⊃⃒\",\"Vopf\":\"𝕍\",\"vopf\":\"𝕧\",\"vprop\":\"∝\",\"vrtri\":\"⊳\",\"Vscr\":\"𝒱\",\"vscr\":\"𝓋\",\"vsubnE\":\"⫋︀\",\"vsubne\":\"⊊︀\",\"vsupnE\":\"⫌︀\",\"vsupne\":\"⊋︀\",\"Vvdash\":\"⊪\",\"vzigzag\":\"⦚\",\"Wcirc\":\"Ŵ\",\"wcirc\":\"ŵ\",\"wedbar\":\"⩟\",\"wedge\":\"∧\",\"Wedge\":\"⋀\",\"wedgeq\":\"≙\",\"weierp\":\"℘\",\"Wfr\":\"𝔚\",\"wfr\":\"𝔴\",\"Wopf\":\"𝕎\",\"wopf\":\"𝕨\",\"wp\":\"℘\",\"wr\":\"≀\",\"wreath\":\"≀\",\"Wscr\":\"𝒲\",\"wscr\":\"𝓌\",\"xcap\":\"⋂\",\"xcirc\":\"◯\",\"xcup\":\"⋃\",\"xdtri\":\"▽\",\"Xfr\":\"𝔛\",\"xfr\":\"𝔵\",\"xharr\":\"⟷\",\"xhArr\":\"⟺\",\"Xi\":\"Ξ\",\"xi\":\"ξ\",\"xlarr\":\"⟵\",\"xlArr\":\"⟸\",\"xmap\":\"⟼\",\"xnis\":\"⋻\",\"xodot\":\"⨀\",\"Xopf\":\"𝕏\",\"xopf\":\"𝕩\",\"xoplus\":\"⨁\",\"xotime\":\"⨂\",\"xrarr\":\"⟶\",\"xrArr\":\"⟹\",\"Xscr\":\"𝒳\",\"xscr\":\"𝓍\",\"xsqcup\":\"⨆\",\"xuplus\":\"⨄\",\"xutri\":\"△\",\"xvee\":\"⋁\",\"xwedge\":\"⋀\",\"Yacute\":\"Ý\",\"yacute\":\"ý\",\"YAcy\":\"Я\",\"yacy\":\"я\",\"Ycirc\":\"Ŷ\",\"ycirc\":\"ŷ\",\"Ycy\":\"Ы\",\"ycy\":\"ы\",\"yen\":\"¥\",\"Yfr\":\"𝔜\",\"yfr\":\"𝔶\",\"YIcy\":\"Ї\",\"yicy\":\"ї\",\"Yopf\":\"𝕐\",\"yopf\":\"𝕪\",\"Yscr\":\"𝒴\",\"yscr\":\"𝓎\",\"YUcy\":\"Ю\",\"yucy\":\"ю\",\"yuml\":\"ÿ\",\"Yuml\":\"Ÿ\",\"Zacute\":\"Ź\",\"zacute\":\"ź\",\"Zcaron\":\"Ž\",\"zcaron\":\"ž\",\"Zcy\":\"З\",\"zcy\":\"з\",\"Zdot\":\"Ż\",\"zdot\":\"ż\",\"zeetrf\":\"ℨ\",\"ZeroWidthSpace\":\"​\",\"Zeta\":\"Ζ\",\"zeta\":\"ζ\",\"zfr\":\"𝔷\",\"Zfr\":\"ℨ\",\"ZHcy\":\"Ж\",\"zhcy\":\"ж\",\"zigrarr\":\"⇝\",\"zopf\":\"𝕫\",\"Zopf\":\"ℤ\",\"Zscr\":\"𝒵\",\"zscr\":\"𝓏\",\"zwj\":\"‍\",\"zwnj\":\"‌\"}");
 
 /***/ }),
-/* 262 */
+/* 257 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"Aacute\":\"Á\",\"aacute\":\"á\",\"Acirc\":\"Â\",\"acirc\":\"â\",\"acute\":\"´\",\"AElig\":\"Æ\",\"aelig\":\"æ\",\"Agrave\":\"À\",\"agrave\":\"à\",\"amp\":\"&\",\"AMP\":\"&\",\"Aring\":\"Å\",\"aring\":\"å\",\"Atilde\":\"Ã\",\"atilde\":\"ã\",\"Auml\":\"Ä\",\"auml\":\"ä\",\"brvbar\":\"¦\",\"Ccedil\":\"Ç\",\"ccedil\":\"ç\",\"cedil\":\"¸\",\"cent\":\"¢\",\"copy\":\"©\",\"COPY\":\"©\",\"curren\":\"¤\",\"deg\":\"°\",\"divide\":\"÷\",\"Eacute\":\"É\",\"eacute\":\"é\",\"Ecirc\":\"Ê\",\"ecirc\":\"ê\",\"Egrave\":\"È\",\"egrave\":\"è\",\"ETH\":\"Ð\",\"eth\":\"ð\",\"Euml\":\"Ë\",\"euml\":\"ë\",\"frac12\":\"½\",\"frac14\":\"¼\",\"frac34\":\"¾\",\"gt\":\">\",\"GT\":\">\",\"Iacute\":\"Í\",\"iacute\":\"í\",\"Icirc\":\"Î\",\"icirc\":\"î\",\"iexcl\":\"¡\",\"Igrave\":\"Ì\",\"igrave\":\"ì\",\"iquest\":\"¿\",\"Iuml\":\"Ï\",\"iuml\":\"ï\",\"laquo\":\"«\",\"lt\":\"<\",\"LT\":\"<\",\"macr\":\"¯\",\"micro\":\"µ\",\"middot\":\"·\",\"nbsp\":\" \",\"not\":\"¬\",\"Ntilde\":\"Ñ\",\"ntilde\":\"ñ\",\"Oacute\":\"Ó\",\"oacute\":\"ó\",\"Ocirc\":\"Ô\",\"ocirc\":\"ô\",\"Ograve\":\"Ò\",\"ograve\":\"ò\",\"ordf\":\"ª\",\"ordm\":\"º\",\"Oslash\":\"Ø\",\"oslash\":\"ø\",\"Otilde\":\"Õ\",\"otilde\":\"õ\",\"Ouml\":\"Ö\",\"ouml\":\"ö\",\"para\":\"¶\",\"plusmn\":\"±\",\"pound\":\"£\",\"quot\":\"\\\"\",\"QUOT\":\"\\\"\",\"raquo\":\"»\",\"reg\":\"®\",\"REG\":\"®\",\"sect\":\"§\",\"shy\":\"­\",\"sup1\":\"¹\",\"sup2\":\"²\",\"sup3\":\"³\",\"szlig\":\"ß\",\"THORN\":\"Þ\",\"thorn\":\"þ\",\"times\":\"×\",\"Uacute\":\"Ú\",\"uacute\":\"ú\",\"Ucirc\":\"Û\",\"ucirc\":\"û\",\"Ugrave\":\"Ù\",\"ugrave\":\"ù\",\"uml\":\"¨\",\"Uuml\":\"Ü\",\"uuml\":\"ü\",\"Yacute\":\"Ý\",\"yacute\":\"ý\",\"yen\":\"¥\",\"yuml\":\"ÿ\"}");
 
 /***/ }),
-/* 263 */
+/* 258 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"amp\":\"&\",\"apos\":\"'\",\"gt\":\">\",\"lt\":\"<\",\"quot\":\"\\\"\"}");
 
 /***/ }),
-/* 264 */
+/* 259 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31135,8 +28944,21 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-var decode_json_1 = __importDefault(__webpack_require__(265));
-// modified version of https://github.com/mathiasbynens/he/blob/master/src/he.js#L94-L119
+var decode_json_1 = __importDefault(__webpack_require__(260));
+// Adapted from https://github.com/mathiasbynens/he/blob/master/src/he.js#L94-L119
+var fromCodePoint = 
+// eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+String.fromCodePoint ||
+    function (codePoint) {
+        var output = "";
+        if (codePoint > 0xffff) {
+            codePoint -= 0x10000;
+            output += String.fromCharCode(((codePoint >>> 10) & 0x3ff) | 0xd800);
+            codePoint = 0xdc00 | (codePoint & 0x3ff);
+        }
+        output += String.fromCharCode(codePoint);
+        return output;
+    };
 function decodeCodePoint(codePoint) {
     if ((codePoint >= 0xd800 && codePoint <= 0xdfff) || codePoint > 0x10ffff) {
         return "\uFFFD";
@@ -31144,26 +28966,19 @@ function decodeCodePoint(codePoint) {
     if (codePoint in decode_json_1.default) {
         codePoint = decode_json_1.default[codePoint];
     }
-    var output = "";
-    if (codePoint > 0xffff) {
-        codePoint -= 0x10000;
-        output += String.fromCharCode(((codePoint >>> 10) & 0x3ff) | 0xd800);
-        codePoint = 0xdc00 | (codePoint & 0x3ff);
-    }
-    output += String.fromCharCode(codePoint);
-    return output;
+    return fromCodePoint(codePoint);
 }
 exports.default = decodeCodePoint;
 
 
 /***/ }),
-/* 265 */
+/* 260 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"0\":65533,\"128\":8364,\"130\":8218,\"131\":402,\"132\":8222,\"133\":8230,\"134\":8224,\"135\":8225,\"136\":710,\"137\":8240,\"138\":352,\"139\":8249,\"140\":338,\"142\":381,\"145\":8216,\"146\":8217,\"147\":8220,\"148\":8221,\"149\":8226,\"150\":8211,\"151\":8212,\"152\":732,\"153\":8482,\"154\":353,\"155\":8250,\"156\":339,\"158\":382,\"159\":376}");
 
 /***/ }),
-/* 266 */
+/* 261 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31172,15 +28987,40 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.escape = exports.encodeHTML = exports.encodeXML = void 0;
-var xml_json_1 = __importDefault(__webpack_require__(263));
+exports.escapeUTF8 = exports.escape = exports.encodeNonAsciiHTML = exports.encodeHTML = exports.encodeXML = void 0;
+var xml_json_1 = __importDefault(__webpack_require__(258));
 var inverseXML = getInverseObj(xml_json_1.default);
 var xmlReplacer = getInverseReplacer(inverseXML);
-exports.encodeXML = getInverse(inverseXML, xmlReplacer);
-var entities_json_1 = __importDefault(__webpack_require__(261));
+/**
+ * Encodes all non-ASCII characters, as well as characters not valid in XML
+ * documents using XML entities.
+ *
+ * If a character has no equivalent entity, a
+ * numeric hexadecimal reference (eg. `&#xfc;`) will be used.
+ */
+exports.encodeXML = getASCIIEncoder(inverseXML);
+var entities_json_1 = __importDefault(__webpack_require__(256));
 var inverseHTML = getInverseObj(entities_json_1.default);
 var htmlReplacer = getInverseReplacer(inverseHTML);
+/**
+ * Encodes all entities and non-ASCII characters in the input.
+ *
+ * This includes characters that are valid ASCII characters in HTML documents.
+ * For example `#` will be encoded as `&num;`. To get a more compact output,
+ * consider using the `encodeNonAsciiHTML` function.
+ *
+ * If a character has no equivalent entity, a
+ * numeric hexadecimal reference (eg. `&#xfc;`) will be used.
+ */
 exports.encodeHTML = getInverse(inverseHTML, htmlReplacer);
+/**
+ * Encodes all non-ASCII characters, as well as characters not valid in HTML
+ * documents using HTML entities.
+ *
+ * If a character has no equivalent entity, a
+ * numeric hexadecimal reference (eg. `&#xfc;`) will be used.
+ */
+exports.encodeNonAsciiHTML = getASCIIEncoder(inverseHTML);
 function getInverseObj(obj) {
     return Object.keys(obj)
         .sort()
@@ -31221,10 +29061,24 @@ function getInverseReplacer(inverse) {
     multiple.unshift("[" + single.join("") + "]");
     return new RegExp(multiple.join("|"), "g");
 }
+// /[^\0-\x7F]/gu
 var reNonASCII = /(?:[\x80-\uD7FF\uE000-\uFFFF]|[\uD800-\uDBFF][\uDC00-\uDFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?:[^\uD800-\uDBFF]|^)[\uDC00-\uDFFF])/g;
+var getCodePoint = 
+// eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+String.prototype.codePointAt != null
+    ? // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+        function (str) { return str.codePointAt(0); }
+    : // http://mathiasbynens.be/notes/javascript-encoding#surrogate-formulae
+        function (c) {
+            return (c.charCodeAt(0) - 0xd800) * 0x400 +
+                c.charCodeAt(1) -
+                0xdc00 +
+                0x10000;
+        };
 function singleCharReplacer(c) {
-    // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-    return "&#x" + c.codePointAt(0).toString(16).toUpperCase() + ";";
+    return "&#x" + (c.length > 1 ? getCodePoint(c) : c.charCodeAt(0))
+        .toString(16)
+        .toUpperCase() + ";";
 }
 function getInverse(inverse, re) {
     return function (data) {
@@ -31233,23 +29087,47 @@ function getInverse(inverse, re) {
             .replace(reNonASCII, singleCharReplacer);
     };
 }
-var reXmlChars = getInverseReplacer(inverseXML);
+var reEscapeChars = new RegExp(xmlReplacer.source + "|" + reNonASCII.source, "g");
+/**
+ * Encodes all non-ASCII characters, as well as characters not valid in XML
+ * documents using numeric hexadecimal reference (eg. `&#xfc;`).
+ *
+ * Have a look at `escapeUTF8` if you want a more concise output at the expense
+ * of reduced transportability.
+ *
+ * @param data String to escape.
+ */
 function escape(data) {
-    return data
-        .replace(reXmlChars, singleCharReplacer)
-        .replace(reNonASCII, singleCharReplacer);
+    return data.replace(reEscapeChars, singleCharReplacer);
 }
 exports.escape = escape;
+/**
+ * Encodes all characters not valid in XML documents using numeric hexadecimal
+ * reference (eg. `&#xfc;`).
+ *
+ * Note that the output will be character-set dependent.
+ *
+ * @param data String to escape.
+ */
+function escapeUTF8(data) {
+    return data.replace(xmlReplacer, singleCharReplacer);
+}
+exports.escapeUTF8 = escapeUTF8;
+function getASCIIEncoder(obj) {
+    return function (data) {
+        return data.replace(reEscapeChars, function (c) { return obj[c] || singleCharReplacer(c); });
+    };
+}
 
 
 /***/ }),
-/* 267 */
+/* 262 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"elementNames\":{\"altglyph\":\"altGlyph\",\"altglyphdef\":\"altGlyphDef\",\"altglyphitem\":\"altGlyphItem\",\"animatecolor\":\"animateColor\",\"animatemotion\":\"animateMotion\",\"animatetransform\":\"animateTransform\",\"clippath\":\"clipPath\",\"feblend\":\"feBlend\",\"fecolormatrix\":\"feColorMatrix\",\"fecomponenttransfer\":\"feComponentTransfer\",\"fecomposite\":\"feComposite\",\"feconvolvematrix\":\"feConvolveMatrix\",\"fediffuselighting\":\"feDiffuseLighting\",\"fedisplacementmap\":\"feDisplacementMap\",\"fedistantlight\":\"feDistantLight\",\"fedropshadow\":\"feDropShadow\",\"feflood\":\"feFlood\",\"fefunca\":\"feFuncA\",\"fefuncb\":\"feFuncB\",\"fefuncg\":\"feFuncG\",\"fefuncr\":\"feFuncR\",\"fegaussianblur\":\"feGaussianBlur\",\"feimage\":\"feImage\",\"femerge\":\"feMerge\",\"femergenode\":\"feMergeNode\",\"femorphology\":\"feMorphology\",\"feoffset\":\"feOffset\",\"fepointlight\":\"fePointLight\",\"fespecularlighting\":\"feSpecularLighting\",\"fespotlight\":\"feSpotLight\",\"fetile\":\"feTile\",\"feturbulence\":\"feTurbulence\",\"foreignobject\":\"foreignObject\",\"glyphref\":\"glyphRef\",\"lineargradient\":\"linearGradient\",\"radialgradient\":\"radialGradient\",\"textpath\":\"textPath\"},\"attributeNames\":{\"definitionurl\":\"definitionURL\",\"attributename\":\"attributeName\",\"attributetype\":\"attributeType\",\"basefrequency\":\"baseFrequency\",\"baseprofile\":\"baseProfile\",\"calcmode\":\"calcMode\",\"clippathunits\":\"clipPathUnits\",\"diffuseconstant\":\"diffuseConstant\",\"edgemode\":\"edgeMode\",\"filterunits\":\"filterUnits\",\"glyphref\":\"glyphRef\",\"gradienttransform\":\"gradientTransform\",\"gradientunits\":\"gradientUnits\",\"kernelmatrix\":\"kernelMatrix\",\"kernelunitlength\":\"kernelUnitLength\",\"keypoints\":\"keyPoints\",\"keysplines\":\"keySplines\",\"keytimes\":\"keyTimes\",\"lengthadjust\":\"lengthAdjust\",\"limitingconeangle\":\"limitingConeAngle\",\"markerheight\":\"markerHeight\",\"markerunits\":\"markerUnits\",\"markerwidth\":\"markerWidth\",\"maskcontentunits\":\"maskContentUnits\",\"maskunits\":\"maskUnits\",\"numoctaves\":\"numOctaves\",\"pathlength\":\"pathLength\",\"patterncontentunits\":\"patternContentUnits\",\"patterntransform\":\"patternTransform\",\"patternunits\":\"patternUnits\",\"pointsatx\":\"pointsAtX\",\"pointsaty\":\"pointsAtY\",\"pointsatz\":\"pointsAtZ\",\"preservealpha\":\"preserveAlpha\",\"preserveaspectratio\":\"preserveAspectRatio\",\"primitiveunits\":\"primitiveUnits\",\"refx\":\"refX\",\"refy\":\"refY\",\"repeatcount\":\"repeatCount\",\"repeatdur\":\"repeatDur\",\"requiredextensions\":\"requiredExtensions\",\"requiredfeatures\":\"requiredFeatures\",\"specularconstant\":\"specularConstant\",\"specularexponent\":\"specularExponent\",\"spreadmethod\":\"spreadMethod\",\"startoffset\":\"startOffset\",\"stddeviation\":\"stdDeviation\",\"stitchtiles\":\"stitchTiles\",\"surfacescale\":\"surfaceScale\",\"systemlanguage\":\"systemLanguage\",\"tablevalues\":\"tableValues\",\"targetx\":\"targetX\",\"targety\":\"targetY\",\"textlength\":\"textLength\",\"viewbox\":\"viewBox\",\"viewtarget\":\"viewTarget\",\"xchannelselector\":\"xChannelSelector\",\"ychannelselector\":\"yChannelSelector\",\"zoomandpan\":\"zoomAndPan\"}}");
 
 /***/ }),
-/* 268 */
+/* 263 */
 /***/ (function(module, exports) {
 
 var getChildren = exports.getChildren = function(elem){
@@ -31279,7 +29157,7 @@ exports.getName = function(elem){
 
 
 /***/ }),
-/* 269 */
+/* 264 */
 /***/ (function(module, exports) {
 
 exports.removeElement = function(elem){
@@ -31362,10 +29240,10 @@ exports.prepend = function(elem, prev){
 
 
 /***/ }),
-/* 270 */
+/* 265 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isTag = __webpack_require__(256).isTag;
+var isTag = __webpack_require__(251).isTag;
 
 module.exports = {
 	filter: filter,
@@ -31463,10 +29341,10 @@ function findAll(test, rootElems){
 
 
 /***/ }),
-/* 271 */
+/* 266 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ElementType = __webpack_require__(256);
+var ElementType = __webpack_require__(251);
 var isTag = exports.isTag = ElementType.isTag;
 
 exports.testElement = function(options, element){
@@ -31556,7 +29434,7 @@ exports.getElementsByTagType = function(type, element, recurse, limit){
 
 
 /***/ }),
-/* 272 */
+/* 267 */
 /***/ (function(module, exports) {
 
 // removeSubsets
@@ -31703,7 +29581,7 @@ exports.uniqueSort = function(nodes) {
 
 
 /***/ }),
-/* 273 */
+/* 268 */
 /***/ (function(module, exports) {
 
 module.exports = {
@@ -31716,7 +29594,7 @@ module.exports = {
 };
 
 /***/ }),
-/* 274 */
+/* 269 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /*
@@ -31725,12 +29603,12 @@ module.exports = {
 
 module.exports = compile;
 
-var parse = __webpack_require__(275).parse;
-var BaseFuncs = __webpack_require__(273);
-var sortRules = __webpack_require__(278);
-var procedure = __webpack_require__(279);
-var Rules = __webpack_require__(280);
-var Pseudos = __webpack_require__(282);
+var parse = __webpack_require__(270).parse;
+var BaseFuncs = __webpack_require__(268);
+var sortRules = __webpack_require__(273);
+var procedure = __webpack_require__(274);
+var Rules = __webpack_require__(275);
+var Pseudos = __webpack_require__(277);
 var trueFunc = BaseFuncs.trueFunc;
 var falseFunc = BaseFuncs.falseFunc;
 
@@ -31941,7 +29819,7 @@ compile.Pseudos = Pseudos;
 
 
 /***/ }),
-/* 275 */
+/* 270 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31954,18 +29832,22 @@ var __createBinding = (this && this.__createBinding) || (Object.create ? (functi
     o[k2] = m[k];
 }));
 var __exportStar = (this && this.__exportStar) || function(m, exports) {
-    for (var p in m) if (p !== "default" && !exports.hasOwnProperty(p)) __createBinding(exports, m, p);
+    for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
+};
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-__exportStar(__webpack_require__(276), exports);
-var parse_1 = __webpack_require__(276);
-Object.defineProperty(exports, "parse", { enumerable: true, get: function () { return parse_1.default; } });
-var stringify_1 = __webpack_require__(277);
-Object.defineProperty(exports, "stringify", { enumerable: true, get: function () { return stringify_1.default; } });
+exports.stringify = exports.parse = void 0;
+__exportStar(__webpack_require__(271), exports);
+var parse_1 = __webpack_require__(271);
+Object.defineProperty(exports, "parse", { enumerable: true, get: function () { return __importDefault(parse_1).default; } });
+var stringify_1 = __webpack_require__(272);
+Object.defineProperty(exports, "stringify", { enumerable: true, get: function () { return __importDefault(stringify_1).default; } });
 
 
 /***/ }),
-/* 276 */
+/* 271 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31974,8 +29856,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.default = parse;
 var reName = /^[^\\]?(?:\\(?:[\da-f]{1,6}\s?|.)|[\w\-\u00b0-\uFFFF])+/;
 var reEscape = /\\([\da-f]{1,6}\s?|(\s)|.)/gi;
-//modified version of https://github.com/jquery/sizzle/blob/master/src/sizzle.js#L87
-var reAttr = /^\s*((?:\\.|[\w\u00b0-\uFFFF-])+)\s*(?:(\S?)=\s*(?:(['"])([^]*?)\3|(#?(?:\\.|[\w\u00b0-\uFFFF-])*)|)|)\s*(i)?\]/;
+// Modified version of https://github.com/jquery/sizzle/blob/master/src/sizzle.js#L87
+var reAttr = /^\s*((?:\\.|[\w\u00b0-\uFFFF-])+)\s*(?:(\S?)=\s*(?:(['"])((?:[^\\]|\\[^])*?)\3|(#?(?:\\.|[\w\u00b0-\uFFFF-])*)|)|)\s*(i)?\]/;
 var actionTypes = {
     undefined: "exists",
     "": "equals",
@@ -31996,11 +29878,18 @@ var attribSelectors = {
     "#": ["id", "equals"],
     ".": ["class", "element"],
 };
-//pseudos, whose data-property is parsed as well
-var unpackPseudos = new Set(["has", "not", "matches"]);
+// Pseudos, whose data property is parsed as well.
+var unpackPseudos = new Set([
+    "has",
+    "not",
+    "matches",
+    "is",
+    "host",
+    "host-context",
+]);
 var stripQuotesFromPseudos = new Set(["contains", "icontains"]);
 var quotes = new Set(['"', "'"]);
-//unescape function taken from https://github.com/jquery/sizzle/blob/master/src/sizzle.js#L152
+// Unescape function taken from https://github.com/jquery/sizzle/blob/master/src/sizzle.js#L152
 function funescape(_, escaped, escapedWhitespace) {
     var high = parseInt(escaped, 16) - 0x10000;
     // NaN means non-codepoint
@@ -32027,6 +29916,8 @@ function parse(selector, options) {
     return subselects;
 }
 function parseSelector(subselects, selector, options) {
+    var _a, _b;
+    if (options === void 0) { options = {}; }
     var tokens = [];
     var sawWS = false;
     function getName() {
@@ -32082,7 +29973,7 @@ function parseSelector(subselects, selector, options) {
                 tokens.push({ type: "universal" });
             }
             else if (firstChar in attribSelectors) {
-                var _a = attribSelectors[firstChar], name_1 = _a[0], action = _a[1];
+                var _c = attribSelectors[firstChar], name_1 = _c[0], action = _c[1];
                 selector = selector.substr(1);
                 tokens.push({
                     type: "attribute",
@@ -32094,24 +29985,22 @@ function parseSelector(subselects, selector, options) {
             }
             else if (firstChar === "[") {
                 selector = selector.substr(1);
-                var data = selector.match(reAttr);
-                if (!data) {
+                var attributeMatch = selector.match(reAttr);
+                if (!attributeMatch) {
                     throw new Error("Malformed attribute selector: " + selector);
                 }
-                selector = selector.substr(data[0].length);
-                var name_2 = unescapeCSS(data[1]);
-                if (!options ||
-                    ("lowerCaseAttributeNames" in options
-                        ? options.lowerCaseAttributeNames
-                        : !options.xmlMode)) {
+                var completeSelector = attributeMatch[0], baseName = attributeMatch[1], actionType = attributeMatch[2], _d = attributeMatch[4], quotedValue = _d === void 0 ? "" : _d, _e = attributeMatch[5], value = _e === void 0 ? quotedValue : _e, ignoreCase = attributeMatch[6];
+                selector = selector.substr(completeSelector.length);
+                var name_2 = unescapeCSS(baseName);
+                if ((_a = options.lowerCaseAttributeNames) !== null && _a !== void 0 ? _a : !options.xmlMode) {
                     name_2 = name_2.toLowerCase();
                 }
                 tokens.push({
                     type: "attribute",
                     name: name_2,
-                    action: actionTypes[data[2]],
-                    value: unescapeCSS(data[4] || data[5] || ""),
-                    ignoreCase: !!data[6],
+                    action: actionTypes[actionType],
+                    value: unescapeCSS(value),
+                    ignoreCase: !!ignoreCase,
                 });
             }
             else if (firstChar === ":") {
@@ -32126,7 +30015,7 @@ function parseSelector(subselects, selector, options) {
                 selector = selector.substr(1);
                 var name_3 = getName().toLowerCase();
                 var data = null;
-                if (selector.charAt(0) === "(") {
+                if (selector.startsWith("(")) {
                     if (unpackPseudos.has(name_3)) {
                         var quot = selector.charAt(1);
                         var quoted = quotes.has(quot);
@@ -32134,14 +30023,14 @@ function parseSelector(subselects, selector, options) {
                         data = [];
                         selector = parseSelector(data, selector, options);
                         if (quoted) {
-                            if (selector.charAt(0) !== quot) {
+                            if (!selector.startsWith(quot)) {
                                 throw new Error("Unmatched quotes in :" + name_3);
                             }
                             else {
                                 selector = selector.substr(1);
                             }
                         }
-                        if (selector.charAt(0) !== ")") {
+                        if (!selector.startsWith(")")) {
                             throw new Error("Missing closing parenthesis in :" + name_3 + " (" + selector + ")");
                         }
                         selector = selector.substr(1);
@@ -32150,11 +30039,14 @@ function parseSelector(subselects, selector, options) {
                         var pos = 1;
                         var counter = 1;
                         for (; counter > 0 && pos < selector.length; pos++) {
-                            if (selector.charAt(pos) === "(" && !isEscaped(pos))
+                            if (selector.charAt(pos) === "(" &&
+                                !isEscaped(pos)) {
                                 counter++;
+                            }
                             else if (selector.charAt(pos) === ")" &&
-                                !isEscaped(pos))
+                                !isEscaped(pos)) {
                                 counter--;
+                            }
                         }
                         if (counter) {
                             throw new Error("Parenthesis not matched");
@@ -32174,10 +30066,7 @@ function parseSelector(subselects, selector, options) {
             }
             else if (reName.test(selector)) {
                 var name_4 = getName();
-                if (!options ||
-                    ("lowerCaseTags" in options
-                        ? options.lowerCaseTags
-                        : !options.xmlMode)) {
+                if ((_b = options.lowerCaseTags) !== null && _b !== void 0 ? _b : !options.xmlMode) {
                     name_4 = name_4.toLowerCase();
                 }
                 tokens.push({ type: "tag", name: name_4 });
@@ -32204,11 +30093,18 @@ function addToken(subselects, tokens) {
 
 
 /***/ }),
-/* 277 */
+/* 272 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
+var __spreadArrays = (this && this.__spreadArrays) || function () {
+    for (var s = 0, i = 0, il = arguments.length; i < il; i++) s += arguments[i].length;
+    for (var r = Array(s), k = 0, i = 0; i < il; i++)
+        for (var a = arguments[i], j = 0, jl = a.length; j < jl; j++, k++)
+            r[k] = a[j];
+    return r;
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 var actionTypes = {
     equals: "",
@@ -32219,6 +30115,15 @@ var actionTypes = {
     not: "!",
     hyphen: "|",
 };
+var charsToEscape = new Set(__spreadArrays(Object.keys(actionTypes)
+    .map(function (typeKey) { return actionTypes[typeKey]; })
+    .filter(Boolean), [
+    ":",
+    "[",
+    "]",
+    " ",
+    "\\",
+]));
 function stringify(token) {
     return token.map(stringifySubselector).join(", ");
 }
@@ -32267,18 +30172,18 @@ function stringifyToken(token) {
                 return "." + escapeName(token.value);
             }
             return "[" + escapeName(token.name) + actionTypes[token.action] + "='" + escapeName(token.value) + "'" + (token.ignoreCase ? "i" : "") + "]";
-        default:
-            throw new Error("Unknown type");
     }
 }
 function escapeName(str) {
-    //TODO
-    return str;
+    return str
+        .split("")
+        .map(function (c) { return (charsToEscape.has(c) ? "\\" + c : c); })
+        .join("");
 }
 
 
 /***/ }),
-/* 278 */
+/* 273 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = sortByProcedure;
@@ -32289,7 +30194,7 @@ module.exports = sortByProcedure;
 	(some types of selectors are faster than others)
 */
 
-var procedure = __webpack_require__(279);
+var procedure = __webpack_require__(274);
 
 var attributes = {
     __proto__: null,
@@ -32364,17 +30269,17 @@ function getProcedure(token) {
 
 
 /***/ }),
-/* 279 */
+/* 274 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"universal\":50,\"tag\":30,\"attribute\":1,\"pseudo\":0,\"descendant\":-1,\"child\":-1,\"parent\":-1,\"sibling\":-1,\"adjacent\":-1}");
 
 /***/ }),
-/* 280 */
+/* 275 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var attributes = __webpack_require__(281);
-var Pseudos = __webpack_require__(282);
+var attributes = __webpack_require__(276);
+var Pseudos = __webpack_require__(277);
 
 /*
 	all available rules
@@ -32493,10 +30398,10 @@ module.exports = {
 
 
 /***/ }),
-/* 281 */
+/* 276 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var falseFunc = __webpack_require__(273).falseFunc;
+var falseFunc = __webpack_require__(268).falseFunc;
 
 //https://github.com/slevithan/XRegExp/blob/master/src/xregexp.js#L469
 var reChars = /[-[\]{}()*+?.,\\^$|#\s]/g;
@@ -32689,7 +30594,7 @@ module.exports = {
 
 
 /***/ }),
-/* 282 */
+/* 277 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /*
@@ -32705,9 +30610,9 @@ module.exports = {
 	  they need to return a boolean
 */
 
-var getNCheck = __webpack_require__(283);
-var BaseFuncs = __webpack_require__(273);
-var attributes = __webpack_require__(281);
+var getNCheck = __webpack_require__(278);
+var BaseFuncs = __webpack_require__(268);
+var attributes = __webpack_require__(276);
 var trueFunc = BaseFuncs.trueFunc;
 var falseFunc = BaseFuncs.falseFunc;
 
@@ -33148,11 +31053,11 @@ module.exports = {
 
 
 /***/ }),
-/* 283 */
+/* 278 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var parse = __webpack_require__(284),
-    compile = __webpack_require__(285);
+var parse = __webpack_require__(279),
+    compile = __webpack_require__(280);
 
 module.exports = function nthCheck(formula){
 	return compile(parse(formula));
@@ -33162,7 +31067,7 @@ module.exports.parse = parse;
 module.exports.compile = compile;
 
 /***/ }),
-/* 284 */
+/* 279 */
 /***/ (function(module, exports) {
 
 module.exports = parse;
@@ -33208,12 +31113,12 @@ function parse(formula){
 
 
 /***/ }),
-/* 285 */
+/* 280 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = compile;
 
-var BaseFuncs = __webpack_require__(273),
+var BaseFuncs = __webpack_require__(268),
     trueFunc  = BaseFuncs.trueFunc,
     falseFunc = BaseFuncs.falseFunc;
 
@@ -33253,26 +31158,25 @@ function compile(parsed){
 }
 
 /***/ }),
-/* 286 */
+/* 281 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "normalizeRendererContext", function() { return normalizeRendererContext; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Layer; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(74);
+/* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(69);
 /* harmony import */ var sprite_animator__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(sprite_animator__WEBPACK_IMPORTED_MODULE_1__);
 /* harmony import */ var gl_matrix__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(1);
-/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(68);
-/* harmony import */ var _group__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(250);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(213);
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(218);
+/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(63);
+/* harmony import */ var _group__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(245);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(208);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(213);
+const _excluded = ["duration"];
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
 
 
 
@@ -33284,31 +31188,29 @@ const defaultOptions = {
   antialias: true,
   autoRender: true,
   alpha: true // for wx-miniprogram
-
 };
-
 const _autoRender = Symbol('autoRender');
-
 const _renderer = Symbol('renderer');
-
 const _timeline = Symbol('timeline');
-
 const _prepareRender = Symbol('prepareRender');
-
 const _tickRender = Symbol('tickRender');
-
 const _pass = Symbol('pass');
-
 const _fbo = Symbol('fbo');
-
 const _tickers = Symbol('tickers');
-
 const _layerTransformInvert = Symbol('layerTransformInvert');
-
+function normalizeRendererContext(renderer) {
+  if (!renderer || !renderer.options) return null;
+  let contextType = '2d';
+  if (renderer.glRenderer) {
+    contextType = renderer.isWebGL2 ? 'webgl2' : 'webgl';
+  }
+  renderer.options.contextType = contextType;
+  renderer.options.webgl2 = contextType === 'webgl2';
+  return contextType;
+}
 class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
   constructor(options = {}) {
     super();
-
     if (!options.canvas) {
       const {
         width,
@@ -33324,20 +31226,18 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       if (canvas.contextType) options.contextType = canvas.contextType;
       options.canvas = canvas;
     }
-
     const canvas = options.canvas;
     const opts = Object.assign({}, defaultOptions, options);
     this[_autoRender] = opts.autoRender;
     delete options.autoRender;
-
     const _Renderer = opts.Renderer || _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Renderer"];
-
-    this[_renderer] = new _Renderer(canvas, opts); // if(canvas.__gl__) {
+    this[_renderer] = new _Renderer(canvas, opts);
+    normalizeRendererContext(this[_renderer]);
+    // if(canvas.__gl__) {
     //   // fix blendFunc for node-canvas-webgl
     //   const gl = canvas.__gl__;
     //   gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     // }
-
     this.options = options;
     this.id = options.id;
     this[_pass] = [];
@@ -33347,58 +31247,46 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     this.__mouseCapturedTarget = null;
     this[_layerTransformInvert] = null;
   }
-
   get autoRender() {
     return this[_autoRender];
   }
-
   get displayRatio() {
     if (this.parent && this.parent.options) {
       return this.parent.options.displayRatio;
     }
-
     return 1.0;
   }
-
   get height() {
     const {
       height
     } = this.getResolution();
     return height / this.displayRatio;
   }
-
   get gl() {
     if (this.renderer.glRenderer) {
       return this.renderer.glRenderer.gl;
     }
-
     return null;
   }
+
   /* override */
-
-
   get layer() {
     return this;
   }
-
   get offscreen() {
     return !!this.options.offscreen || this.canvas._offscreen;
   }
-
   get pass() {
     return this[_pass];
   }
-
   get prepareRender() {
     return this[_prepareRender] ? this[_prepareRender] : Promise.resolve();
   }
+
   /* override */
-
-
   get renderer() {
     return this[_renderer];
   }
-
   get renderOffset() {
     if (this.parent && this.parent.options) {
       const {
@@ -33407,21 +31295,17 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       } = this.parent.options;
       return [left, top];
     }
-
     return [this.options.left | 0, this.options.top | 0];
   }
-
   get timeline() {
     return this[_timeline];
   }
-
   get width() {
     const {
       width
     } = this.getResolution();
     return width / this.displayRatio;
   }
-
   get localMatrix() {
     const {
       x,
@@ -33429,36 +31313,30 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     } = this.attributes;
     return [1, 0, 0, 1, x, y];
   }
-
   get layerTransformInvert() {
     if (this[_layerTransformInvert]) return this[_layerTransformInvert];
     const m = this.transformMatrix;
-
     if (m[0] === 1 && m[1] === 0 && m[2] === 0 && m[3] === 1 && m[4] === 0 && m[5] === 0) {
       return null;
     }
-
     this[_layerTransformInvert] = gl_matrix__WEBPACK_IMPORTED_MODULE_2__["mat2d"].invert(Array.of(0, 0, 0, 0, 0, 0), m);
     return this[_layerTransformInvert];
   }
-
   forceContextLoss() {
     const gl = this.renderer.glRenderer;
-
     if (gl) {
       const ext = gl.getExtension('WEBGL_lose_context');
-
       if (ext) {
         ext.loseContext();
         return true;
       }
     }
-
     return false;
-  } // isPointCollision(x, y) {
+  }
+
+  // isPointCollision(x, y) {
   //   return true;
   // }
-
 
   addPass({
     vertex,
@@ -33481,42 +31359,33 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       const mesh = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Mesh2D"](figure);
       mesh.setUniforms(uniforms);
       mesh.setProgram(program);
-
       this[_pass].push(mesh);
-
       this.forceUpdate();
       return mesh;
     }
-
     return null;
-  } // delete unused texture to release memory.
+  }
 
-
+  // delete unused texture to release memory.
   deleteTexture(image) {
     return Object(_utils_texture__WEBPACK_IMPORTED_MODULE_6__["deleteTexture"])(image, this.renderer);
   }
+
   /* override */
-
-
   dispatchPointerEvent(event) {
     const type = event.type;
-
     if (type === 'mousedown' || type === 'mouseup' || type === 'mousemove') {
       const capturedTarget = this.__mouseCapturedTarget;
-
       if (capturedTarget) {
         if (capturedTarget.layer === this) {
           capturedTarget.dispatchEvent(event);
           return true;
         }
-
         this.__mouseCapturedTarget = null;
       }
     }
-
     let x, y;
     const layerTransformInvert = this.layerTransformInvert;
-
     if (layerTransformInvert) {
       x = event.x;
       y = event.y;
@@ -33546,9 +31415,7 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         }
       });
     }
-
     const ret = super.dispatchPointerEvent(event);
-
     if (layerTransformInvert) {
       Object.defineProperties(event, {
         layerX: {
@@ -33569,12 +31436,10 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         }
       });
     }
-
     return ret;
   }
+
   /* override */
-
-
   forceUpdate() {
     if (!this[_prepareRender]) {
       if (this.parent && this.parent.hasOffscreenCanvas) {
@@ -33590,7 +31455,6 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         let _requestID = null;
         const prepareRender = new Promise(resolve => {
           _resolve = resolve;
-
           if (this[_autoRender]) {
             _requestID = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__["requestAnimationFrame"])(() => {
               delete prepareRender._requestID;
@@ -33604,32 +31468,26 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       }
     }
   }
-
   getFBO() {
     const renderer = this.renderer.glRenderer;
     const {
       width,
       height
     } = this.getResolution();
-
     if (renderer && (!this[_fbo] || this[_fbo].width !== width || this[_fbo].height !== height)) {
       this[_fbo] = {
         width,
         height,
         target: renderer.createFBO(),
         buffer: renderer.createFBO(),
-
         swap() {
           [this.target, this.buffer] = [this.buffer, this.target];
         }
-
       };
       return this[_fbo];
     }
-
     return this[_fbo] ? this[_fbo] : null;
   }
-
   updateGlobalTransform() {
     if (this.layerTransformInvert) {
       const renderer = this.renderer;
@@ -33639,21 +31497,17 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       renderer.setGlobalTransform(...gl_matrix__WEBPACK_IMPORTED_MODULE_2__["mat2d"].multiply(mOut, globalMatrix, this.transformMatrix));
     }
   }
+
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     super.onPropertyChange(key, newValue, oldValue);
-
     if (key === 'zIndex') {
       this.canvas.style.zIndex = newValue;
     }
-
     if (key === 'transform' || key === 'translate' || key === 'rotate' || key === 'scale' || key === 'skew') {
       const m = this[_layerTransformInvert];
       this[_layerTransformInvert] = null;
       this.updateGlobalTransform();
-
       if (m && !this.layerTransformInvert) {
         // unit matrix, recover globalMatrix
         const renderer = this.renderer;
@@ -33662,36 +31516,28 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       }
     }
   }
-
   _prepareRenderFinished() {
     if (this[_prepareRender]) {
       if (this[_prepareRender]._requestID) {
         Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__["cancelAnimationFrame"])(this[_prepareRender]._requestID);
       }
-
       this[_prepareRender]._resolve();
-
       delete this[_prepareRender];
     }
   }
-
   render({
     clear = true
   } = {}) {
     const fbo = this[_pass].length ? this.getFBO() : null;
-
     if (fbo) {
       this.renderer.glRenderer.bindFBO(fbo.target);
     }
-
     if (clear) this[_renderer].clear();
     const meshes = this.draw();
-
     if (meshes && meshes.length) {
       this.renderer.drawMeshes(meshes);
       if (this.canvas.draw) this.canvas.draw();
     }
-
     if (fbo) {
       const renderer = this.renderer.glRenderer;
       const len = this[_pass].length;
@@ -33700,7 +31546,6 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         height
       } = this.getResolution();
       const rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
-
       this[_pass].forEach((pass, idx) => {
         pass.blend = true;
         pass.setTexture(fbo.target.texture, {
@@ -33710,18 +31555,14 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
           fbo.swap();
           renderer.bindFBO(fbo.target);
         }
-
         this[_renderer].clear();
-
         this.renderer.drawMeshes([pass]);
       });
     }
-
     this._prepareRenderFinished();
   }
+
   /* override */
-
-
   setResolution({
     width,
     height
@@ -33735,34 +31576,28 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       width: w,
       height: h
     } = this.getResolution();
-
     if (w !== width || h !== height) {
       super.setResolution({
         width,
         height
       });
-
       if (this.canvas) {
         this.canvas.width = width;
         this.canvas.height = height;
         if (renderer.updateResolution) renderer.updateResolution();
       }
-
       this.attributes.size = [width, height];
-
       if (this[_pass].length) {
         this[_pass].forEach(pass => {
           const figure = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["Figure2D"]();
           figure.rect(0, 0, width / this.displayRatio, height / this.displayRatio);
           pass.contours = figure.contours;
         });
-      } // this.dispatchEvent({type: 'resolutionchange', width, height});
-
+      }
+      // this.dispatchEvent({type: 'resolutionchange', width, height});
     }
-
     const [left, top] = this.renderOffset;
     const displayRatio = this.displayRatio;
-
     if (offsetLeft !== left || offsetTop !== top || previousDisplayRatio !== displayRatio) {
       // console.log(displayRatio, this.parent);
       renderer.setGlobalTransform(displayRatio, 0, 0, displayRatio, left, top);
@@ -33772,33 +31607,28 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       this.forceUpdate();
     }
   }
+
   /**
    * tick(handler, {originTime = 0, playbackRate = 1.0, duration = Infinity})
    * @param {*} handler
    * @param {*} options
    */
-
-
   tick(handler = null, _ref = {}) {
     let {
-      duration = Infinity
-    } = _ref,
-        timelineOptions = _objectWithoutProperties(_ref, ["duration"]);
-
+        duration = Infinity
+      } = _ref,
+      timelineOptions = _objectWithoutProperties(_ref, _excluded);
     // this._prepareRenderFinished();
     const t = this.timeline.fork(timelineOptions);
     const layer = this;
     this[_tickers] = this[_tickers] || [];
-
     this[_tickers].push({
       handler,
       duration
     });
-
     const update = () => {
       let _resolve = null;
       let _requestID = null;
-
       const _update = () => {
         // const ret = handler ? handler(t.currentTime, p) : null;
         const ret = this[_tickers].map(({
@@ -33812,35 +31642,29 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
             p
           };
         });
-
         if (!layer[_tickRender]) {
           layer[_tickRender] = Promise.resolve().then(() => {
             if (layer[_autoRender]) layer.render();
             delete layer[_tickRender];
-
             for (let i = ret.length - 1; i >= 0; i--) {
               const {
                 value,
                 p
               } = ret[i];
-
               if (value === false || p >= 1.0) {
                 this[_tickers].splice(i, 1);
               }
             }
-
             if (this[_tickers].length > 0) {
               update();
             }
           });
         }
       };
-
       if (this[_prepareRender] && this[_prepareRender]._type !== 'ticker') {
         Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__["cancelAnimationFrame"])(this[_prepareRender]._requestID);
         delete this[_prepareRender];
       }
-
       if (!this[_prepareRender]) {
         const prepareRender = new Promise(resolve => {
           _resolve = resolve;
@@ -33852,17 +31676,14 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         this[_prepareRender] = prepareRender;
       }
     };
-
     update();
   }
-
   toGlobalPos(x, y) {
     if (this.layerTransformInvert) {
       const m = this.transformMatrix;
       x = m[0] * x + m[2] * y + m[4];
       y = m[1] * x + m[3] * y + m[5];
     }
-
     const {
       width,
       height
@@ -33876,7 +31697,6 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     y *= displayRatio;
     return [x, y];
   }
-
   toLocalPos(x, y) {
     const {
       width,
@@ -33890,84 +31710,72 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     x /= displayRatio;
     y /= displayRatio;
     const m = this.layerTransformInvert;
-
     if (m) {
       x = m[0] * x + m[2] * y + m[4];
       y = m[1] * x + m[3] * y + m[5];
     }
-
     return [x, y];
   }
-
 }
 _document__WEBPACK_IMPORTED_MODULE_5__["default"].registerNode(Layer, 'layer');
 
 /***/ }),
-/* 287 */
+/* 282 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return SpriteSvg; });
-/* harmony import */ var _sprite__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(224);
-/* harmony import */ var _attribute_spritesvg__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(288);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(213);
-/* harmony import */ var _selector__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(252);
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(72);
+/* harmony import */ var _sprite__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(219);
+/* harmony import */ var _attribute_spritesvg__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(283);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(208);
+/* harmony import */ var _selector__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(247);
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(67);
+const _excluded = ["svgText"];
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
-
-function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 
 
 
- // This class only avaliable for browser
+
+
+// This class only avaliable for browser
 
 const namespace = 'http://www.w3.org/2000/svg';
 const setAttribute = Symbol.for('spritejs_setAttribute');
-
 const _root = Symbol('root');
-
 const _updateTextureTask = Symbol('task');
-
 function updateTexture(svgNode, flexible = true) {
   const root = svgNode[_root];
-
   if (root && root.children[0]) {
     const svg = svgNode.svg;
     const displayRatio = svgNode.layer ? svgNode.layer.displayRatio : 1;
-
     if (!svg.hasAttribute('data-original-width')) {
       let w = svg.getAttribute('width');
       w = w ? Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_4__["sizeToPixel"])(w) : 300;
       let h = svg.getAttribute('height');
       h = h ? Object(_utils_attribute_value__WEBPACK_IMPORTED_MODULE_4__["sizeToPixel"])(h) : 150;
-
       if (!svg.hasAttribute('viewBox')) {
         svg.setAttribute('viewBox', `0 0 ${Math.round(w)} ${Math.round(h)}`);
       }
-
       svg.setAttribute('data-original-width', w);
       svg.setAttribute('data-original-height', h);
     }
-
     let width = svgNode.attributes.width || Number(svg.getAttribute('data-original-width'));
     let height = svgNode.attributes.height || Number(svg.getAttribute('data-original-height'));
     width *= displayRatio;
     height *= displayRatio;
-
     if (flexible && svgNode.attributes.flexible) {
       const scale = svgNode.attributes.scale[0];
       width *= scale;
       height *= scale;
       svg.setAttribute('width', width);
       svg.setAttribute('height', height);
-
       if (width && height && svgNode.textureImage) {
         const imgWidth = svgNode.textureImage.width;
         const imgHeight = svgNode.textureImage.height;
@@ -33985,11 +31793,9 @@ function updateTexture(svgNode, flexible = true) {
         });
         const textureURL = URL.createObjectURL(blob);
         const img = new Image();
-
         img.onload = function () {
           if (img.width && img.height) {
             svgNode.attributes[setAttribute]('texture', img);
-
             if (svgNode.attributes.flexible) {
               svgNode.attributes.textureRect = null;
             }
@@ -33997,27 +31803,22 @@ function updateTexture(svgNode, flexible = true) {
             svgNode.attributes[setAttribute]('texture', null);
           }
         };
-
         img.src = textureURL;
       });
     }
   }
 }
-
 class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
   constructor(attrs = {}) {
     if (typeof attrs === 'string') attrs = {
       svgText: attrs
     };
-
     let {
-      svgText
-    } = attrs,
-        _attrs = _objectWithoutProperties(attrs, ["svgText"]);
-
+        svgText
+      } = attrs,
+      _attrs = _objectWithoutProperties(attrs, _excluded);
     super(_attrs);
     this[_root] = document.createElement('div');
-
     if (svgText) {
       this[_root].innerHTML = svgText;
       const svg = this[_root].children[0];
@@ -34032,14 +31833,12 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
         svgText = null;
       }
     }
-
     if (!svgText) {
       const svg = document.createElementNS(namespace, 'svg');
       svg.setAttribute('xmlns', namespace);
-
       this[_root].appendChild(svg);
-    } // updateTexture(this);
-
+    }
+    // updateTexture(this);
 
     if (typeof MutationObserver === 'function') {
       const observer = new MutationObserver(mutationsList => {
@@ -34054,25 +31853,20 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
       this.observer = observer;
     }
   }
-
   get children() {
     return [this.svg];
   }
-
   get childNodes() {
     return [this.svg];
   }
-
   get svg() {
     if (this[_root]) {
       return this[_root].children[0];
     }
-
     return null;
   }
+
   /* override */
-
-
   setResolution({
     width,
     height
@@ -34083,13 +31877,11 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
     });
     updateTexture(this);
   }
+
   /* override */
-
-
   dispatchPointerEvent(event) {
     // 派发事件给 svg 元素，但是目前只支持派发给 svg 根元素，不支持派发给子元素
     const ret = super.dispatchPointerEvent(event);
-
     if (ret && this.attributes.passEvents && typeof MouseEvent === 'function') {
       const {
         x,
@@ -34102,10 +31894,8 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
       offsetX = (offsetX + anchor[0] * cz[0]) / 2;
       offsetY = (offsetY + anchor[1] * cz[1]) / 2;
       const type = event.type;
-
       if (type === originalEvent.type) {
         let newEvent = null;
-
         if (originalEvent instanceof MouseEvent) {
           newEvent = new MouseEvent(type, {
             screenX: offsetX,
@@ -34130,16 +31920,13 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
         } else if (originalEvent instanceof TouchEvent) {
           let originalTouch = null;
           const pointers = originalEvent.changedTouches || [originalEvent];
-
           for (let i = 0; i < pointers.length; i++) {
             const pointer = pointers[i];
-
             if (event.identifier === pointer.identifier) {
               originalTouch = pointer;
               break;
             }
           }
-
           if (originalTouch) {
             const newTouch = new Touch({
               identifier: originalTouch.identifier,
@@ -34167,68 +31954,53 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
         } else {
           newEvent = originalEvent;
         }
-
         if (newEvent) this.svg.dispatchEvent(newEvent);
       }
     }
-
     return ret;
   }
-
   getElementById(id) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelector"])(`#${id}`, this);
   }
-
   getElementsByClassName(className) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelectorAll"])(`.${className}`, this);
   }
-
   getElementsByName(name) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelectorAll"])(`[name="${name}"]`, this);
   }
-
   getElementsByTagName(tagName) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelectorAll"])(tagName, this);
   }
-
   querySelector(selector) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelector"])(selector, this);
   }
-
   querySelectorAll(selector) {
     return Object(_selector__WEBPACK_IMPORTED_MODULE_3__["querySelectorAll"])(selector, this);
   }
+
   /* override */
-
-
   onPropertyChange(key, newValue, oldValue) {
     super.onPropertyChange(key, newValue, oldValue);
-
     if (key === 'flexible') {
       updateTexture(this);
     }
-
     if (this.attributes.flexible && (key === 'width' || key === 'height' || key === 'scale' || key === 'transform')) {
       updateTexture(this);
     }
   }
-
 }
-
 _defineProperty(SpriteSvg, "Attr", _attribute_spritesvg__WEBPACK_IMPORTED_MODULE_1__["default"]);
-
 _document__WEBPACK_IMPORTED_MODULE_2__["default"].registerNode(SpriteSvg, 'spritesvg');
 
 /***/ }),
-/* 288 */
+/* 283 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return SpriteSvg; });
-/* harmony import */ var _sprite__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(225);
+/* harmony import */ var _sprite__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(220);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const setAttribute = Symbol.for('spritejs_setAttribute');
@@ -34240,53 +32012,43 @@ class SpriteSvg extends _sprite__WEBPACK_IMPORTED_MODULE_0__["default"] {
       passEvents: false,
       flexible: false
     });
-  } // readonly
+  }
 
-
+  // readonly
   get texture() {
     return this[getAttribute]('texture');
   }
-
   set texture(value) {} // eslint-disable-line no-empty-function
-
 
   get passEvents() {
     return this[getAttribute]('passEvents');
   }
-
   set passEvents(value) {
     return this[setAttribute]('passEvents', value);
   }
-
   get flexible() {
     return this[getAttribute]('flexible');
   }
-
   set flexible(value) {
     return this[setAttribute]('flexible', value);
   }
-
 }
 
 /***/ }),
-/* 289 */
+/* 284 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
-function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); if (enumerableOnly) symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; }); keys.push.apply(keys, symbols); } return keys; }
-
-function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i] != null ? arguments[i] : {}; if (i % 2) { ownKeys(Object(source), true).forEach(function (key) { _defineProperty(target, key, source[key]); }); } else if (Object.getOwnPropertyDescriptors) { Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)); } else { ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } } return target; }
-
-function _defineProperty(obj, key, value) { if (key in obj) { Object.defineProperty(obj, key, { value: value, enumerable: true, configurable: true, writable: true }); } else { obj[key] = value; } return obj; }
-
-
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 
 const _inited = Symbol('inited');
-
 let LayerWorker = null; // eslint-disable-line import/no-mutable-exports
 
 if (typeof Worker === 'function') {
@@ -34295,10 +32057,8 @@ if (typeof Worker === 'function') {
       if (options.worker === true) {
         options.worker = `./${options.id}.worker.js`;
       }
-
       super(options.worker);
       this.options = options;
-
       if (!options.canvas) {
         const {
           width,
@@ -34311,14 +32071,11 @@ if (typeof Worker === 'function') {
         if (canvas.dataset) canvas.dataset.layerId = options.id;
         options.canvas = canvas;
       }
-
       this.canvas = options.canvas;
     }
-
     get id() {
       return this.options.id;
     }
-
     setResolution({
       width,
       height
@@ -34328,9 +32085,7 @@ if (typeof Worker === 'function') {
         this.canvas.height = height;
         const options = this.options;
         const offscreenCanvas = options.canvas.transferControlToOffscreen();
-
         const opts = _objectSpread({}, options);
-
         delete opts.container;
         opts.canvas = offscreenCanvas;
         this.postMessage({
@@ -34343,10 +32098,10 @@ if (typeof Worker === 'function') {
           type: 'resolution_change',
           width,
           height
-        }); // throw new Error('Cannot change resolution of layer-worker.');
+        });
+        // throw new Error('Cannot change resolution of layer-worker.');
       }
     }
-
     getResolution() {
       if (this.canvas) {
         const {
@@ -34358,22 +32113,18 @@ if (typeof Worker === 'function') {
           height
         };
       }
-
       return {
         width: 300,
         height: 150
       };
     }
-
     remove() {
       if (this.parent && this.parent.removeChild) {
         this.parent.removeChild(this);
         return true;
       }
-
       return false;
     }
-
     connect(parent, zOrder) {
       Object.defineProperty(this, 'parent', {
         value: parent,
@@ -34386,12 +32137,10 @@ if (typeof Worker === 'function') {
         configurable: true
       });
     }
-
     disconnect() {
       delete this.parent;
       delete this.zOrder;
     }
-
     dispatchPointerEvent(event) {
       this.postMessage({
         type: 'event',
@@ -34410,29 +32159,27 @@ if (typeof Worker === 'function') {
         }
       });
     }
-
   };
 }
-
 /* harmony default export */ __webpack_exports__["default"] = (LayerWorker);
 
 /***/ }),
-/* 290 */
+/* 285 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* WEBPACK VAR INJECTION */(function(global) {/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Scene; });
 /* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
-/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(68);
-/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
-/* harmony import */ var _layer__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(286);
-/* harmony import */ var _layer_worker__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(289);
-/* harmony import */ var _group__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(250);
-/* harmony import */ var _event_pointer_events__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(291);
-/* harmony import */ var _event_event__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(214);
-/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(218);
-/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(213);
+/* harmony import */ var _utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(63);
+/* harmony import */ var _node__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(65);
+/* harmony import */ var _layer__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(281);
+/* harmony import */ var _layer_worker__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(284);
+/* harmony import */ var _group__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(245);
+/* harmony import */ var _event_pointer_events__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(286);
+/* harmony import */ var _event_event__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(209);
+/* harmony import */ var _utils_texture__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(213);
+/* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(208);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
@@ -34444,20 +32191,15 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
-
-
 const _enteredTargets = Symbol('enteredTargets');
-
 function wrapLayer(layer) {
   // append dom element
   layer.id = layer.id || `_layer${Math.random().toString(36).slice(2, 12)}`;
-
   if (!layer.dataset) {
     layer.dataset = {};
   }
-
-  layer.dataset.layerId = layer.id; // fixed layer replacer
-
+  layer.dataset.layerId = layer.id;
+  // fixed layer replacer
   layer.connect = (parent, zOrder) => {
     layer.parent = parent;
     Object.defineProperty(layer, 'zOrder', {
@@ -34466,47 +32208,36 @@ function wrapLayer(layer) {
       configurable: true
     });
   };
-
   layer.disconnect = parent => {
     delete layer.zOrder;
   };
-
   layer.canvas = layer;
-
   layer.getResolution = () => {
     return {
       width: 0,
       height: 0
     };
   };
-
   layer.setResolution = () => false;
-
   layer.options = {
     handleEvent: false
   };
   return layer;
 }
-
 function getRefCanvas(scene, layer) {
   const children = scene.children;
   let ref = null;
-
   for (let i = 0; i < children.length; i++) {
     const child = children[i];
-
     if (layer === child || ref != null) {
       ref = child;
     }
-
     if (ref && ref !== layer && !ref.offscreen) {
       return ref.canvas;
     }
   }
-
   return null;
 }
-
 function drawImage(layer, offscreenLayer) {
   const [left, top] = layer.renderOffset;
   const {
@@ -34516,22 +32247,18 @@ function drawImage(layer, offscreenLayer) {
   const displayRatio = layer.displayRatio;
   layer.renderer.drawImage(offscreenLayer.canvas, -left / displayRatio, -top / displayRatio, width / displayRatio, height / displayRatio);
 }
-
 const touchEventCapturedTargets = {};
-
 function delegateEvents(scene) {
   const events = ['mousedown', 'mouseup', 'mousemove', 'mousewheel', 'wheel', 'touchstart', 'touchend', 'touchmove', 'touchcancel', 'click', 'dblclick', 'longpress', 'tap', 'contextmenu'];
   const container = scene.container;
   container.addEventListener('mouseleave', event => {
     const enteredTargets = scene[_enteredTargets];
-
     if (enteredTargets.size) {
       const leaveEvent = new _event_event__WEBPACK_IMPORTED_MODULE_7__["default"]('mouseleave');
       leaveEvent.setOriginalEvent(event);
       [...enteredTargets].forEach(target => {
         target.dispatchEvent(leaveEvent);
       });
-
       scene[_enteredTargets].clear();
     }
   }, {
@@ -34553,7 +32280,6 @@ function delegateEvents(scene) {
       pointerEvents.forEach(evt => {
         // evt.scene = scene;
         const id = evt.identifier;
-
         if (evt.type === 'touchmove' || evt.type === 'touchend') {
           const capturedTarget = touchEventCapturedTargets[id];
           if (capturedTarget) capturedTarget.dispatchEvent(evt);
@@ -34561,18 +32287,15 @@ function delegateEvents(scene) {
         } else {
           for (let i = layers.length - 1; i >= 0; i--) {
             const layer = layers[i];
-
             if (layer.options.handleEvent !== false) {
               const ret = layer.dispatchPointerEvent(evt);
               if (ret && evt.target !== layer) break;else evt.cancelBubble = false; // prepare passing to next layer
             }
           }
-
           if (evt.target === layers[0]) {
             // trigger event on top layer
             for (let i = layers.length - 1; i >= 0; i--) {
               const layer = layers[i];
-
               if (layer.options.handleEvent !== false) {
                 evt.target = layer;
                 break;
@@ -34580,26 +32303,20 @@ function delegateEvents(scene) {
             }
           }
         }
-
         const target = evt.target;
-
         if (evt.type === 'touchstart') {
           touchEventCapturedTargets[id] = evt.target; // set captured event target
         }
-
         if (evt.type === 'mousemove') {
           const enteredTargets = scene[_enteredTargets];
           let enterSet;
-
           if (target) {
             const ancestors = target.ancestors || [];
             enterSet = new Set([target, ...ancestors]);
           } else {
             enterSet = new Set();
           }
-
           const entries = Object.entries(event);
-
           if (!enteredTargets.has(target)) {
             if (target) {
               const enterEvent = new _event_event__WEBPACK_IMPORTED_MODULE_7__["default"]('mouseenter');
@@ -34610,7 +32327,6 @@ function delegateEvents(scene) {
               enteredTargets.add(target);
               target.dispatchEvent(enterEvent);
               const ancestors = target.ancestors;
-
               if (ancestors) {
                 ancestors.forEach(ancestor => {
                   if (ancestor instanceof _node__WEBPACK_IMPORTED_MODULE_2__["default"] && !enteredTargets.has(ancestor)) {
@@ -34621,7 +32337,6 @@ function delegateEvents(scene) {
               }
             }
           }
-
           const leaveEvent = new _event_event__WEBPACK_IMPORTED_MODULE_7__["default"]('mouseleave');
           leaveEvent.setOriginalEvent(event);
           entries.forEach(([key, value]) => {
@@ -34640,7 +32355,6 @@ function delegateEvents(scene) {
     });
   });
 }
-
 function setViewport(options, canvas) {
   if (canvas && canvas.style) {
     let {
@@ -34655,10 +32369,10 @@ function setViewport(options, canvas) {
     } = container;
     width = width || clientWidth;
     height = height || clientHeight;
-
     if (mode === 'static') {
       canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`; // canvas.style.top = '50%';
+      canvas.style.height = `${height}px`;
+      // canvas.style.top = '50%';
       // canvas.style.left = '50%';
       // canvas.style.transform = 'translate(-50%, -50%)';
       // canvas.style.webkitTransform = 'translate(-50%, -50%)';
@@ -34672,9 +32386,7 @@ function setViewport(options, canvas) {
     }
   }
 }
-
 const _offscreenLayerCount = Symbol('offscreenLayerCount');
-
 class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
   /**
     width
@@ -34683,7 +32395,6 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
    */
   constructor(options = {}) {
     super();
-
     if (!options.container) {
       if (typeof _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["ENV"].Container === 'function') {
         options.container = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["ENV"].Container(options.width || 300, options.height || 150);
@@ -34691,35 +32402,28 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
         throw new Error('No container specified.');
       }
     }
-
     this.container = options.container;
-
     if (this.container.style) {
       if (!this.container.style.overflow) {
         this.container.style.overflow = 'hidden';
       }
-
       if (!this.container.style.position) {
         this.container.style.position = 'relative';
       }
     }
-
     this.options = options;
     options.displayRatio = options.displayRatio || 1.0;
     options.mode = options.mode || 'scale';
     options.left = 0;
     options.top = 0;
     options.autoResize = options.autoResize !== false;
-
     if (options.autoResize) {
       let self; // cross platform
-
       if (typeof globalThis !== 'undefined') {
         self = globalThis;
       } else {
         self = typeof window !== 'undefined' ? window : global;
       }
-
       if (self.addEventListener) {
         const that = this;
         self.addEventListener('resize', function listener() {
@@ -34731,92 +32435,73 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
         });
       }
     }
-
     this[_enteredTargets] = new Set();
     this.setResolution(options);
     delegateEvents(this);
     this[_offscreenLayerCount] = 0;
   }
-
   get hasOffscreenCanvas() {
     return this[_offscreenLayerCount] > 0;
   }
-
   set displayRatio(value) {
     const oldValue = this.options.displayRatio;
-
     if (oldValue !== value) {
       this.options.displayRatio = value;
       this.resize();
     }
   }
-
   get displayRatio() {
     return this.options.displayRatio;
   }
-
   set height(value) {
     const oldValue = this.options.height;
-
     if (oldValue !== value) {
       this.options.height = value;
       this.resize();
     }
   }
-
   get height() {
     return this.options.height;
   }
-
   set mode(value) {
     const oldValue = this.options.mode;
-
     if (oldValue !== value) {
       this.options.mode = value;
       this.resize();
     }
   }
-
   get mode() {
     return this.options.mode;
   }
-
   set width(value) {
     const oldValue = this.options.width;
-
     if (oldValue !== value) {
       this.options.width = value;
       this.resize();
     }
   }
-
   get width() {
     return this.options.width;
   }
+
   /* override */
-
-
   appendChild(layer) {
     if (!(layer instanceof _layer__WEBPACK_IMPORTED_MODULE_3__["default"]) && !(layer instanceof _layer_worker__WEBPACK_IMPORTED_MODULE_4__["default"])) {
       wrapLayer(layer);
     }
-
     const ret = super.appendChild(layer);
     const canvas = layer.canvas;
-
     if (!layer.offscreen) {
       this.container.appendChild(canvas);
     } else {
       this[_offscreenLayerCount]++;
     }
-
     setViewport(this.options, canvas);
     layer.setResolution(this.getResolution());
     return ret;
   }
+
   /* override */
-
-
   forceUpdate() {
     if (this.hasOffscreenCanvas && !this._requestID) {
       this._requestID = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_1__["requestAnimationFrame"])(() => {
@@ -34825,58 +32510,47 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
       });
     }
   }
+
   /* override */
-
-
   insertBefore(layer, ref) {
     if (!(layer instanceof _layer__WEBPACK_IMPORTED_MODULE_3__["default"]) && !(layer instanceof _layer_worker__WEBPACK_IMPORTED_MODULE_4__["default"])) {
       wrapLayer(layer);
     }
-
     const ret = super.insertBefore(layer, ref);
     const canvas = layer.canvas;
-
     if (!layer.offscreen) {
       const refChild = getRefCanvas(this, layer);
       this.container.insertBefore(canvas, refChild);
     }
-
     setViewport(this.options, canvas);
     layer.setResolution(this.getResolution());
     return ret;
   }
-
   layer(id = 'default', options = {}) {
     options = Object.assign({}, this.options, options);
     options.id = id;
     const layers = this.orderedChildren;
-
     for (let i = 0; i < layers.length; i++) {
       if (layers[i].id === id) return layers[i];
     }
-
     const worker = options.worker;
     let layer;
-
     if (worker) {
       layer = new _layer_worker__WEBPACK_IMPORTED_MODULE_4__["default"](options);
     } else {
-      layer = new _layer__WEBPACK_IMPORTED_MODULE_3__["default"](options); // layer.id = id;
+      layer = new _layer__WEBPACK_IMPORTED_MODULE_3__["default"](options);
+      // layer.id = id;
     }
-
     this.appendChild(layer);
     return layer;
   }
-
   async preload(...resources) {
     const loaded = [],
-          tasks = [],
-          ret = [];
-
+      tasks = [],
+      ret = [];
     for (let i = 0; i < resources.length; i++) {
       const res = resources[i];
       let task;
-
       if (typeof res === 'string') {
         task = Object(_utils_texture__WEBPACK_IMPORTED_MODULE_8__["loadTexture"])(res);
       } else if (Array.isArray(res)) {
@@ -34889,12 +32563,9 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
         task = Object(_utils_texture__WEBPACK_IMPORTED_MODULE_8__["loadTexture"])(src, id);
       }
       /* istanbul ignore if  */
-
-
       if (!(task instanceof Promise)) {
         task = Promise.resolve(task);
       }
-
       tasks.push(task.then(r => {
         loaded.push(r);
         ret[i] = r;
@@ -34909,36 +32580,30 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
         this.dispatchEvent(preloadEvent);
       }));
     }
-
     await Promise.all(tasks);
     return ret;
   }
+
   /* override */
-
-
   removeChild(layer) {
     const ret = super.removeChild(layer);
-
     if (ret) {
       if (layer._prepareRenderFinished) layer._prepareRenderFinished();
       const canvas = layer.canvas;
       if (canvas && canvas.remove) canvas.remove();
       if (layer.offscreen) this[_offscreenLayerCount]--;
     }
-
     return ret;
-  } // for offscreen mode rendering
+  }
 
-
+  // for offscreen mode rendering
   render() {
     const layers = this.orderedChildren;
     let hostLayer = null;
     const offscreens = [];
-
     for (let i = 0; i < layers.length; i++) {
       const layer = layers[i];
       const hasOffscreens = offscreens.length > 0;
-
       if (layer instanceof _layer__WEBPACK_IMPORTED_MODULE_3__["default"] && !layer.offscreen) {
         if (!layer.autoRender) {
           if (hasOffscreens) {
@@ -34947,16 +32612,13 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
           }
         } else {
           hostLayer = layer;
-
           if (hasOffscreens) {
             layer.renderer.clear();
-
             for (let j = 0; j < offscreens.length; j++) {
               const ol = offscreens[j];
               ol.render();
               drawImage(layer, ol);
             }
-
             offscreens.length = 0;
             layer.render({
               clear: false
@@ -34978,25 +32640,21 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
       }
     }
   }
+
   /* override */
-
-
   replaceChild(layer, ref) {
     const ret = super.replaceChild(layer, ref);
     if (ref.canvas.remove) ref.canvas.remove();
     if (ref.offscreen) this[_offscreenLayerCount]--;
     const canvas = layer.canvas;
-
     if (!layer.offscreen) {
       const refChild = getRefCanvas(this, layer);
       this.container.insertBefore(canvas, refChild);
     }
-
     setViewport(this.options, canvas);
     layer.setResolution(this.getResolution());
     return ret;
   }
-
   resize() {
     const options = this.options;
     this.children.forEach(layer => {
@@ -35007,9 +32665,8 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
       type: 'resize'
     });
   }
+
   /* override */
-
-
   setResolution({
     width,
     height
@@ -35019,12 +32676,10 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
       clientWidth,
       clientHeight
     } = container;
-
     if (width == null || height == null) {
       width = width == null ? clientWidth : width;
       height = height == null ? clientHeight : height;
     }
-
     const {
       mode,
       displayRatio
@@ -35033,7 +32688,6 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
     height *= displayRatio;
     this.options.left = 0;
     this.options.top = 0;
-
     if (mode === 'stickyHeight' || mode === 'stickyLeft' || mode === 'stickyRight') {
       const w = width;
       width = clientWidth * height / clientHeight;
@@ -35045,19 +32699,16 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
       if (mode === 'stickyWidth') this.options.top = 0.5 * (height - h);
       if (mode === 'stickyBottom') this.options.top = height - h;
     }
-
     super.setResolution({
       width,
       height
     });
   }
-
   snapshot({
     offscreen = false,
     layers
   } = {}) {
     const _canvas = offscreen ? 'snapshotOffScreenCanvas' : 'snapshotCanvas';
-
     const {
       width,
       height
@@ -35065,32 +32716,25 @@ class Scene extends _group__WEBPACK_IMPORTED_MODULE_5__["default"] {
     this[_canvas] = this[_canvas] || _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["ENV"].createCanvas(width, height, {
       offscreen
     });
-
     const context = this[_canvas].getContext('2d');
+    layers = layers || this.orderedChildren;
 
-    layers = layers || this.orderedChildren; // context.clearRect(0, 0, width, height);
-
+    // context.clearRect(0, 0, width, height);
     this[_canvas].width = width;
     this[_canvas].height = height;
-
     for (let i = 0; i < layers.length; i++) {
       const layer = layers[i];
-
       if (!layer.options.ignoreSnapshot) {
         if (layer.render) layer.render();
         const canvas = layer.canvas;
-
         if (canvas && canvas !== layer) {
           context.drawImage(canvas, 0, 0, width, height);
         }
       }
     }
-
     return this[_canvas];
   }
-
 }
-
 if (typeof document !== 'undefined') {
   Scene.prototype.layer3d = function (id, options = {}) {
     const url = options.url || 'https://unpkg.com/sprite-extend-3d/dist/sprite-extend-3d.min.js';
@@ -35098,7 +32742,6 @@ if (typeof document !== 'undefined') {
       const el = document.createElement('script');
       el.async = false;
       el.src = url;
-
       el.onload = () => {
         try {
           resolve(this.layer3d(id, options));
@@ -35106,25 +32749,22 @@ if (typeof document !== 'undefined') {
           reject(ex);
         }
       };
-
       document.documentElement.appendChild(el);
     });
   };
 }
-
 _document__WEBPACK_IMPORTED_MODULE_9__["default"].registerNode(Scene, 'scene');
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(22)))
 
 /***/ }),
-/* 291 */
+/* 286 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return createPointerEvents; });
-/* harmony import */ var _event__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(214);
+/* harmony import */ var _event__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(209);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
-
 
 function createPointerEvents(originalEvent, {
   offsetTop = 0,
@@ -35142,7 +32782,6 @@ function createPointerEvents(originalEvent, {
   const resolutionWidth = originalEvent.target.width;
   const resolutionHeight = originalEvent.target.height;
   const pointers = originalEvent.changedTouches || [originalEvent];
-
   for (let i = 0; i < pointers.length; i++) {
     const pointer = pointers[i];
     const identifier = pointer.identifier;
@@ -35150,7 +32789,6 @@ function createPointerEvents(originalEvent, {
       clientX,
       clientY
     } = pointer;
-
     if (clientX != null && clientY != null) {
       originalCoordinates.push({
         x: Math.round((clientX | 0) - left),
@@ -35159,7 +32797,6 @@ function createPointerEvents(originalEvent, {
       });
     }
   }
-
   if (originalCoordinates.length <= 0) originalCoordinates.push({
     x,
     y
@@ -35170,7 +32807,6 @@ function createPointerEvents(originalEvent, {
       x = (originalCoordinate.x * resolutionWidth / viewportWidth - offsetLeft) / displayRatio;
       y = (originalCoordinate.y * resolutionHeight / viewportHeight - offsetTop) / displayRatio;
     }
-
     const event = new _event__WEBPACK_IMPORTED_MODULE_0__["default"](originalEvent);
     Object.defineProperties(event, {
       layerX: {
@@ -35202,6 +32838,175 @@ function createPointerEvents(originalEvent, {
     ret.push(event);
   });
   return ret;
+}
+
+/***/ }),
+/* 287 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return MaskHandle; });
+/* harmony import */ var _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(12);
+__webpack_require__(1).glMatrix.setMatrixArrayType(Array);
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+
+function unionRect(a, b) {
+  if (!a) return b && [...b];
+  if (!b) return a;
+  const x = Math.min(a[0], b[0]);
+  const y = Math.min(a[1], b[1]);
+  return [x, y, Math.max(a[0] + a[2], b[0] + b[2]) - x, Math.max(a[1] + a[3], b[1] + b[3]) - y];
+}
+class MaskHandle {
+  constructor(source, {
+    rect,
+    revision = 0,
+    singleChannelTexture = true,
+    textureSubImage2D = true
+  } = {}) {
+    if (!source || !rect || rect.length !== 4) {
+      throw new TypeError('MaskHandle requires a source and [x, y, width, height] rect.');
+    }
+    this.source = source;
+    this.rect = [...rect];
+    this.revision = revision;
+    this.textureSubImage2D = textureSubImage2D;
+    this.singleChannelTexture = singleChannelTexture;
+    this._textures = new Map();
+    this._dirtyRect = null;
+    this._stagingCanvas = null;
+  }
+  update({
+    rect,
+    dirtyRect
+  } = {}) {
+    if (rect) this.rect = [...rect];
+    this._dirtyRect = unionRect(this._dirtyRect, dirtyRect);
+    this.revision++;
+    return this;
+  }
+  getTexture(renderer) {
+    if (!renderer || !renderer.glRenderer) return null;
+    let state = this._textures.get(renderer);
+    if (!state) {
+      state = _objectSpread({
+        revision: this.revision
+      }, this._createTexture(renderer));
+      this._textures.set(renderer, state);
+    } else if (state.revision !== this.revision) {
+      this._upload(renderer.glRenderer.gl, state, this._dirtyRect);
+      state.revision = this.revision;
+    }
+    if ([...this._textures.values()].every(item => item.revision === this.revision)) {
+      this._dirtyRect = null;
+    }
+    return state.texture;
+  }
+  destroy(renderer) {
+    if (renderer) {
+      const state = this._textures.get(renderer);
+      if (state) {
+        renderer.deleteTexture(state.texture);
+        this._textures.delete(renderer);
+      }
+      return;
+    }
+    this._textures.forEach((state, owner) => {
+      owner.deleteTexture(state.texture);
+    });
+    this._textures.clear();
+  }
+  _createTexture(renderer) {
+    const gl = renderer.glRenderer.gl;
+    const useR8 = this.singleChannelTexture && renderer.isWebGL2 && gl.R8 != null;
+    if (!useR8) {
+      return {
+        texture: renderer.createTexture(this.source),
+        singleChannel: false
+      };
+    }
+    const texture = gl.createTexture();
+    try {
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, gl.RED, gl.UNSIGNED_BYTE, this.source);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      if (gl.getError() !== gl.NO_ERROR) throw new Error('R8 texture upload failed.');
+      texture._img = this.source;
+      texture.delete = () => gl.deleteTexture(texture);
+      return {
+        texture,
+        singleChannel: true
+      };
+    } catch (error) {
+      gl.deleteTexture(texture);
+      this.singleChannelTexture = false;
+      return {
+        texture: renderer.createTexture(this.source),
+        singleChannel: false
+      };
+    } finally {
+      gl.bindTexture(gl.TEXTURE_2D, null);
+    }
+  }
+  _upload(gl, state, dirtyRect) {
+    const {
+      texture,
+      singleChannel
+    } = state;
+    const activeTexture = gl.getParameter(gl.ACTIVE_TEXTURE);
+    const binding = gl.getParameter(gl.TEXTURE_BINDING_2D);
+    const flipY = gl.getParameter(gl.UNPACK_FLIP_Y_WEBGL);
+    gl.bindTexture(gl.TEXTURE_2D, texture);
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+    if (!this._uploadDirtyRect(gl, dirtyRect, singleChannel)) {
+      if (singleChannel) {
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, gl.RED, gl.UNSIGNED_BYTE, this.source);
+      } else {
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, this.source);
+      }
+    }
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, flipY);
+    gl.bindTexture(gl.TEXTURE_2D, binding);
+    gl.activeTexture(activeTexture);
+  }
+  _uploadDirtyRect(gl, dirtyRect, singleChannel) {
+    if (!this.textureSubImage2D || !dirtyRect) return false;
+    const [x, y, width, height] = this.rect;
+    const pixelX = Math.max(0, Math.floor((dirtyRect[0] - x) / width * this.source.width));
+    const pixelY = Math.max(0, Math.floor((dirtyRect[1] - y) / height * this.source.height));
+    const pixelRight = Math.min(this.source.width, Math.ceil((dirtyRect[0] + dirtyRect[2] - x) / width * this.source.width));
+    const pixelBottom = Math.min(this.source.height, Math.ceil((dirtyRect[1] + dirtyRect[3] - y) / height * this.source.height));
+    const pixelWidth = pixelRight - pixelX;
+    const pixelHeight = pixelBottom - pixelY;
+    if (pixelWidth <= 0 || pixelHeight <= 0) return true;
+    let staging = this._stagingCanvas;
+    if (!staging || staging.width !== pixelWidth || staging.height !== pixelHeight) {
+      staging = _mesh_js_core__WEBPACK_IMPORTED_MODULE_0__["ENV"].createCanvas(pixelWidth, pixelHeight, {
+        offscreen: true
+      });
+      this._stagingCanvas = staging;
+    }
+    const context = staging && staging.getContext('2d');
+    if (!context) return false;
+    context.clearRect(0, 0, pixelWidth, pixelHeight);
+    context.drawImage(this.source, pixelX, pixelY, pixelWidth, pixelHeight, 0, 0, pixelWidth, pixelHeight);
+    try {
+      gl.texSubImage2D(gl.TEXTURE_2D, 0, pixelX, this.source.height - pixelBottom, singleChannel ? gl.RED : gl.RGBA, gl.UNSIGNED_BYTE, staging);
+      return true;
+    } catch (error) {
+      this.textureSubImage2D = false;
+      return false;
+    }
+  }
 }
 
 /***/ })

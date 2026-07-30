@@ -66,7 +66,10 @@ module.exports = function (env = {}) {
       rules: [
         {
           test: /\.js$/,
-          exclude: /node_modules\/(?!@mesh.js|gl-renderer).*/,
+          exclude(modulePath) {
+            if(!modulePath.includes('node_modules')) return false;
+            return !/[\\/]node_modules[\\/](?:@mesh\.js[\\/]core|gl-renderer)[\\/]/.test(modulePath);
+          },
           use: {
             loader: 'babel-loader',
             options: babelConf,

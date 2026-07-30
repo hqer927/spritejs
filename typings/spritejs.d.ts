@@ -65,6 +65,22 @@ type AttrBorderRadius = 'borderRadius'
 type AttrPadding = 'padding'
 
 declare namespace spritejs {
+  export class MaskHandle {
+    constructor(source: CanvasImageSource, options: {
+      rect: [number, number, number, number],
+      revision?: number,
+      singleChannelTexture?: boolean,
+      textureSubImage2D?: boolean,
+    });
+    readonly source: CanvasImageSource;
+    readonly rect: [number, number, number, number];
+    readonly revision: number;
+    update(options?: {
+      rect?: [number, number, number, number],
+      dirtyRect?: [number, number, number, number],
+    }): this;
+    destroy(renderer?: any): void;
+  }
   /**
    * Sprite Node's Attributes.
    */
@@ -1690,6 +1706,10 @@ declare namespace spritejs {
      * Capture mouse pointer.
      */
     setMouseCapture(): void;
+    setMask(mask: MaskHandle, options?: {
+      rect?: [number, number, number, number],
+    }): this;
+    clearMask(): this;
     /**
      * Set custom WebGLProgram to the element.
      * @param program 

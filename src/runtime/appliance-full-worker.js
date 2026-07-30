@@ -9,3 +9,4 @@ export {default as Rect} from '../node/rect';
 export {default as Ellipse} from '../node/ellipse';
 export {default as Sprite} from '../node/sprite';
 export {default as Label} from '../node/label';
+export {default as MaskHandle} from '../mask';

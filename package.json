@@ -31,6 +31,7 @@
   },
   "scripts": {
     "test": "jest --coverage",
+    "test:mask": "node -r @babel/register test/mask.unit.js",
     "test:build": "jest --updateSnapshot --coverage",
     "test:coveralls": "jest --coverage --coverageReporters=text-lcov | coveralls",
     "start": "webpack-dev-server --env.server=examples --watch-poll",
@@ -38,7 +39,7 @@
     "compile:appliance": "rm -rf esm/* && babel src -d esm --no-babelrc --config-file ./.babelrc.appliance && node scripts/prepare-appliance-esm.js",
     "doc": "docsify serve ./docs",
     "documate:upload": "documate upload",
-    "build": "rm -rf dist/* && webpack --env.mode=none & webpack --env.mode=none --env.esnext & webpack --env.mode=none --env.esnext --env.module & webpack --env.mode=production & webpack --env.mode=production --env.esnext",
+    "build": "rm -rf dist/* && webpack --env.mode=none && webpack --env.mode=none --env.esnext && webpack --env.mode=none --env.esnext --env.module && webpack --env.mode=production && webpack --env.mode=production --env.esnext",
     "demo:dev": "demosify --serve",
     "demo:prod": "demosify --prod",
     "benchmark": "webpack-dev-server --watch-poll --env.server=benchmark",

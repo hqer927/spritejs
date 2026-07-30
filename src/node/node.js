@@ -20,6 +20,7 @@ const _display = Symbol('display');
 const _program = Symbol('program');
 const _shaderAttrs = Symbol('shaderAttrs');
 const _uniforms = Symbol('uniforms');
+const _mask = Symbol('mask');
 
 export default class Node {
   static Attr = Attr;
@@ -77,6 +78,11 @@ export default class Node {
       opacity *= this.parent.opacity;
     }
     return opacity;
+  }
+
+  get mask() {
+    if(this[_mask]) return {...this[_mask], owner: this};
+    return this.parent && this.parent.mask;
   }
 
   get parentNode() {
@@ -351,6 +357,7 @@ export default class Node {
 
     if(mesh) {
       applyFilters(mesh, this.filters);
+      this._applyMask(mesh);
       meshes.push(mesh);
       if(this[_program]) {
         mesh.setProgram(this[_program]);
@@ -450,6 +457,58 @@ export default class Node {
     if(this.layer) {
       this.layer.__mouseCapturedTarget = this;
     }
+  }
+
+  setMask(mask, options = {}) {
+    if(!mask) return this.clearMask();
+    this[_mask] = {handle: mask, rect: options.rect || mask.rect};
+    this.forceUpdate();
+    return this;
+  }
+
+  clearMask() {
+    this[_mask] = null;
+    this.forceUpdate();
+    return this;
+  }
+
+  _applyMask(mesh) {
+    const mask = this.mask;
+    const renderer = this.renderer;
+    if(!mask || !renderer || !renderer.glRenderer || this.attributes.clipPath) {
+      if(mesh.__spriteMaskApplied) {
+        mesh.setUniforms({u_clipSampler: null});
+        const data = mesh.meshData;
+        if(data.attributes) delete data.attributes.a_clipUV;
+        mesh.blend = mesh.__spriteMaskBlend;
+        delete mesh.__spriteMaskBlend;
+        mesh.__spriteMaskApplied = false;
+      }
+      return;
+    }
+    const texture = mask.handle.getTexture(renderer);
+    const rect = mask.rect;
+    if(!texture || !rect || rect[2] <= 0 || rect[3] <= 0) return;
+    const ownerInvert = mat2d.invert(mask.owner.renderMatrix);
+    if(!ownerInvert) return;
+    const relative = mat2d(ownerInvert) * mat2d(this.renderMatrix);
+    mesh.setUniforms({u_clipSampler: texture});
+    const data = mesh.meshData;
+    const positions = data.position0 || data.positions;
+    data.attributes = data.attributes || {};
+    data.attributes.a_clipUV = positions.map(([x, y]) => {
+      const localX = x * relative[0] + y * relative[2] + relative[4];
+      const localY = x * relative[1] + y * relative[3] + relative[5];
+      return [
+        (localX - rect[0]) / rect[2],
+        1 - (localY - rect[1]) / rect[3],
+      ];
+    });
+    if(!mesh.__spriteMaskApplied) {
+      mesh.__spriteMaskBlend = mesh.blend;
+    }
+    mesh.blend = true;
+    mesh.__spriteMaskApplied = true;
   }
 
   // layer.renderer.createProgram(fragmentShader, vertexShader, attributeOptions)

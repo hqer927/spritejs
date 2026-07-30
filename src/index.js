@@ -28,6 +28,7 @@ import SpriteSvg from './node/spritesvg';
 import LayerWorker from './node/layer-worker';
 import Scene from './node/scene';
 import ownerDocument from './document';
+import MaskHandle from './mask';
 
 import {parseColor, Gradient, Color} from './utils/color';
 import {sizeToPixel, toArray, toString, toNumber} from './utils/attribute_value';
@@ -56,6 +57,7 @@ export {
   Gradient,
   Group,
   Label,
+  MaskHandle,
   Layer,
   LayerWorker,
   Node,
