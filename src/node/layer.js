@@ -339,7 +339,7 @@ export default class Layer extends Group {
 
   _prepareRenderFinished() {
     if(this[_prepareRender]) {
-      if(this[_prepareRender]._requestID) {
+      if(this[_prepareRender]._requestID != null) {
         cancelAnimationFrame(this[_prepareRender]._requestID);
       }
       this[_prepareRender]._resolve();
@@ -347,35 +347,44 @@ export default class Layer extends Group {
     }
   }
 
-  render({clear = true} = {}) {
-    const fbo = this[_pass].length ? this.getFBO() : null;
-    if(fbo) {
-      this.renderer.glRenderer.bindFBO(fbo.target);
-    }
-    if(clear) this[_renderer].clear();
-    const meshes = this.draw();
-    if(meshes && meshes.length) {
-      this.renderer.drawMeshes(meshes);
-      if(this.canvas.draw) this.canvas.draw();
-    }
-    if(fbo) {
-      const renderer = this.renderer.glRenderer;
-      const len = this[_pass].length;
-      const {width, height} = this.getResolution();
-      const rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
-      this[_pass].forEach((pass, idx) => {
-        pass.blend = true;
-        pass.setTexture(fbo.target.texture, {rect});
-        if(idx === len - 1) renderer.bindFBO(null);
-        else {
-          fbo.swap();
-          renderer.bindFBO(fbo.target);
-        }
-        this[_renderer].clear();
-        this.renderer.drawMeshes([pass]);
-      });
-    }
+  cancelPendingRender() {
+    const hasPendingRender = !!this[_prepareRender];
     this._prepareRenderFinished();
+    return hasPendingRender;
+  }
+
+  render({clear = true} = {}) {
+    try {
+      const fbo = this[_pass].length ? this.getFBO() : null;
+      if(fbo) {
+        this.renderer.glRenderer.bindFBO(fbo.target);
+      }
+      if(clear) this[_renderer].clear();
+      const meshes = this.draw();
+      if(meshes && meshes.length) {
+        this.renderer.drawMeshes(meshes);
+        if(this.canvas.draw) this.canvas.draw();
+      }
+      if(fbo) {
+        const renderer = this.renderer.glRenderer;
+        const len = this[_pass].length;
+        const {width, height} = this.getResolution();
+        const rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
+        this[_pass].forEach((pass, idx) => {
+          pass.blend = true;
+          pass.setTexture(fbo.target.texture, {rect});
+          if(idx === len - 1) renderer.bindFBO(null);
+          else {
+            fbo.swap();
+            renderer.bindFBO(fbo.target);
+          }
+          this[_renderer].clear();
+          this.renderer.drawMeshes([pass]);
+        });
+      }
+    } finally {
+      this._prepareRenderFinished();
+    }
   }
 
   /* override */

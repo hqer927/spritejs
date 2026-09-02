@@ -1,6 +1,7 @@
 const assert = require('assert');
 const MaskHandle = require('../src/mask').default;
 const Node = require('../src/node/node').default;
+const Layer = require('../src/node/layer').default;
 const {normalizeRendererContext} = require('../src/node/layer');
 
 class MaskNode extends Node {
@@ -185,3 +186,46 @@ clippedNode.setMask(clipHandle);
 const clippedMesh = createMesh();
 clippedNode._applyMask(clippedMesh);
 assert.strictEqual(clippedMesh.blend, 'auto');
+
+class FakeLayerRenderer {
+  constructor(_canvas, options) {
+    this.options = options;
+    this.globalTransformMatrix = [1, 0, 0, 1, 0, 0];
+  }
+
+  setGlobalTransform(...matrix) {
+    this.globalTransformMatrix = matrix;
+  }
+
+  updateResolution() {}
+
+  clear() {}
+
+  drawMeshes() {}
+}
+
+async function verifyPendingRenderCleanup() {
+  const recoveryLayer = new Layer({
+    canvas: {width: 20, height: 20, style: {}, dataset: {}},
+    Renderer: FakeLayerRenderer,
+    autoRender: false,
+  });
+  recoveryLayer.forceUpdate();
+  const cancelledRender = recoveryLayer.prepareRender;
+  assert.equal(recoveryLayer.cancelPendingRender(), true);
+  await cancelledRender;
+  assert.equal(recoveryLayer.cancelPendingRender(), false);
+
+  recoveryLayer.forceUpdate();
+  const failedRender = recoveryLayer.prepareRender;
+  recoveryLayer.draw = () => {
+    throw new Error('render failed');
+  };
+  assert.throws(() => recoveryLayer.render(), /render failed/);
+  await failedRender;
+}
+
+verifyPendingRenderCleanup().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

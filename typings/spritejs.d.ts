@@ -1419,6 +1419,10 @@ declare namespace spritejs {
      */
     forceUpdate(): void;
     /**
+     * Cancel the pending automatic render and settle its prepareRender promise.
+     */
+    cancelPendingRender(): boolean;
+    /**
      * Get the frame buffer object.
      */
     getFBO(): any;
