@@ -22,6 +22,7 @@ const _tickRender = Symbol('tickRender');
 const _pass = Symbol('pass');
 const _fbo = Symbol('fbo');
 const _tickers = Symbol('tickers');
+const _destroyed = Symbol('destroyed');
 
 const _layerTransformInvert = Symbol('layerTransformInvert');
 
@@ -69,6 +70,7 @@ export default class Layer extends Group {
     this.setResolution(canvas);
     this.canvas = canvas;
     this[_timeline] = new Timeline();
+    this[_destroyed] = false;
     this.__mouseCapturedTarget = null;
     this[_layerTransformInvert] = null;
   }
@@ -151,8 +153,8 @@ export default class Layer extends Group {
   }
 
   forceContextLoss() {
-    const gl = this.renderer.glRenderer;
-    if(gl) {
+    const gl = this.renderer.glRenderer && this.renderer.glRenderer.gl;
+    if(gl && typeof gl.getExtension === 'function') {
       const ext = gl.getExtension('WEBGL_lose_context');
       if(ext) {
         ext.loseContext();
@@ -160,6 +162,41 @@ export default class Layer extends Group {
       }
     }
     return false;
+  }
+
+  destroy() {
+    if(this[_destroyed]) return false;
+    this[_destroyed] = true;
+    this[_autoRender] = false;
+    let cleanupError;
+    const cleanup = (callback) => {
+      try {
+        callback();
+      } catch (error) {
+        cleanupError = cleanupError || error;
+      }
+    };
+
+    this[_tickers] = [];
+    this.__mouseCapturedTarget = null;
+    cleanup(() => this.cancelPendingRender());
+    cleanup(() => this.removeAllChildren());
+    cleanup(() => this.deactivateAnimations());
+    this[_pass] = [];
+    this[_fbo] = null;
+
+    const glRenderer = this.renderer.glRenderer;
+    let programs = [];
+    if(glRenderer && glRenderer.programs) {
+      cleanup(() => {
+        programs = [...glRenderer.programs];
+      });
+      programs.forEach(program => cleanup(() => glRenderer.deleteProgram(program)));
+    }
+    cleanup(() => this.forceContextLoss());
+    cleanup(() => this.remove());
+    if(cleanupError) throw cleanupError;
+    return true;
   }
 
   // isPointCollision(x, y) {
@@ -258,6 +295,7 @@ export default class Layer extends Group {
 
   /* override */
   forceUpdate() {
+    if(this[_destroyed]) return;
     if(!this[_prepareRender]) {
       if(this.parent && this.parent.hasOffscreenCanvas) {
         this.parent.forceUpdate();
@@ -354,6 +392,7 @@ export default class Layer extends Group {
   }
 
   render({clear = true} = {}) {
+    if(this[_destroyed]) return;
     try {
       const fbo = this[_pass].length ? this.getFBO() : null;
       if(fbo) {
@@ -430,6 +469,7 @@ export default class Layer extends Group {
    * @param {*} options
    */
   tick(handler = null, {duration = Infinity, ...timelineOptions} = {}) {
+    if(this[_destroyed]) return;
     // this._prepareRenderFinished();
     const t = this.timeline.fork(timelineOptions);
     const layer = this;
@@ -442,15 +482,16 @@ export default class Layer extends Group {
       let _requestID = null;
       const _update = () => {
         // const ret = handler ? handler(t.currentTime, p) : null;
-        const ret = this[_tickers].map(({handler, duration}) => {
-          const p = Math.min(1.0, t.currentTime / duration);
-          const value = handler ? handler(t.currentTime, p) : null;
+        const ret = this[_tickers].map(({handler: tickerHandler, duration: tickerDuration}) => {
+          const p = Math.min(1.0, t.currentTime / tickerDuration);
+          const value = tickerHandler ? tickerHandler(t.currentTime, p) : null;
           return {value, p};
         });
         if(!layer[_tickRender]) {
           layer[_tickRender] = Promise.resolve().then(() => {
-            if(layer[_autoRender]) layer.render();
             delete layer[_tickRender];
+            if(layer[_destroyed]) return;
+            if(layer[_autoRender]) layer.render();
             for(let i = ret.length - 1; i >= 0; i--) {
               const {value, p} = ret[i];
               if(value === false || p >= 1.0) {

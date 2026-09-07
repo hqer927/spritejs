@@ -1414,6 +1414,8 @@ declare namespace spritejs {
      */
     dispatchPointerEvent(event: any): void;
     forceContextLoss(): boolean;
+    /** Release scheduled work, child nodes, programs, and the WebGL context. */
+    destroy(): boolean;
     /**
      * Force the canvas to be redrawn.
      */
@@ -1462,6 +1464,35 @@ declare namespace spritejs {
      */
     toLocalPos(x: number, y: number): Array<number>;
   }
+
+  export type LayerRenderingProbePixelCheck = {
+    x: number;
+    y: number;
+    expected: number[];
+    actual: number[];
+    inside: boolean;
+    ok: boolean;
+  };
+
+  export type LayerRenderingProbeResult = {
+    contextType: 'webgl2' | 'webgl' | '2d';
+    actualContextType?: 'webgl2' | 'webgl' | '2d';
+    passed: boolean;
+    stage?: string;
+    glError?: number;
+    contextLost?: boolean;
+    programInfoLog?: string;
+    error?: string;
+    destroyed: boolean;
+    /** Optional transferable frame captured before the probe Layer is destroyed. */
+    imageBitmap?: ImageBitmap;
+    pixelChecks?: LayerRenderingProbePixelCheck[];
+  };
+
+  export function probeLayerRendering(
+    canvas: HTMLCanvasElement | OffscreenCanvas,
+    options?: Record<string, any> & {captureImageBitmap?: boolean},
+  ): LayerRenderingProbeResult;
 
   /**
    * LayerWorker inherits from a worker object. It can render a layer in the web worker.
