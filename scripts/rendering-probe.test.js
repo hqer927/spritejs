@@ -398,6 +398,10 @@ function testSceneConstructorIsRequiredAndNotForwarded() {
     contextType: '2d',
     Renderer: harness.ProbeRenderer,
     createSceneContainer: () => sceneContainer,
+    width: 320,
+    height: 180,
+    displayRatio: 2,
+    bufferSize: 4000,
     cameraOpt: {centerX: 10, centerY: 20, scale: 0.5},
   });
   assert.equal(result.passed, true, JSON.stringify(result));
@@ -410,6 +414,13 @@ function testSceneConstructorIsRequiredAndNotForwarded() {
   assert.equal(Object.prototype.hasOwnProperty.call(layerOptions, 'Scene'), false);
   assert.equal(Object.prototype.hasOwnProperty.call(sceneOptions, 'cameraOpt'), false);
   assert.equal(Object.prototype.hasOwnProperty.call(layerOptions, 'cameraOpt'), false);
+  assert.equal(Object.prototype.hasOwnProperty.call(sceneOptions, 'bufferSize'), false);
+  assert.equal(Object.prototype.hasOwnProperty.call(layerOptions, 'bufferSize'), false);
+  assert.equal(sceneOptions.width, ProbeSize);
+  assert.equal(sceneOptions.height, ProbeSize);
+  assert.equal(sceneOptions.displayRatio, 1);
+  assert.equal(layerOptions.width, ProbeSize);
+  assert.equal(layerOptions.height, ProbeSize);
   assert.equal(releaseLayerRenderingProbe(result), true);
 }
 
@@ -535,7 +546,7 @@ async function testTransferredImageBitmapCapture() {
   assert.equal(unavailableHarness.calls.includes('readPixels'), false);
 }
 
-async function testMainViewProfileAndWebGLFallback() {
+async function testFixedProfileAndWebGLFallback() {
   const width = 320;
   const height = 180;
   const finalWidth = 320.125;
@@ -554,8 +565,8 @@ async function testMainViewProfileAndWebGLFallback() {
       const layer = super.layer(id, options);
       const render = layer.render.bind(layer);
       layer.render = (...args) => {
-      const rect = layer.children[0];
-      renderedCamera = {
+        const rect = layer.children[0];
+        renderedCamera = {
           pos: rect && rect.attributes.pos,
           size: rect && rect.attributes.size,
           nodeName: rect && rect.nodeName,
@@ -651,7 +662,7 @@ async function main() {
   testCleanupFailures();
   testConstructorFailureCleanup();
   await testTransferredImageBitmapCapture();
-  await testMainViewProfileAndWebGLFallback();
+  await testFixedProfileAndWebGLFallback();
   await testLayerDestroyLifecycle();
 }
 

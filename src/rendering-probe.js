@@ -278,6 +278,10 @@ function createProbeSceneLayer(canvas, options, contextType, state) {
   delete sceneOptions.Scene;
   delete sceneOptions.captureImageBitmap;
   delete sceneOptions.createSceneContainer;
+  delete sceneOptions.width;
+  delete sceneOptions.height;
+  delete sceneOptions.displayRatio;
+  delete sceneOptions.bufferSize;
   delete sceneOptions.testRect;
   delete sceneOptions.finalWidth;
   delete sceneOptions.finalHeight;

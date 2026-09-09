@@ -1492,11 +1492,11 @@ declare namespace spritejs {
     imageBitmapRect?: {x: number; y: number; width: number; height: number};
     /** Physical backing-store size used by the probe. */
     canvasSize?: {width: number; height: number};
-    /** Logical CSS-pixel size used to construct the WorkerScene. */
+    /** Fixed logical size used by the isolated probe Scene. */
     logicalSize?: {width: number; height: number};
-    /** Logical size used before an optional business-style Scene resize. */
+    /** Fixed logical size before Layer creation. */
     initialLogicalSize?: {width: number; height: number};
-    /** WorkerScene display ratio used by the probe. */
+    /** Fixed display ratio used by the probe. */
     displayRatio?: number;
     /** Logical CSS-pixel geometry rendered by the probe. */
     testRect?: {x: number; y: number; width: number; height: number};
@@ -1513,15 +1513,6 @@ declare namespace spritejs {
     /** Test hook for constructing the Scene container separately from the Layer canvas. */
     createSceneContainer?: (width: number, height: number) => OffscreenCanvas;
     contextType?: 'webgl2' | 'webgl' | '2d';
-    width?: number;
-    height?: number;
-    /** Camera-catch-up size applied after Layer creation and before rendering. */
-    finalWidth?: number;
-    finalHeight?: number;
-    displayRatio?: number;
-    bufferSize?: number;
-    cameraOpt?: {centerX: number; centerY: number; scale: number};
-    testRect?: {x: number; y: number; width: number; height: number};
   };
 
   export function probeLayerRendering(
