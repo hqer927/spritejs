@@ -29,7 +29,11 @@ import LayerWorker from './node/layer-worker';
 import Scene from './node/scene';
 import ownerDocument from './document';
 import MaskHandle from './mask';
-import {probeLayerRendering} from './rendering-probe';
+import {
+  probeLayerRendering,
+  probeLayerRenderingWithImageBitmap,
+  releaseLayerRenderingProbe,
+} from './rendering-probe';
 
 import {parseColor, Gradient, Color} from './utils/color';
 import {sizeToPixel, toArray, toString, toNumber} from './utils/attribute_value';
@@ -80,6 +84,8 @@ export {
   isSpriteNode,
   registerNode,
   probeLayerRendering,
+  probeLayerRenderingWithImageBitmap,
+  releaseLayerRenderingProbe,
   requestAnimationFrame,
   cancelAnimationFrame,
 

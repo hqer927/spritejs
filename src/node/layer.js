@@ -120,6 +120,16 @@ export default class Layer extends Group {
     return this[_renderer];
   }
 
+  transferToImageBitmap() {
+    const canvas = this.canvas;
+    if(!canvas || typeof canvas.transferToImageBitmap !== 'function') {
+      throw new Error('transfer-to-image-bitmap-unavailable');
+    }
+    const imageBitmap = canvas.transferToImageBitmap();
+    if(!imageBitmap) throw new Error('transfer-to-image-bitmap-empty');
+    return imageBitmap;
+  }
+
   get renderOffset() {
     if(this.parent && this.parent.options) {
       const {left, top} = this.parent.options;

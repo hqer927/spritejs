@@ -10,4 +10,8 @@ export {default as Ellipse} from '../node/ellipse';
 export {default as Sprite} from '../node/sprite';
 export {default as Label} from '../node/label';
 export {default as MaskHandle} from '../mask';
-export {probeLayerRendering} from '../rendering-probe';
+export {
+  probeLayerRendering,
+  probeLayerRenderingWithImageBitmap,
+  releaseLayerRenderingProbe,
+} from '../rendering-probe';

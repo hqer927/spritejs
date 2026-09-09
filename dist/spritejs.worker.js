@@ -91,7 +91,7 @@ return /******/ (function(modules) { // webpackBootstrap
 /******/
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 333);
+/******/ 	return __webpack_require__(__webpack_require__.s = 334);
 /******/ })
 /************************************************************************/
 /******/ ([
@@ -11299,7 +11299,6 @@ function packData(temp, enableBlend) {
     meshData.packLength = temp.length;
     meshData.beforeRender = temp[0].beforeRender;
     meshData.pass = temp[0].pass;
-    meshData.mode = temp[0].mode;
     meshData.afterRender = temp[temp.length - 1].afterRender;
     temp.length = 0;
     return meshData;
@@ -11376,7 +11375,7 @@ function compress(renderer, meshes) {
             break;
           }
           lastMesh = temp[temp.length - 1];
-          if (!(lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || lastMesh.mode !== mesh.mode || !!lastMesh.meshData.cells !== !!mesh.meshData.cells || !compareUniform(lastMesh, mesh, temp)))) {
+          if (!(lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || !compareUniform(lastMesh, mesh, temp)))) {
             _context.next = 8;
             break;
           }
@@ -11443,14 +11442,13 @@ function allocateBuffer(meshes, bufferCache) {
   var colorCount = 0;
   var count = 0;
   var program = meshes[0].program;
-  var hasCell = !!meshes[0].meshData.cells;
   for (var i = 0; i < meshes.length; i++) {
     var mesh = meshes[i].meshData;
     if (mesh) {
       count += mesh.positions.length;
       var dimension = mesh.positions[0].length;
       positionsCount += mesh.positions.length * dimension;
-      if (hasCell) cellsCount += mesh.cells.length * 3;
+      cellsCount += mesh.cells.length * 3;
       colorCount += mesh.attributes.a_color.length * 4;
       var _textureCoord = mesh.textureCoord;
       if (_textureCoord) {
@@ -11469,7 +11467,7 @@ function allocateBuffer(meshes, bufferCache) {
   if (!bufferCache.positions || bufferCache.positions.length < positionsCount) {
     bufferCache.positions = new Float32Array(positionsCount);
   }
-  if (hasCell && (!bufferCache.cells || bufferCache.cells.length < cellsCount)) {
+  if (!bufferCache.cells || bufferCache.cells.length < cellsCount) {
     bufferCache.cells = new Uint16Array(cellsCount);
   }
   if (textureCoordCount) {
@@ -11522,10 +11520,6 @@ function flattenMeshes(meshes, bufferCache) {
   var cidx = 0;
   var uniforms = meshes[0] ? meshes[0].uniforms || {} : {};
   var program = meshes[0] ? meshes[0].program : null;
-  var hasCell = false;
-  if (meshes[0]) {
-    hasCell = !!meshes[0].cells || meshes[0].meshData && !!meshes[0].meshData.cells;
-  }
   if (bufferCache) {
     allocateBuffer(meshes, bufferCache);
     cells = bufferCache.cells;
@@ -11555,18 +11549,16 @@ function flattenMeshes(meshes, bufferCache) {
         var _positions2;
         (_positions2 = positions).push.apply(_positions2, _babel_runtime_helpers_toConsumableArray__WEBPACK_IMPORTED_MODULE_0___default()(mesh.positions));
       }
-      if (hasCell) {
-        var _cells = mesh.cells;
-        for (var _j = 0; _j < _cells.length; _j++) {
-          var cell = _cells[_j];
-          if (bufferCache) {
-            var _o = 3 * (cidx + _j);
-            cells[_o] = cell[0] + idx;
-            cells[_o + 1] = cell[1] + idx;
-            cells[_o + 2] = cell[2] + idx;
-          } else {
-            cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
-          }
+      var _cells = mesh.cells;
+      for (var _j = 0; _j < _cells.length; _j++) {
+        var cell = _cells[_j];
+        if (bufferCache) {
+          var _o = 3 * (cidx + _j);
+          cells[_o] = cell[0] + idx;
+          cells[_o + 1] = cell[1] + idx;
+          cells[_o + 2] = cell[2] + idx;
+        } else {
+          cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
         }
       }
       // cells.push(...mesh.cells.map(cell => cell.map(c => c + idx)));
@@ -11658,21 +11650,19 @@ function flattenMeshes(meshes, bufferCache) {
         }
       }
       idx += mesh.positions.length;
-      if (hasCell) cidx += mesh.cells.length;
+      cidx += mesh.cells.length;
     }
   }
   attributes.a_color = a_color;
   if (hasSourceRect && a_sourceRect && a_sourceRect.length > 0) attributes.a_sourceRect = a_sourceRect;
   var ret = {
     positions: positions,
+    cells: cells,
     attributes: attributes,
     uniforms: uniforms,
+    cellsCount: cidx * 3,
     program: program
   };
-  if (hasCell) {
-    ret.cells = cells;
-    ret.cellsCount = cidx * 3;
-  }
   if (textureCoord && textureCoord.length) {
     ret.textureCoord = textureCoord;
   }
@@ -34735,6 +34725,7 @@ var _tickRender = Symbol('tickRender');
 var _pass = Symbol('pass');
 var _fbo = Symbol('fbo');
 var _tickers = Symbol('tickers');
+var _destroyed = Symbol('destroyed');
 var _layerTransformInvert = Symbol('layerTransformInvert');
 function normalizeRendererContext(renderer) {
   if (!renderer || !renderer.options) return null;
@@ -34784,6 +34775,7 @@ var Layer = /*#__PURE__*/function (_Group) {
     _this.setResolution(canvas);
     _this.canvas = canvas;
     _this[_timeline] = new sprite_animator__WEBPACK_IMPORTED_MODULE_10__["Timeline"]();
+    _this[_destroyed] = false;
     _this.__mouseCapturedTarget = null;
     _this[_layerTransformInvert] = null;
     return _this;
@@ -34847,6 +34839,17 @@ var Layer = /*#__PURE__*/function (_Group) {
       return this[_renderer];
     }
   }, {
+    key: "transferToImageBitmap",
+    value: function transferToImageBitmap() {
+      var canvas = this.canvas;
+      if (!canvas || typeof canvas.transferToImageBitmap !== 'function') {
+        throw new Error('transfer-to-image-bitmap-unavailable');
+      }
+      var imageBitmap = canvas.transferToImageBitmap();
+      if (!imageBitmap) throw new Error('transfer-to-image-bitmap-empty');
+      return imageBitmap;
+    }
+  }, {
     key: "renderOffset",
     get: function get() {
       if (this.parent && this.parent.options) {
@@ -34891,8 +34894,8 @@ var Layer = /*#__PURE__*/function (_Group) {
   }, {
     key: "forceContextLoss",
     value: function forceContextLoss() {
-      var gl = this.renderer.glRenderer;
-      if (gl) {
+      var gl = this.renderer.glRenderer && this.renderer.glRenderer.gl;
+      if (gl && typeof gl.getExtension === 'function') {
         var ext = gl.getExtension('WEBGL_lose_context');
         if (ext) {
           ext.loseContext();
@@ -34900,6 +34903,55 @@ var Layer = /*#__PURE__*/function (_Group) {
         }
       }
       return false;
+    }
+  }, {
+    key: "destroy",
+    value: function destroy() {
+      var _this2 = this;
+      if (this[_destroyed]) return false;
+      this[_destroyed] = true;
+      this[_autoRender] = false;
+      var cleanupError;
+      var cleanup = function cleanup(callback) {
+        try {
+          callback();
+        } catch (error) {
+          cleanupError = cleanupError || error;
+        }
+      };
+      this[_tickers] = [];
+      this.__mouseCapturedTarget = null;
+      cleanup(function () {
+        return _this2.cancelPendingRender();
+      });
+      cleanup(function () {
+        return _this2.removeAllChildren();
+      });
+      cleanup(function () {
+        return _this2.deactivateAnimations();
+      });
+      this[_pass] = [];
+      this[_fbo] = null;
+      var glRenderer = this.renderer.glRenderer;
+      var programs = [];
+      if (glRenderer && glRenderer.programs) {
+        cleanup(function () {
+          programs = _babel_runtime_helpers_toConsumableArray__WEBPACK_IMPORTED_MODULE_2___default()(glRenderer.programs);
+        });
+        programs.forEach(function (program) {
+          return cleanup(function () {
+            return glRenderer.deleteProgram(program);
+          });
+        });
+      }
+      cleanup(function () {
+        return _this2.forceContextLoss();
+      });
+      cleanup(function () {
+        return _this2.remove();
+      });
+      if (cleanupError) throw cleanupError;
+      return true;
     }
 
     // isPointCollision(x, y) {
@@ -35015,7 +35067,8 @@ var Layer = /*#__PURE__*/function (_Group) {
   }, {
     key: "forceUpdate",
     value: function forceUpdate() {
-      var _this2 = this;
+      var _this3 = this;
+      if (this[_destroyed]) return;
       if (!this[_prepareRender]) {
         if (this.parent && this.parent.hasOffscreenCanvas) {
           this.parent.forceUpdate();
@@ -35030,10 +35083,10 @@ var Layer = /*#__PURE__*/function (_Group) {
           var _requestID = null;
           var _prepareRender2 = new Promise(function (resolve) {
             _resolve2 = resolve;
-            if (_this2[_autoRender]) {
+            if (_this3[_autoRender]) {
               _requestID = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_12__["requestAnimationFrame"])(function () {
                 delete _prepareRender2._requestID;
-                _this2.render();
+                _this3.render();
               });
             }
           });
@@ -35102,7 +35155,7 @@ var Layer = /*#__PURE__*/function (_Group) {
     key: "_prepareRenderFinished",
     value: function _prepareRenderFinished() {
       if (this[_prepareRender]) {
-        if (this[_prepareRender]._requestID) {
+        if (this[_prepareRender]._requestID != null) {
           Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_12__["cancelAnimationFrame"])(this[_prepareRender]._requestID);
         }
         this[_prepareRender]._resolve();
@@ -35110,50 +35163,61 @@ var Layer = /*#__PURE__*/function (_Group) {
       }
     }
   }, {
+    key: "cancelPendingRender",
+    value: function cancelPendingRender() {
+      var hasPendingRender = !!this[_prepareRender];
+      this._prepareRenderFinished();
+      return hasPendingRender;
+    }
+  }, {
     key: "render",
     value: function render() {
-      var _this3 = this;
+      var _this4 = this;
       var _ref3 = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
         _ref3$clear = _ref3.clear,
         clear = _ref3$clear === void 0 ? true : _ref3$clear;
-      var fbo = this[_pass].length ? this.getFBO() : null;
-      if (fbo) {
-        this.renderer.glRenderer.bindFBO(fbo.target);
-      }
-      if (clear) this[_renderer].clear();
-      var meshes = this.draw();
-      if (meshes && meshes.length) {
-        this.renderer.drawMeshes(meshes);
-        if (this.canvas.draw) this.canvas.draw();
-      }
-      if (fbo) {
-        var renderer = this.renderer.glRenderer;
-        var len = this[_pass].length;
-        var _this$getResolution6 = this.getResolution(),
-          width = _this$getResolution6.width,
-          height = _this$getResolution6.height;
-        var rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
-        this[_pass].forEach(function (pass, idx) {
-          pass.blend = true;
-          pass.setTexture(fbo.target.texture, {
-            rect: rect
+      if (this[_destroyed]) return;
+      try {
+        var fbo = this[_pass].length ? this.getFBO() : null;
+        if (fbo) {
+          this.renderer.glRenderer.bindFBO(fbo.target);
+        }
+        if (clear) this[_renderer].clear();
+        var meshes = this.draw();
+        if (meshes && meshes.length) {
+          this.renderer.drawMeshes(meshes);
+          if (this.canvas.draw) this.canvas.draw();
+        }
+        if (fbo) {
+          var renderer = this.renderer.glRenderer;
+          var len = this[_pass].length;
+          var _this$getResolution6 = this.getResolution(),
+            width = _this$getResolution6.width,
+            height = _this$getResolution6.height;
+          var rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
+          this[_pass].forEach(function (pass, idx) {
+            pass.blend = true;
+            pass.setTexture(fbo.target.texture, {
+              rect: rect
+            });
+            if (idx === len - 1) renderer.bindFBO(null);else {
+              fbo.swap();
+              renderer.bindFBO(fbo.target);
+            }
+            _this4[_renderer].clear();
+            _this4.renderer.drawMeshes([pass]);
           });
-          if (idx === len - 1) renderer.bindFBO(null);else {
-            fbo.swap();
-            renderer.bindFBO(fbo.target);
-          }
-          _this3[_renderer].clear();
-          _this3.renderer.drawMeshes([pass]);
-        });
+        }
+      } finally {
+        this._prepareRenderFinished();
       }
-      this._prepareRenderFinished();
     }
 
     /* override */
   }, {
     key: "setResolution",
     value: function setResolution(_ref4) {
-      var _this4 = this;
+      var _this5 = this;
       var width = _ref4.width,
         height = _ref4.height;
       var renderer = this.renderer;
@@ -35178,7 +35242,7 @@ var Layer = /*#__PURE__*/function (_Group) {
         if (this[_pass].length) {
           this[_pass].forEach(function (pass) {
             var figure = new _mesh_js_core__WEBPACK_IMPORTED_MODULE_9__["Figure2D"]();
-            figure.rect(0, 0, width / _this4.displayRatio, height / _this4.displayRatio);
+            figure.rect(0, 0, width / _this5.displayRatio, height / _this5.displayRatio);
             pass.contours = figure.contours;
           });
         }
@@ -35206,12 +35270,13 @@ var Layer = /*#__PURE__*/function (_Group) {
   }, {
     key: "tick",
     value: function tick() {
-      var _this5 = this;
+      var _this6 = this;
       var handler = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
       var _ref5 = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {},
         _ref5$duration = _ref5.duration,
         duration = _ref5$duration === void 0 ? Infinity : _ref5$duration,
         timelineOptions = _babel_runtime_helpers_objectWithoutProperties__WEBPACK_IMPORTED_MODULE_0___default()(_ref5, _excluded);
+      if (this[_destroyed]) return;
       // this._prepareRenderFinished();
       var t = this.timeline.fork(timelineOptions);
       var layer = this;
@@ -35225,11 +35290,11 @@ var Layer = /*#__PURE__*/function (_Group) {
         var _requestID = null;
         var _update = function _update() {
           // const ret = handler ? handler(t.currentTime, p) : null;
-          var ret = _this5[_tickers].map(function (_ref6) {
-            var handler = _ref6.handler,
-              duration = _ref6.duration;
-            var p = Math.min(1.0, t.currentTime / duration);
-            var value = handler ? handler(t.currentTime, p) : null;
+          var ret = _this6[_tickers].map(function (_ref6) {
+            var tickerHandler = _ref6.handler,
+              tickerDuration = _ref6.duration;
+            var p = Math.min(1.0, t.currentTime / tickerDuration);
+            var value = tickerHandler ? tickerHandler(t.currentTime, p) : null;
             return {
               value: value,
               p: p
@@ -35237,27 +35302,28 @@ var Layer = /*#__PURE__*/function (_Group) {
           });
           if (!layer[_tickRender]) {
             layer[_tickRender] = Promise.resolve().then(function () {
-              if (layer[_autoRender]) layer.render();
               delete layer[_tickRender];
+              if (layer[_destroyed]) return;
+              if (layer[_autoRender]) layer.render();
               for (var i = ret.length - 1; i >= 0; i--) {
                 var _ret$i = ret[i],
                   value = _ret$i.value,
                   p = _ret$i.p;
                 if (value === false || p >= 1.0) {
-                  _this5[_tickers].splice(i, 1);
+                  _this6[_tickers].splice(i, 1);
                 }
               }
-              if (_this5[_tickers].length > 0) {
+              if (_this6[_tickers].length > 0) {
                 _update2();
               }
             });
           }
         };
-        if (_this5[_prepareRender] && _this5[_prepareRender]._type !== 'ticker') {
-          Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_12__["cancelAnimationFrame"])(_this5[_prepareRender]._requestID);
-          delete _this5[_prepareRender];
+        if (_this6[_prepareRender] && _this6[_prepareRender]._type !== 'ticker') {
+          Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_12__["cancelAnimationFrame"])(_this6[_prepareRender]._requestID);
+          delete _this6[_prepareRender];
         }
-        if (!_this5[_prepareRender]) {
+        if (!_this6[_prepareRender]) {
           var prepareRender = new Promise(function (resolve) {
             _resolve = resolve;
             _requestID = Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_12__["requestAnimationFrame"])(_update);
@@ -35265,7 +35331,7 @@ var Layer = /*#__PURE__*/function (_Group) {
           prepareRender._resolve = _resolve;
           prepareRender._requestID = _requestID;
           prepareRender._type = 'ticker';
-          _this5[_prepareRender] = prepareRender;
+          _this6[_prepareRender] = prepareRender;
         }
       };
       _update2();
@@ -35724,6 +35790,577 @@ var SpriteSvg = /*#__PURE__*/function (_Sprite) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RENDER_TEST_CANVAS_SIZE", function() { return RENDER_TEST_CANVAS_SIZE; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RENDER_TEST_RECT", function() { return RENDER_TEST_RECT; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "releaseLayerRenderingProbe", function() { return releaseLayerRenderingProbe; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "probeLayerRendering", function() { return probeLayerRendering; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "probeLayerRenderingWithImageBitmap", function() { return probeLayerRenderingWithImageBitmap; });
+/* harmony import */ var _babel_runtime_helpers_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(31);
+/* harmony import */ var _babel_runtime_helpers_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_helpers_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _babel_runtime_helpers_typeof__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(27);
+/* harmony import */ var _babel_runtime_helpers_typeof__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_helpers_typeof__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _babel_runtime_helpers_defineProperty__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(32);
+/* harmony import */ var _babel_runtime_helpers_defineProperty__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_helpers_defineProperty__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(14);
+/* harmony import */ var _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(33);
+/* harmony import */ var _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _node_rect__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(268);
+
+
+
+
+__webpack_require__(1).glMatrix.setMatrixArrayType(Array);
+
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _babel_runtime_helpers_defineProperty__WEBPACK_IMPORTED_MODULE_2___default()(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+
+var RENDER_TEST_CANVAS_SIZE = 8;
+var RENDER_TEST_RECT = {
+  x: 1,
+  y: 1,
+  width: 3,
+  height: 2
+};
+var ExpectedColor = [255, 0, 0, 255];
+var TransparentColor = [0, 0, 0, 0];
+var MaxInfoLogLength = 512;
+var DeferredProbeCleanup = new WeakMap();
+function getErrorMessage(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+function truncateInfoLog(value) {
+  return value ? value.slice(0, MaxInfoLogLength) : undefined;
+}
+function releaseCanvasContext(canvas, contextType) {
+  if (!canvas || contextType === '2d' || typeof canvas.getContext !== 'function') return;
+  var contextTypes = contextType === 'webgl2' ? ['webgl2', 'webgl'] : [contextType];
+  for (var i = 0; i < contextTypes.length; i++) {
+    try {
+      var gl = canvas.getContext(contextTypes[i]);
+      var extension = gl && gl.getExtension('WEBGL_lose_context');
+      if (extension) {
+        extension.loseContext();
+        return;
+      }
+    } catch (error) {
+      // Preserve the probe result when best-effort cleanup fails.
+    }
+  }
+}
+function isSameColor(actual, expected) {
+  var alphaOnly = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+  if (alphaOnly) return actual[3] <= 5;
+  return actual[3] >= 16 && actual[0] >= actual[3] - 5 && actual[1] <= 5 && actual[2] <= 5;
+}
+function checkPoint(getPixel, point, expected, inside) {
+  var _point = _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3___default()(point, 2),
+    x = _point[0],
+    y = _point[1];
+  var actual = getPixel(x, y);
+  var ok = isSameColor(actual, expected, !inside);
+  return {
+    x: x,
+    y: y,
+    expected: expected,
+    actual: actual,
+    inside: inside,
+    ok: ok
+  };
+}
+function clamp(value, min, max) {
+  return Math.min(max, Math.max(min, value));
+}
+function normalizeProbeProfile(canvas) {
+  var width = RENDER_TEST_CANVAS_SIZE;
+  var height = RENDER_TEST_CANVAS_SIZE;
+  return {
+    width: width,
+    height: height,
+    finalWidth: width,
+    finalHeight: height,
+    displayRatio: 1,
+    testRect: _objectSpread({}, RENDER_TEST_RECT),
+    initialCanvasSize: {
+      width: Number(canvas && canvas.width) || 0,
+      height: Number(canvas && canvas.height) || 0
+    }
+  };
+}
+function toPixel(value, displayRatio) {
+  return Math.floor(value * displayRatio);
+}
+function createProbeLayout(canvas, profile) {
+  var backingWidth = Math.max(1, Math.floor(Number(canvas && canvas.width)) || toPixel(profile.width, profile.displayRatio));
+  var backingHeight = Math.max(1, Math.floor(Number(canvas && canvas.height)) || toPixel(profile.height, profile.displayRatio));
+  var testRect = profile.testRect,
+    displayRatio = profile.displayRatio;
+  var strokeY = testRect.y + Math.min(0.5, testRect.height * 0.25);
+  var imageBitmapRect = {
+    x: clamp(toPixel(testRect.x, displayRatio), 0, backingWidth - 1),
+    y: clamp(toPixel(testRect.y, displayRatio), 0, backingHeight - 1),
+    width: Math.max(1, toPixel(testRect.width, displayRatio) || 1),
+    height: Math.max(1, toPixel(testRect.height, displayRatio) || 1)
+  };
+  imageBitmapRect.width = Math.min(imageBitmapRect.width, backingWidth - imageBitmapRect.x);
+  imageBitmapRect.height = Math.min(imageBitmapRect.height, backingHeight - imageBitmapRect.y);
+  var insidePoints = [[clamp(toPixel(testRect.x + testRect.width * 0.25, displayRatio), 0, backingWidth - 1), clamp(toPixel(strokeY, displayRatio), 0, backingHeight - 1)], [clamp(toPixel(testRect.x + testRect.width * 0.75, displayRatio), 0, backingWidth - 1), clamp(toPixel(strokeY, displayRatio), 0, backingHeight - 1)]];
+  var outsideCandidates = insidePoints.map(function (_ref) {
+    var _ref2 = _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3___default()(_ref, 2),
+      xValue = _ref2[0],
+      yValue = _ref2[1];
+    return [xValue, backingHeight - 1 - yValue];
+  }).concat([[0, 0], [backingWidth - 1, backingHeight - 1]]);
+  var insideKeys = new Set(insidePoints.map(function (point) {
+    return point.join(':');
+  }));
+  var outsideKeys = new Set();
+  var outsidePoints = outsideCandidates.filter(function (point) {
+    var key = point.join(':');
+    if (insideKeys.has(key) || outsideKeys.has(key)) return false;
+    outsideKeys.add(key);
+    return true;
+  });
+  return _objectSpread(_objectSpread({}, profile), {}, {
+    canvasSize: {
+      width: backingWidth,
+      height: backingHeight
+    },
+    imageBitmapRect: imageBitmapRect,
+    insidePoints: insidePoints,
+    outsidePoints: outsidePoints
+  });
+}
+function probeLayoutDetails(layout) {
+  if (!layout) return {};
+  return {
+    canvasSize: layout.canvasSize,
+    logicalSize: {
+      width: layout.width,
+      height: layout.height
+    },
+    initialLogicalSize: {
+      width: layout.initialWidth,
+      height: layout.initialHeight
+    },
+    displayRatio: layout.displayRatio,
+    testRect: layout.testRect,
+    imageBitmapRect: layout.imageBitmapRect
+  };
+}
+function checkPixels(getPixel, layout) {
+  var checks = layout.insidePoints.map(function (point) {
+    return checkPoint(getPixel, point, ExpectedColor, true);
+  }).concat(layout.outsidePoints.map(function (point) {
+    return checkPoint(getPixel, point, TransparentColor, false);
+  }));
+  return {
+    passed: checks.every(function (_ref3) {
+      var ok = _ref3.ok;
+      return ok;
+    }),
+    checks: checks
+  };
+}
+function createExpectedPixelChecks(layout) {
+  return layout.insidePoints.map(function (_ref4) {
+    var _ref5 = _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3___default()(_ref4, 2),
+      x = _ref5[0],
+      y = _ref5[1];
+    return {
+      x: x,
+      y: y,
+      expected: ExpectedColor,
+      inside: true
+    };
+  }).concat(layout.outsidePoints.map(function (_ref6) {
+    var _ref7 = _babel_runtime_helpers_slicedToArray__WEBPACK_IMPORTED_MODULE_3___default()(_ref6, 2),
+      x = _ref7[0],
+      y = _ref7[1];
+    return {
+      x: x,
+      y: y,
+      expected: TransparentColor,
+      inside: false
+    };
+  }));
+}
+function createProbeFailure(contextType, stage, error) {
+  var details = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : {};
+  return _objectSpread({
+    contextType: contextType,
+    passed: false,
+    stage: stage,
+    error: error ? getErrorMessage(error) : undefined
+  }, details);
+}
+function throwProbeFailure(stage, error) {
+  var details = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
+  var failure = new Error(getErrorMessage(error));
+  failure.renderingProbe = {
+    stage: stage,
+    details: details
+  };
+  throw failure;
+}
+function readCanvasPixels(canvas, state, layout) {
+  state.stage = 'read-pixels';
+  var context = canvas.getContext('2d');
+  if (!context) throwProbeFailure(state.stage, '2d-context-unavailable');
+  return checkPixels(function (x, y) {
+    return Array.from(context.getImageData(x, y, 1, 1).data.slice(0, 4));
+  }, layout);
+}
+function readWebGLPixels(layer, state, layout) {
+  state.stage = 'context';
+  var gl = layer.gl;
+  if (!gl) throwProbeFailure(state.stage, 'webgl-context-unavailable');
+  var contextLost = gl.isContextLost ? gl.isContextLost() : false;
+  if (contextLost) throwProbeFailure(state.stage, 'context-lost', {
+    contextLost: contextLost
+  });
+  state.stage = 'current-program';
+  var program = gl.getParameter(gl.CURRENT_PROGRAM);
+  if (!program) throwProbeFailure(state.stage, 'current-program-missing');
+  state.stage = 'link';
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    var programInfoLog = gl.getProgramInfoLog ? truncateInfoLog(gl.getProgramInfoLog(program)) : undefined;
+    throwProbeFailure(state.stage, 'program-link-failed', {
+      programInfoLog: programInfoLog
+    });
+  }
+  state.stage = 'program-metadata';
+  if (!program.uniforms) {
+    throwProbeFailure(state.stage, 'current-program-metadata-missing');
+  }
+  state.stage = 'draw';
+  var glError = gl.getError();
+  if (glError !== gl.NO_ERROR) {
+    throwProbeFailure(state.stage, 'webgl-error', {
+      glError: glError
+    });
+  }
+  state.stage = 'read-pixels';
+  var pixelResult = checkPixels(function (x, y) {
+    var pixels = new Uint8Array(4);
+    var bottomUpY = layout.canvasSize.height - 1 - y;
+    gl.readPixels(x, bottomUpY, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+    return Array.from(pixels);
+  }, layout);
+  var readError = gl.getError();
+  if (readError !== gl.NO_ERROR) {
+    throwProbeFailure(state.stage, 'webgl-read-pixels-error', {
+      glError: readError
+    });
+  }
+  return pixelResult;
+}
+function isAcceptedActualContext(requestedContextType, actualContextType) {
+  if (requestedContextType === 'webgl2') {
+    return actualContextType === 'webgl2' || actualContextType === 'webgl';
+  }
+  return requestedContextType === actualContextType;
+}
+function createProbeSceneContainer(canvas, profile, options, state) {
+  if (typeof options.createSceneContainer === 'function') {
+    var container = options.createSceneContainer(profile.width, profile.height);
+    if (container) return container;
+  }
+  if (typeof OffscreenCanvas === 'function') {
+    return new OffscreenCanvas(profile.width, profile.height);
+  }
+  throwProbeFailure(state.stage, 'scene-container-unavailable', {
+    initialCanvasSize: profile.initialCanvasSize
+  });
+}
+function createProbeSceneLayer(canvas, options, contextType, state) {
+  var profile = normalizeProbeProfile(canvas, options);
+  var sceneOptions = _objectSpread({}, options);
+  var Scene = sceneOptions.Scene;
+  delete sceneOptions.Scene;
+  delete sceneOptions.captureImageBitmap;
+  delete sceneOptions.createSceneContainer;
+  delete sceneOptions.testRect;
+  delete sceneOptions.finalWidth;
+  delete sceneOptions.finalHeight;
+  delete sceneOptions.cameraOpt;
+  if (typeof Scene !== 'function') {
+    throwProbeFailure(state.stage, 'scene-constructor-unavailable');
+  }
+  var sceneContainer = createProbeSceneContainer(canvas, profile, options, state);
+  var scene = new Scene(_objectSpread(_objectSpread({}, sceneOptions), {}, {
+    // Match the appliance Worker topology: the Scene owns an inert container,
+    // while the Layer owns the canvas whose framebuffer is captured.
+    container: sceneContainer,
+    width: profile.width,
+    height: profile.height,
+    displayRatio: profile.displayRatio,
+    autoResize: false,
+    contextType: contextType
+  }));
+  var layer;
+  try {
+    var layerOptions = _objectSpread(_objectSpread({}, sceneOptions), {}, {
+      width: profile.width,
+      height: profile.height,
+      contextType: contextType,
+      autoRender: false
+    });
+    // OffscreenTransfer owns a pre-transferred DOM canvas. ImageBitmap owns
+    // no external canvas, matching the business FullLayer lifecycle where
+    // SpriteJS creates a 300x150 surface before WorkerScene resizes it.
+    if (canvas) layerOptions.canvas = canvas;
+    layer = scene.layer('render-probe', layerOptions);
+  } catch (error) {
+    state.scene = scene;
+    state.profile = profile;
+    throw error;
+  }
+  var renderCanvas = layer.canvas || canvas;
+  if (!renderCanvas) {
+    state.scene = scene;
+    state.layer = layer;
+    throwProbeFailure(state.stage, 'layer-canvas-unavailable');
+  }
+  var finalProfile = _objectSpread(_objectSpread({}, profile), {}, {
+    initialWidth: profile.width,
+    initialHeight: profile.height
+  });
+  var layout = createProbeLayout(renderCanvas, finalProfile);
+  state.scene = scene;
+  state.layer = layer;
+  state.canvas = renderCanvas;
+  state.layout = layout;
+  return {
+    scene: scene,
+    layer: layer,
+    layout: layout,
+    canvas: renderCanvas
+  };
+}
+function renderProbeLayer(layer, requestedContextType, state, layout) {
+  var actualContextType = layer.renderer.options.contextType;
+  if (!isAcceptedActualContext(requestedContextType, actualContextType)) {
+    throwProbeFailure(state.stage, 'context-type-mismatch', {
+      actualContextType: actualContextType
+    });
+  }
+  var _layout$testRect = layout.testRect,
+    x = _layout$testRect.x,
+    y = _layout$testRect.y,
+    width = _layout$testRect.width,
+    height = _layout$testRect.height;
+  layer.append(new _node_rect__WEBPACK_IMPORTED_MODULE_5__["default"]({
+    pos: [x, y],
+    size: [width, height],
+    fillColor: 'rgba(255, 0, 0, 1)'
+  }));
+  state.stage = 'render';
+  layer.render();
+  return actualContextType;
+}
+function readProbeLayerPixels(layer, canvas, state, layout) {
+  var pixelResult = layer.renderer.options.contextType === '2d' ? readCanvasPixels(canvas, state, layout) : readWebGLPixels(layer, state, layout);
+  if (!pixelResult.passed) {
+    throwProbeFailure(state.stage, 'pixel-check-failed', _objectSpread(_objectSpread({}, probeLayoutDetails(layout)), {}, {
+      pixelChecks: pixelResult.checks
+    }));
+  }
+  return pixelResult;
+}
+function captureProbeImageBitmap(canvas, captureImageBitmap, pixelChecks, state) {
+  if (!captureImageBitmap) return undefined;
+  state.stage = 'capture-image-bitmap';
+  if (!canvas || typeof canvas.transferToImageBitmap !== 'function') {
+    throwProbeFailure(state.stage, 'transfer-to-image-bitmap-unavailable', {
+      pixelChecks: pixelChecks
+    });
+  }
+  var imageBitmap = canvas.transferToImageBitmap();
+  if (!imageBitmap) {
+    throwProbeFailure(state.stage, 'transfer-to-image-bitmap-empty', {
+      pixelChecks: pixelChecks
+    });
+  }
+  return imageBitmap;
+}
+function closeProbeImageBitmap(result) {
+  if (!result.imageBitmap) return;
+  try {
+    result.imageBitmap.close();
+  } catch (error) {
+    // Preserve the Layer cleanup failure as the primary result.
+  }
+}
+function finalizeProbeResult(state, canvas, contextType, result) {
+  var layer = state.layer;
+  if (!layer) {
+    releaseCanvasContext(canvas, contextType);
+    return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed: true
+    });
+  }
+  try {
+    var destroyed = layer.destroy() !== false;
+    if (!destroyed && result.passed) {
+      closeProbeImageBitmap(result);
+      return createProbeFailure(contextType, 'destroy', 'layer-already-destroyed', _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+        destroyed: false
+      }));
+    }
+    return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed: destroyed
+    });
+  } catch (error) {
+    if (!result.passed) return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed: false
+    });
+    closeProbeImageBitmap(result);
+    return createProbeFailure(contextType, 'destroy', error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+      destroyed: false
+    }));
+  }
+}
+function deferProbeCleanup(state, canvas, contextType, result) {
+  var deferredResult = _objectSpread(_objectSpread({}, result), {}, {
+    destroyed: false
+  });
+  DeferredProbeCleanup.set(deferredResult, {
+    state: state,
+    canvas: canvas,
+    contextType: contextType
+  });
+  return deferredResult;
+}
+function releaseLayerRenderingProbe(result) {
+  if (!result || _babel_runtime_helpers_typeof__WEBPACK_IMPORTED_MODULE_1___default()(result) !== 'object') return false;
+  var cleanup = DeferredProbeCleanup.get(result);
+  if (!cleanup) return result.destroyed === true;
+  DeferredProbeCleanup.delete(result);
+  var finalized = finalizeProbeResult(cleanup.state, cleanup.canvas, cleanup.contextType, result);
+  Object.assign(result, finalized);
+  return result.destroyed === true;
+}
+function probeLayerRendering(canvas) {
+  var options = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  var contextType = options.contextType || 'webgl2';
+  var captureImageBitmap = options.captureImageBitmap === true;
+  var state = {
+    stage: 'layer-init'
+  };
+  var result;
+  try {
+    var _createProbeSceneLaye = createProbeSceneLayer(canvas, options, contextType, state),
+      layer = _createProbeSceneLaye.layer,
+      layout = _createProbeSceneLaye.layout,
+      renderCanvas = _createProbeSceneLaye.canvas;
+    var actualContextType = renderProbeLayer(layer, contextType, state, layout);
+    var pixelResult = readProbeLayerPixels(layer, renderCanvas, state, layout);
+    var imageBitmap = captureProbeImageBitmap(renderCanvas, captureImageBitmap, pixelResult.checks, state);
+    result = _objectSpread(_objectSpread({
+      contextType: contextType,
+      actualContextType: actualContextType,
+      passed: true
+    }, probeLayoutDetails(layout)), {}, {
+      pixelChecks: pixelResult.checks,
+      imageBitmap: imageBitmap
+    });
+  } catch (error) {
+    var probeFailure = error && error.renderingProbe;
+    result = createProbeFailure(contextType, probeFailure ? probeFailure.stage : state.stage, error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), probeFailure ? probeFailure.details : undefined));
+  }
+  if (result.passed) {
+    return deferProbeCleanup(state, state.canvas || canvas, contextType, result);
+  }
+  return finalizeProbeResult(state, state.canvas || canvas, contextType, result);
+}
+function probeLayerRenderingWithImageBitmap(_x) {
+  return _probeLayerRenderingWithImageBitmap.apply(this, arguments);
+}
+function _probeLayerRenderingWithImageBitmap() {
+  _probeLayerRenderingWithImageBitmap = _babel_runtime_helpers_asyncToGenerator__WEBPACK_IMPORTED_MODULE_0___default()(/*#__PURE__*/_babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_4___default.a.mark(function _callee(canvas) {
+    var options,
+      contextType,
+      state,
+      result,
+      imageBitmap,
+      _createProbeSceneLaye2,
+      layer,
+      layout,
+      renderCanvas,
+      actualContextType,
+      expectedPixelChecks,
+      probeFailure,
+      _args = arguments;
+    return _babel_runtime_regenerator__WEBPACK_IMPORTED_MODULE_4___default.a.wrap(function (_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          options = _args.length > 1 && _args[1] !== undefined ? _args[1] : {};
+          contextType = options.contextType || 'webgl2';
+          state = {
+            stage: 'layer-init'
+          };
+          try {
+            _createProbeSceneLaye2 = createProbeSceneLayer(canvas, options, contextType, state), layer = _createProbeSceneLaye2.layer, layout = _createProbeSceneLaye2.layout, renderCanvas = _createProbeSceneLaye2.canvas;
+            actualContextType = renderProbeLayer(layer, contextType, state, layout); // Match the business render path exactly. FullLayer capture transfers the
+            // rendered frame directly and does not add a diagnostic readback first.
+            expectedPixelChecks = createExpectedPixelChecks(layout);
+            state.expectedPixelChecks = expectedPixelChecks;
+            state.stage = 'capture-image-bitmap';
+            imageBitmap = layer.transferToImageBitmap();
+            if (!imageBitmap) {
+              throwProbeFailure(state.stage, 'transfer-to-image-bitmap-empty', probeLayoutDetails(layout));
+            }
+            result = _objectSpread(_objectSpread({
+              contextType: contextType,
+              actualContextType: actualContextType,
+              passed: true
+            }, probeLayoutDetails(layout)), {}, {
+              imageBitmapRect: {
+                x: 0,
+                y: 0,
+                width: layout.canvasSize.width,
+                height: layout.canvasSize.height
+              },
+              expectedPixelChecks: expectedPixelChecks,
+              imageBitmap: imageBitmap
+            });
+          } catch (error) {
+            if (imageBitmap) {
+              try {
+                imageBitmap.close();
+              } catch (closeError) {
+                // Preserve the probe failure as the primary result.
+              }
+              imageBitmap = undefined;
+            }
+            probeFailure = error && error.renderingProbe;
+            result = createProbeFailure(contextType, probeFailure ? probeFailure.stage : state.stage, error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+              expectedPixelChecks: state.expectedPixelChecks
+            }, probeFailure ? probeFailure.details : undefined));
+          }
+          if (!(result.passed && result.imageBitmap)) {
+            _context.next = 1;
+            break;
+          }
+          return _context.abrupt("return", deferProbeCleanup(state, state.canvas || canvas, contextType, result));
+        case 1:
+          return _context.abrupt("return", finalizeProbeResult(state, state.canvas || canvas, contextType, result));
+        case 2:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return _probeLayerRenderingWithImageBitmap.apply(this, arguments);
+}
+
+/***/ }),
+/* 334 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "helpers", function() { return helpers; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "createElement", function() { return createElement; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isSpriteNode", function() { return isSpriteNode; });
@@ -35787,10 +36424,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "SpriteSvg", function() { return _node_spritesvg__WEBPACK_IMPORTED_MODULE_18__["default"]; });
 
 /* harmony import */ var _document__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(248);
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(256);
-/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_20__["Gradient"]; });
+/* harmony import */ var _rendering_probe__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(333);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "probeLayerRendering", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_20__["probeLayerRendering"]; });
 
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(98);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "probeLayerRenderingWithImageBitmap", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_20__["probeLayerRenderingWithImageBitmap"]; });
+
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "releaseLayerRenderingProbe", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_20__["releaseLayerRenderingProbe"]; });
+
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(256);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_21__["Gradient"]; });
+
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(98);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 /**
@@ -35821,12 +36465,13 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
+
 var helpers = {
-  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_20__["parseColor"],
-  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_21__["sizeToPixel"],
-  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_21__["toArray"],
-  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_21__["toString"],
-  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_21__["toNumber"]
+  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_21__["parseColor"],
+  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_22__["sizeToPixel"],
+  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_22__["toArray"],
+  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_22__["toString"],
+  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_22__["toNumber"]
 };
 var createElement = _document__WEBPACK_IMPORTED_MODULE_19__["default"].createElement;
 var isSpriteNode = _document__WEBPACK_IMPORTED_MODULE_19__["default"].isSpriteNode;

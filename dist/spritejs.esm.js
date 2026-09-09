@@ -168,12 +168,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _mask__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(287);
 /* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "MaskHandle", function() { return _mask__WEBPACK_IMPORTED_MODULE_23__["default"]; });
 
-/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(216);
-/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Color", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_24__["Color"]; });
+/* harmony import */ var _rendering_probe__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(288);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "probeLayerRendering", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_24__["probeLayerRendering"]; });
 
-/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_24__["Gradient"]; });
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "probeLayerRenderingWithImageBitmap", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_24__["probeLayerRenderingWithImageBitmap"]; });
 
-/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(67);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "releaseLayerRenderingProbe", function() { return _rendering_probe__WEBPACK_IMPORTED_MODULE_24__["releaseLayerRenderingProbe"]; });
+
+/* harmony import */ var _utils_color__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(216);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Color", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_25__["Color"]; });
+
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "Gradient", function() { return _utils_color__WEBPACK_IMPORTED_MODULE_25__["Gradient"]; });
+
+/* harmony import */ var _utils_attribute_value__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(67);
 __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 /**
@@ -208,15 +215,16 @@ __webpack_require__(1).glMatrix.setMatrixArrayType(Array);
 
 
 
+
 const createElement = _document__WEBPACK_IMPORTED_MODULE_22__["default"].createElement;
 const isSpriteNode = _document__WEBPACK_IMPORTED_MODULE_22__["default"].isSpriteNode;
 const registerNode = _document__WEBPACK_IMPORTED_MODULE_22__["default"].registerNode;
 const helpers = {
-  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_24__["parseColor"],
-  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["sizeToPixel"],
-  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toArray"],
-  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toString"],
-  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_25__["toNumber"]
+  parseColor: _utils_color__WEBPACK_IMPORTED_MODULE_25__["parseColor"],
+  sizeToPixel: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_26__["sizeToPixel"],
+  toArray: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_26__["toArray"],
+  toString: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_26__["toString"],
+  toNumber: _utils_attribute_value__WEBPACK_IMPORTED_MODULE_26__["toNumber"]
 };
 let spriteVer;
 if (true) {
@@ -10399,7 +10407,6 @@ function packData(temp, enableBlend) {
     meshData.packLength = temp.length;
     meshData.beforeRender = temp[0].beforeRender;
     meshData.pass = temp[0].pass;
-    meshData.mode = temp[0].mode;
     meshData.afterRender = temp[temp.length - 1].afterRender;
     temp.length = 0;
     return meshData;
@@ -10435,7 +10442,7 @@ function* compress(renderer, meshes, ignoreTrasnparent = false) {
           enableBlend = false;
         } else if (size) {
           const lastMesh = temp[temp.length - 1];
-          if (lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || lastMesh.mode !== mesh.mode || !!lastMesh.meshData.cells !== !!mesh.meshData.cells || !compareUniform(lastMesh, mesh, temp))) {
+          if (lastMesh && (lastMesh.filterCanvas || lastMesh.afterRender || mesh.beforeRender || lastMesh.pass.length || mesh.pass.length || lastMesh.program !== mesh.program || !compareUniform(lastMesh, mesh, temp))) {
             yield packData(temp, enableBlend);
             size = 0;
             enableBlend = false;
@@ -10479,14 +10486,13 @@ function allocateBuffer(meshes, bufferCache) {
   let colorCount = 0;
   let count = 0;
   const program = meshes[0].program;
-  const hasCell = !!meshes[0].meshData.cells;
   for (let i = 0; i < meshes.length; i++) {
     const mesh = meshes[i].meshData;
     if (mesh) {
       count += mesh.positions.length;
       const dimension = mesh.positions[0].length;
       positionsCount += mesh.positions.length * dimension;
-      if (hasCell) cellsCount += mesh.cells.length * 3;
+      cellsCount += mesh.cells.length * 3;
       colorCount += mesh.attributes.a_color.length * 4;
       const _textureCoord = mesh.textureCoord;
       if (_textureCoord) {
@@ -10505,7 +10511,7 @@ function allocateBuffer(meshes, bufferCache) {
   if (!bufferCache.positions || bufferCache.positions.length < positionsCount) {
     bufferCache.positions = new Float32Array(positionsCount);
   }
-  if (hasCell && (!bufferCache.cells || bufferCache.cells.length < cellsCount)) {
+  if (!bufferCache.cells || bufferCache.cells.length < cellsCount) {
     bufferCache.cells = new Uint16Array(cellsCount);
   }
   if (textureCoordCount) {
@@ -10556,10 +10562,6 @@ function flattenMeshes(meshes, bufferCache) {
   let cidx = 0;
   const uniforms = meshes[0] ? meshes[0].uniforms || {} : {};
   const program = meshes[0] ? meshes[0].program : null;
-  let hasCell = false;
-  if (meshes[0]) {
-    hasCell = !!meshes[0].cells || meshes[0].meshData && !!meshes[0].meshData.cells;
-  }
   if (bufferCache) {
     allocateBuffer(meshes, bufferCache);
     cells = bufferCache.cells;
@@ -10588,18 +10590,16 @@ function flattenMeshes(meshes, bufferCache) {
       } else {
         positions.push(...mesh.positions);
       }
-      if (hasCell) {
-        const _cells = mesh.cells;
-        for (let j = 0; j < _cells.length; j++) {
-          const cell = _cells[j];
-          if (bufferCache) {
-            const o = 3 * (cidx + j);
-            cells[o] = cell[0] + idx;
-            cells[o + 1] = cell[1] + idx;
-            cells[o + 2] = cell[2] + idx;
-          } else {
-            cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
-          }
+      const _cells = mesh.cells;
+      for (let j = 0; j < _cells.length; j++) {
+        const cell = _cells[j];
+        if (bufferCache) {
+          const o = 3 * (cidx + j);
+          cells[o] = cell[0] + idx;
+          cells[o + 1] = cell[1] + idx;
+          cells[o + 2] = cell[2] + idx;
+        } else {
+          cells.push([cell[0] + idx, cell[1] + idx, cell[2] + idx]);
         }
       }
       // cells.push(...mesh.cells.map(cell => cell.map(c => c + idx)));
@@ -10684,21 +10684,19 @@ function flattenMeshes(meshes, bufferCache) {
         }
       }
       idx += mesh.positions.length;
-      if (hasCell) cidx += mesh.cells.length;
+      cidx += mesh.cells.length;
     }
   }
   attributes.a_color = a_color;
   if (hasSourceRect && a_sourceRect && a_sourceRect.length > 0) attributes.a_sourceRect = a_sourceRect;
   const ret = {
     positions,
+    cells,
     attributes,
     uniforms,
+    cellsCount: cidx * 3,
     program
   };
-  if (hasCell) {
-    ret.cells = cells;
-    ret.cellsCount = cidx * 3;
-  }
   if (textureCoord && textureCoord.length) {
     ret.textureCoord = textureCoord;
   }
@@ -31188,6 +31186,7 @@ const _tickRender = Symbol('tickRender');
 const _pass = Symbol('pass');
 const _fbo = Symbol('fbo');
 const _tickers = Symbol('tickers');
+const _destroyed = Symbol('destroyed');
 const _layerTransformInvert = Symbol('layerTransformInvert');
 function normalizeRendererContext(renderer) {
   if (!renderer || !renderer.options) return null;
@@ -31235,6 +31234,7 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     this.setResolution(canvas);
     this.canvas = canvas;
     this[_timeline] = new sprite_animator__WEBPACK_IMPORTED_MODULE_1__["Timeline"]();
+    this[_destroyed] = false;
     this.__mouseCapturedTarget = null;
     this[_layerTransformInvert] = null;
   }
@@ -31278,6 +31278,15 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
   get renderer() {
     return this[_renderer];
   }
+  transferToImageBitmap() {
+    const canvas = this.canvas;
+    if (!canvas || typeof canvas.transferToImageBitmap !== 'function') {
+      throw new Error('transfer-to-image-bitmap-unavailable');
+    }
+    const imageBitmap = canvas.transferToImageBitmap();
+    if (!imageBitmap) throw new Error('transfer-to-image-bitmap-empty');
+    return imageBitmap;
+  }
   get renderOffset() {
     if (this.parent && this.parent.options) {
       const {
@@ -31314,8 +31323,8 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
     return this[_layerTransformInvert];
   }
   forceContextLoss() {
-    const gl = this.renderer.glRenderer;
-    if (gl) {
+    const gl = this.renderer.glRenderer && this.renderer.glRenderer.gl;
+    if (gl && typeof gl.getExtension === 'function') {
       const ext = gl.getExtension('WEBGL_lose_context');
       if (ext) {
         ext.loseContext();
@@ -31323,6 +31332,38 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       }
     }
     return false;
+  }
+  destroy() {
+    if (this[_destroyed]) return false;
+    this[_destroyed] = true;
+    this[_autoRender] = false;
+    let cleanupError;
+    const cleanup = callback => {
+      try {
+        callback();
+      } catch (error) {
+        cleanupError = cleanupError || error;
+      }
+    };
+    this[_tickers] = [];
+    this.__mouseCapturedTarget = null;
+    cleanup(() => this.cancelPendingRender());
+    cleanup(() => this.removeAllChildren());
+    cleanup(() => this.deactivateAnimations());
+    this[_pass] = [];
+    this[_fbo] = null;
+    const glRenderer = this.renderer.glRenderer;
+    let programs = [];
+    if (glRenderer && glRenderer.programs) {
+      cleanup(() => {
+        programs = [...glRenderer.programs];
+      });
+      programs.forEach(program => cleanup(() => glRenderer.deleteProgram(program)));
+    }
+    cleanup(() => this.forceContextLoss());
+    cleanup(() => this.remove());
+    if (cleanupError) throw cleanupError;
+    return true;
   }
 
   // isPointCollision(x, y) {
@@ -31432,6 +31473,7 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
 
   /* override */
   forceUpdate() {
+    if (this[_destroyed]) return;
     if (!this[_prepareRender]) {
       if (this.parent && this.parent.hasOffscreenCanvas) {
         this.parent.forceUpdate();
@@ -31509,48 +31551,57 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
   }
   _prepareRenderFinished() {
     if (this[_prepareRender]) {
-      if (this[_prepareRender]._requestID) {
+      if (this[_prepareRender]._requestID != null) {
         Object(_utils_animation_frame__WEBPACK_IMPORTED_MODULE_3__["cancelAnimationFrame"])(this[_prepareRender]._requestID);
       }
       this[_prepareRender]._resolve();
       delete this[_prepareRender];
     }
   }
+  cancelPendingRender() {
+    const hasPendingRender = !!this[_prepareRender];
+    this._prepareRenderFinished();
+    return hasPendingRender;
+  }
   render({
     clear = true
   } = {}) {
-    const fbo = this[_pass].length ? this.getFBO() : null;
-    if (fbo) {
-      this.renderer.glRenderer.bindFBO(fbo.target);
-    }
-    if (clear) this[_renderer].clear();
-    const meshes = this.draw();
-    if (meshes && meshes.length) {
-      this.renderer.drawMeshes(meshes);
-      if (this.canvas.draw) this.canvas.draw();
-    }
-    if (fbo) {
-      const renderer = this.renderer.glRenderer;
-      const len = this[_pass].length;
-      const {
-        width,
-        height
-      } = this.getResolution();
-      const rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
-      this[_pass].forEach((pass, idx) => {
-        pass.blend = true;
-        pass.setTexture(fbo.target.texture, {
-          rect
+    if (this[_destroyed]) return;
+    try {
+      const fbo = this[_pass].length ? this.getFBO() : null;
+      if (fbo) {
+        this.renderer.glRenderer.bindFBO(fbo.target);
+      }
+      if (clear) this[_renderer].clear();
+      const meshes = this.draw();
+      if (meshes && meshes.length) {
+        this.renderer.drawMeshes(meshes);
+        if (this.canvas.draw) this.canvas.draw();
+      }
+      if (fbo) {
+        const renderer = this.renderer.glRenderer;
+        const len = this[_pass].length;
+        const {
+          width,
+          height
+        } = this.getResolution();
+        const rect = [0, 0, width / this.displayRatio, height / this.displayRatio];
+        this[_pass].forEach((pass, idx) => {
+          pass.blend = true;
+          pass.setTexture(fbo.target.texture, {
+            rect
+          });
+          if (idx === len - 1) renderer.bindFBO(null);else {
+            fbo.swap();
+            renderer.bindFBO(fbo.target);
+          }
+          this[_renderer].clear();
+          this.renderer.drawMeshes([pass]);
         });
-        if (idx === len - 1) renderer.bindFBO(null);else {
-          fbo.swap();
-          renderer.bindFBO(fbo.target);
-        }
-        this[_renderer].clear();
-        this.renderer.drawMeshes([pass]);
-      });
+      }
+    } finally {
+      this._prepareRenderFinished();
     }
-    this._prepareRenderFinished();
   }
 
   /* override */
@@ -31609,6 +31660,7 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         duration = Infinity
       } = _ref,
       timelineOptions = _objectWithoutProperties(_ref, _excluded);
+    if (this[_destroyed]) return;
     // this._prepareRenderFinished();
     const t = this.timeline.fork(timelineOptions);
     const layer = this;
@@ -31623,11 +31675,11 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
       const _update = () => {
         // const ret = handler ? handler(t.currentTime, p) : null;
         const ret = this[_tickers].map(({
-          handler,
-          duration
+          handler: tickerHandler,
+          duration: tickerDuration
         }) => {
-          const p = Math.min(1.0, t.currentTime / duration);
-          const value = handler ? handler(t.currentTime, p) : null;
+          const p = Math.min(1.0, t.currentTime / tickerDuration);
+          const value = tickerHandler ? tickerHandler(t.currentTime, p) : null;
           return {
             value,
             p
@@ -31635,8 +31687,9 @@ class Layer extends _group__WEBPACK_IMPORTED_MODULE_4__["default"] {
         });
         if (!layer[_tickRender]) {
           layer[_tickRender] = Promise.resolve().then(() => {
-            if (layer[_autoRender]) layer.render();
             delete layer[_tickRender];
+            if (layer[_destroyed]) return;
+            if (layer[_autoRender]) layer.render();
             for (let i = ret.length - 1; i >= 0; i--) {
               const {
                 value,
@@ -33000,6 +33053,525 @@ class MaskHandle {
   }
 }
 
+/***/ }),
+/* 288 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RENDER_TEST_CANVAS_SIZE", function() { return RENDER_TEST_CANVAS_SIZE; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "RENDER_TEST_RECT", function() { return RENDER_TEST_RECT; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "releaseLayerRenderingProbe", function() { return releaseLayerRenderingProbe; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "probeLayerRendering", function() { return probeLayerRendering; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "probeLayerRenderingWithImageBitmap", function() { return probeLayerRenderingWithImageBitmap; });
+/* harmony import */ var _node_rect__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(224);
+__webpack_require__(1).glMatrix.setMatrixArrayType(Array);
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+
+const RENDER_TEST_CANVAS_SIZE = 8;
+const RENDER_TEST_RECT = {
+  x: 1,
+  y: 1,
+  width: 3,
+  height: 2
+};
+const ExpectedColor = [255, 0, 0, 255];
+const TransparentColor = [0, 0, 0, 0];
+const MaxInfoLogLength = 512;
+const DeferredProbeCleanup = new WeakMap();
+function getErrorMessage(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+function truncateInfoLog(value) {
+  return value ? value.slice(0, MaxInfoLogLength) : undefined;
+}
+function releaseCanvasContext(canvas, contextType) {
+  if (!canvas || contextType === '2d' || typeof canvas.getContext !== 'function') return;
+  const contextTypes = contextType === 'webgl2' ? ['webgl2', 'webgl'] : [contextType];
+  for (let i = 0; i < contextTypes.length; i++) {
+    try {
+      const gl = canvas.getContext(contextTypes[i]);
+      const extension = gl && gl.getExtension('WEBGL_lose_context');
+      if (extension) {
+        extension.loseContext();
+        return;
+      }
+    } catch (error) {
+      // Preserve the probe result when best-effort cleanup fails.
+    }
+  }
+}
+function isSameColor(actual, expected, alphaOnly = false) {
+  if (alphaOnly) return actual[3] <= 5;
+  return actual[3] >= 16 && actual[0] >= actual[3] - 5 && actual[1] <= 5 && actual[2] <= 5;
+}
+function checkPoint(getPixel, point, expected, inside) {
+  const [x, y] = point;
+  const actual = getPixel(x, y);
+  const ok = isSameColor(actual, expected, !inside);
+  return {
+    x,
+    y,
+    expected,
+    actual,
+    inside,
+    ok
+  };
+}
+function clamp(value, min, max) {
+  return Math.min(max, Math.max(min, value));
+}
+function normalizeProbeProfile(canvas) {
+  const width = RENDER_TEST_CANVAS_SIZE;
+  const height = RENDER_TEST_CANVAS_SIZE;
+  return {
+    width,
+    height,
+    finalWidth: width,
+    finalHeight: height,
+    displayRatio: 1,
+    testRect: _objectSpread({}, RENDER_TEST_RECT),
+    initialCanvasSize: {
+      width: Number(canvas && canvas.width) || 0,
+      height: Number(canvas && canvas.height) || 0
+    }
+  };
+}
+function toPixel(value, displayRatio) {
+  return Math.floor(value * displayRatio);
+}
+function createProbeLayout(canvas, profile) {
+  const backingWidth = Math.max(1, Math.floor(Number(canvas && canvas.width)) || toPixel(profile.width, profile.displayRatio));
+  const backingHeight = Math.max(1, Math.floor(Number(canvas && canvas.height)) || toPixel(profile.height, profile.displayRatio));
+  const {
+    testRect,
+    displayRatio
+  } = profile;
+  const strokeY = testRect.y + Math.min(0.5, testRect.height * 0.25);
+  const imageBitmapRect = {
+    x: clamp(toPixel(testRect.x, displayRatio), 0, backingWidth - 1),
+    y: clamp(toPixel(testRect.y, displayRatio), 0, backingHeight - 1),
+    width: Math.max(1, toPixel(testRect.width, displayRatio) || 1),
+    height: Math.max(1, toPixel(testRect.height, displayRatio) || 1)
+  };
+  imageBitmapRect.width = Math.min(imageBitmapRect.width, backingWidth - imageBitmapRect.x);
+  imageBitmapRect.height = Math.min(imageBitmapRect.height, backingHeight - imageBitmapRect.y);
+  const insidePoints = [[clamp(toPixel(testRect.x + testRect.width * 0.25, displayRatio), 0, backingWidth - 1), clamp(toPixel(strokeY, displayRatio), 0, backingHeight - 1)], [clamp(toPixel(testRect.x + testRect.width * 0.75, displayRatio), 0, backingWidth - 1), clamp(toPixel(strokeY, displayRatio), 0, backingHeight - 1)]];
+  const outsideCandidates = insidePoints.map(([xValue, yValue]) => [xValue, backingHeight - 1 - yValue]).concat([[0, 0], [backingWidth - 1, backingHeight - 1]]);
+  const insideKeys = new Set(insidePoints.map(point => point.join(':')));
+  const outsideKeys = new Set();
+  const outsidePoints = outsideCandidates.filter(point => {
+    const key = point.join(':');
+    if (insideKeys.has(key) || outsideKeys.has(key)) return false;
+    outsideKeys.add(key);
+    return true;
+  });
+  return _objectSpread(_objectSpread({}, profile), {}, {
+    canvasSize: {
+      width: backingWidth,
+      height: backingHeight
+    },
+    imageBitmapRect,
+    insidePoints,
+    outsidePoints
+  });
+}
+function probeLayoutDetails(layout) {
+  if (!layout) return {};
+  return {
+    canvasSize: layout.canvasSize,
+    logicalSize: {
+      width: layout.width,
+      height: layout.height
+    },
+    initialLogicalSize: {
+      width: layout.initialWidth,
+      height: layout.initialHeight
+    },
+    displayRatio: layout.displayRatio,
+    testRect: layout.testRect,
+    imageBitmapRect: layout.imageBitmapRect
+  };
+}
+function checkPixels(getPixel, layout) {
+  const checks = layout.insidePoints.map(point => {
+    return checkPoint(getPixel, point, ExpectedColor, true);
+  }).concat(layout.outsidePoints.map(point => {
+    return checkPoint(getPixel, point, TransparentColor, false);
+  }));
+  return {
+    passed: checks.every(({
+      ok
+    }) => ok),
+    checks
+  };
+}
+function createExpectedPixelChecks(layout) {
+  return layout.insidePoints.map(([x, y]) => ({
+    x,
+    y,
+    expected: ExpectedColor,
+    inside: true
+  })).concat(layout.outsidePoints.map(([x, y]) => ({
+    x,
+    y,
+    expected: TransparentColor,
+    inside: false
+  })));
+}
+function createProbeFailure(contextType, stage, error, details = {}) {
+  return _objectSpread({
+    contextType,
+    passed: false,
+    stage,
+    error: error ? getErrorMessage(error) : undefined
+  }, details);
+}
+function throwProbeFailure(stage, error, details = {}) {
+  const failure = new Error(getErrorMessage(error));
+  failure.renderingProbe = {
+    stage,
+    details
+  };
+  throw failure;
+}
+function readCanvasPixels(canvas, state, layout) {
+  state.stage = 'read-pixels';
+  const context = canvas.getContext('2d');
+  if (!context) throwProbeFailure(state.stage, '2d-context-unavailable');
+  return checkPixels((x, y) => {
+    return Array.from(context.getImageData(x, y, 1, 1).data.slice(0, 4));
+  }, layout);
+}
+function readWebGLPixels(layer, state, layout) {
+  state.stage = 'context';
+  const gl = layer.gl;
+  if (!gl) throwProbeFailure(state.stage, 'webgl-context-unavailable');
+  const contextLost = gl.isContextLost ? gl.isContextLost() : false;
+  if (contextLost) throwProbeFailure(state.stage, 'context-lost', {
+    contextLost
+  });
+  state.stage = 'current-program';
+  const program = gl.getParameter(gl.CURRENT_PROGRAM);
+  if (!program) throwProbeFailure(state.stage, 'current-program-missing');
+  state.stage = 'link';
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    const programInfoLog = gl.getProgramInfoLog ? truncateInfoLog(gl.getProgramInfoLog(program)) : undefined;
+    throwProbeFailure(state.stage, 'program-link-failed', {
+      programInfoLog
+    });
+  }
+  state.stage = 'program-metadata';
+  if (!program.uniforms) {
+    throwProbeFailure(state.stage, 'current-program-metadata-missing');
+  }
+  state.stage = 'draw';
+  const glError = gl.getError();
+  if (glError !== gl.NO_ERROR) {
+    throwProbeFailure(state.stage, 'webgl-error', {
+      glError
+    });
+  }
+  state.stage = 'read-pixels';
+  const pixelResult = checkPixels((x, y) => {
+    const pixels = new Uint8Array(4);
+    const bottomUpY = layout.canvasSize.height - 1 - y;
+    gl.readPixels(x, bottomUpY, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+    return Array.from(pixels);
+  }, layout);
+  const readError = gl.getError();
+  if (readError !== gl.NO_ERROR) {
+    throwProbeFailure(state.stage, 'webgl-read-pixels-error', {
+      glError: readError
+    });
+  }
+  return pixelResult;
+}
+function isAcceptedActualContext(requestedContextType, actualContextType) {
+  if (requestedContextType === 'webgl2') {
+    return actualContextType === 'webgl2' || actualContextType === 'webgl';
+  }
+  return requestedContextType === actualContextType;
+}
+function createProbeSceneContainer(canvas, profile, options, state) {
+  if (typeof options.createSceneContainer === 'function') {
+    const container = options.createSceneContainer(profile.width, profile.height);
+    if (container) return container;
+  }
+  if (typeof OffscreenCanvas === 'function') {
+    return new OffscreenCanvas(profile.width, profile.height);
+  }
+  throwProbeFailure(state.stage, 'scene-container-unavailable', {
+    initialCanvasSize: profile.initialCanvasSize
+  });
+}
+function createProbeSceneLayer(canvas, options, contextType, state) {
+  const profile = normalizeProbeProfile(canvas, options);
+  const sceneOptions = _objectSpread({}, options);
+  const Scene = sceneOptions.Scene;
+  delete sceneOptions.Scene;
+  delete sceneOptions.captureImageBitmap;
+  delete sceneOptions.createSceneContainer;
+  delete sceneOptions.testRect;
+  delete sceneOptions.finalWidth;
+  delete sceneOptions.finalHeight;
+  delete sceneOptions.cameraOpt;
+  if (typeof Scene !== 'function') {
+    throwProbeFailure(state.stage, 'scene-constructor-unavailable');
+  }
+  const sceneContainer = createProbeSceneContainer(canvas, profile, options, state);
+  const scene = new Scene(_objectSpread(_objectSpread({}, sceneOptions), {}, {
+    // Match the appliance Worker topology: the Scene owns an inert container,
+    // while the Layer owns the canvas whose framebuffer is captured.
+    container: sceneContainer,
+    width: profile.width,
+    height: profile.height,
+    displayRatio: profile.displayRatio,
+    autoResize: false,
+    contextType
+  }));
+  let layer;
+  try {
+    const layerOptions = _objectSpread(_objectSpread({}, sceneOptions), {}, {
+      width: profile.width,
+      height: profile.height,
+      contextType,
+      autoRender: false
+    });
+    // OffscreenTransfer owns a pre-transferred DOM canvas. ImageBitmap owns
+    // no external canvas, matching the business FullLayer lifecycle where
+    // SpriteJS creates a 300x150 surface before WorkerScene resizes it.
+    if (canvas) layerOptions.canvas = canvas;
+    layer = scene.layer('render-probe', layerOptions);
+  } catch (error) {
+    state.scene = scene;
+    state.profile = profile;
+    throw error;
+  }
+  const renderCanvas = layer.canvas || canvas;
+  if (!renderCanvas) {
+    state.scene = scene;
+    state.layer = layer;
+    throwProbeFailure(state.stage, 'layer-canvas-unavailable');
+  }
+  const finalProfile = _objectSpread(_objectSpread({}, profile), {}, {
+    initialWidth: profile.width,
+    initialHeight: profile.height
+  });
+  const layout = createProbeLayout(renderCanvas, finalProfile);
+  state.scene = scene;
+  state.layer = layer;
+  state.canvas = renderCanvas;
+  state.layout = layout;
+  return {
+    scene,
+    layer,
+    layout,
+    canvas: renderCanvas
+  };
+}
+function renderProbeLayer(layer, requestedContextType, state, layout) {
+  const actualContextType = layer.renderer.options.contextType;
+  if (!isAcceptedActualContext(requestedContextType, actualContextType)) {
+    throwProbeFailure(state.stage, 'context-type-mismatch', {
+      actualContextType
+    });
+  }
+  const {
+    x,
+    y,
+    width,
+    height
+  } = layout.testRect;
+  layer.append(new _node_rect__WEBPACK_IMPORTED_MODULE_0__["default"]({
+    pos: [x, y],
+    size: [width, height],
+    fillColor: 'rgba(255, 0, 0, 1)'
+  }));
+  state.stage = 'render';
+  layer.render();
+  return actualContextType;
+}
+function readProbeLayerPixels(layer, canvas, state, layout) {
+  const pixelResult = layer.renderer.options.contextType === '2d' ? readCanvasPixels(canvas, state, layout) : readWebGLPixels(layer, state, layout);
+  if (!pixelResult.passed) {
+    throwProbeFailure(state.stage, 'pixel-check-failed', _objectSpread(_objectSpread({}, probeLayoutDetails(layout)), {}, {
+      pixelChecks: pixelResult.checks
+    }));
+  }
+  return pixelResult;
+}
+function captureProbeImageBitmap(canvas, captureImageBitmap, pixelChecks, state) {
+  if (!captureImageBitmap) return undefined;
+  state.stage = 'capture-image-bitmap';
+  if (!canvas || typeof canvas.transferToImageBitmap !== 'function') {
+    throwProbeFailure(state.stage, 'transfer-to-image-bitmap-unavailable', {
+      pixelChecks
+    });
+  }
+  const imageBitmap = canvas.transferToImageBitmap();
+  if (!imageBitmap) {
+    throwProbeFailure(state.stage, 'transfer-to-image-bitmap-empty', {
+      pixelChecks
+    });
+  }
+  return imageBitmap;
+}
+function closeProbeImageBitmap(result) {
+  if (!result.imageBitmap) return;
+  try {
+    result.imageBitmap.close();
+  } catch (error) {
+    // Preserve the Layer cleanup failure as the primary result.
+  }
+}
+function finalizeProbeResult(state, canvas, contextType, result) {
+  const layer = state.layer;
+  if (!layer) {
+    releaseCanvasContext(canvas, contextType);
+    return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed: true
+    });
+  }
+  try {
+    const destroyed = layer.destroy() !== false;
+    if (!destroyed && result.passed) {
+      closeProbeImageBitmap(result);
+      return createProbeFailure(contextType, 'destroy', 'layer-already-destroyed', _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+        destroyed: false
+      }));
+    }
+    return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed
+    });
+  } catch (error) {
+    if (!result.passed) return _objectSpread(_objectSpread({}, result), {}, {
+      destroyed: false
+    });
+    closeProbeImageBitmap(result);
+    return createProbeFailure(contextType, 'destroy', error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+      destroyed: false
+    }));
+  }
+}
+function deferProbeCleanup(state, canvas, contextType, result) {
+  const deferredResult = _objectSpread(_objectSpread({}, result), {}, {
+    destroyed: false
+  });
+  DeferredProbeCleanup.set(deferredResult, {
+    state,
+    canvas,
+    contextType
+  });
+  return deferredResult;
+}
+function releaseLayerRenderingProbe(result) {
+  if (!result || typeof result !== 'object') return false;
+  const cleanup = DeferredProbeCleanup.get(result);
+  if (!cleanup) return result.destroyed === true;
+  DeferredProbeCleanup.delete(result);
+  const finalized = finalizeProbeResult(cleanup.state, cleanup.canvas, cleanup.contextType, result);
+  Object.assign(result, finalized);
+  return result.destroyed === true;
+}
+function probeLayerRendering(canvas, options = {}) {
+  const contextType = options.contextType || 'webgl2';
+  const captureImageBitmap = options.captureImageBitmap === true;
+  const state = {
+    stage: 'layer-init'
+  };
+  let result;
+  try {
+    const {
+      layer,
+      layout,
+      canvas: renderCanvas
+    } = createProbeSceneLayer(canvas, options, contextType, state);
+    const actualContextType = renderProbeLayer(layer, contextType, state, layout);
+    const pixelResult = readProbeLayerPixels(layer, renderCanvas, state, layout);
+    const imageBitmap = captureProbeImageBitmap(renderCanvas, captureImageBitmap, pixelResult.checks, state);
+    result = _objectSpread(_objectSpread({
+      contextType,
+      actualContextType,
+      passed: true
+    }, probeLayoutDetails(layout)), {}, {
+      pixelChecks: pixelResult.checks,
+      imageBitmap
+    });
+  } catch (error) {
+    const probeFailure = error && error.renderingProbe;
+    result = createProbeFailure(contextType, probeFailure ? probeFailure.stage : state.stage, error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), probeFailure ? probeFailure.details : undefined));
+  }
+  if (result.passed) {
+    return deferProbeCleanup(state, state.canvas || canvas, contextType, result);
+  }
+  return finalizeProbeResult(state, state.canvas || canvas, contextType, result);
+}
+async function probeLayerRenderingWithImageBitmap(canvas, options = {}) {
+  const contextType = options.contextType || 'webgl2';
+  const state = {
+    stage: 'layer-init'
+  };
+  let result;
+  let imageBitmap;
+  try {
+    const {
+      layer,
+      layout,
+      canvas: renderCanvas
+    } = createProbeSceneLayer(canvas, options, contextType, state);
+    const actualContextType = renderProbeLayer(layer, contextType, state, layout);
+    // Match the business render path exactly. FullLayer capture transfers the
+    // rendered frame directly and does not add a diagnostic readback first.
+    const expectedPixelChecks = createExpectedPixelChecks(layout);
+    state.expectedPixelChecks = expectedPixelChecks;
+    state.stage = 'capture-image-bitmap';
+    imageBitmap = layer.transferToImageBitmap();
+    if (!imageBitmap) {
+      throwProbeFailure(state.stage, 'transfer-to-image-bitmap-empty', probeLayoutDetails(layout));
+    }
+    result = _objectSpread(_objectSpread({
+      contextType,
+      actualContextType,
+      passed: true
+    }, probeLayoutDetails(layout)), {}, {
+      imageBitmapRect: {
+        x: 0,
+        y: 0,
+        width: layout.canvasSize.width,
+        height: layout.canvasSize.height
+      },
+      expectedPixelChecks,
+      imageBitmap
+    });
+  } catch (error) {
+    if (imageBitmap) {
+      try {
+        imageBitmap.close();
+      } catch (closeError) {
+        // Preserve the probe failure as the primary result.
+      }
+      imageBitmap = undefined;
+    }
+    const probeFailure = error && error.renderingProbe;
+    result = createProbeFailure(contextType, probeFailure ? probeFailure.stage : state.stage, error, _objectSpread(_objectSpread({}, probeLayoutDetails(state.layout)), {}, {
+      expectedPixelChecks: state.expectedPixelChecks
+    }, probeFailure ? probeFailure.details : undefined));
+  }
+  if (result.passed && result.imageBitmap) {
+    // Chromium/WebView 71 keeps a transferred WebGL ImageBitmap backed by the
+    // source context until postMessage detaches it. Losing the context first
+    // turns the destination frame opaque black, so the caller must release the
+    // probe immediately after transferring the bitmap.
+    return deferProbeCleanup(state, state.canvas || canvas, contextType, result);
+  }
+  return finalizeProbeResult(state, state.canvas || canvas, contextType, result);
+}
+
 /***/ })
 /******/ ]);
 
@@ -33033,6 +33605,9 @@ const _spritejs$helpers = spritejs['helpers'];
 const _spritejs$createElement = spritejs['createElement'];
 const _spritejs$isSpriteNode = spritejs['isSpriteNode'];
 const _spritejs$registerNode = spritejs['registerNode'];
+const _spritejs$probeLayerRendering = spritejs['probeLayerRendering'];
+const _spritejs$probeLayerRenderingWithImageBitmap = spritejs['probeLayerRenderingWithImageBitmap'];
+const _spritejs$releaseLayerRenderingProbe = spritejs['releaseLayerRenderingProbe'];
 const _spritejs$requestAnimationFrame = spritejs['requestAnimationFrame'];
 const _spritejs$cancelAnimationFrame = spritejs['cancelAnimationFrame'];
 const _spritejs$ENV = spritejs['ENV'];
@@ -33066,6 +33641,9 @@ export {
     _spritejs$createElement as createElement,
     _spritejs$isSpriteNode as isSpriteNode,
     _spritejs$registerNode as registerNode,
+    _spritejs$probeLayerRendering as probeLayerRendering,
+    _spritejs$probeLayerRenderingWithImageBitmap as probeLayerRenderingWithImageBitmap,
+    _spritejs$releaseLayerRenderingProbe as releaseLayerRenderingProbe,
     _spritejs$requestAnimationFrame as requestAnimationFrame,
     _spritejs$cancelAnimationFrame as cancelAnimationFrame,
     _spritejs$ENV as ENV

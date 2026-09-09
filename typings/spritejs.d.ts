@@ -1440,6 +1440,8 @@ declare namespace spritejs {
      * @param options 
      */
     render(options?: Record<string, any>): void;
+    /** Transfer the latest Layer frame and replace its OffscreenCanvas drawing buffer. */
+    transferToImageBitmap(): ImageBitmap;
     /**
      * Set the context resolution of the element.
      * @param resolution 
@@ -1486,13 +1488,56 @@ declare namespace spritejs {
     destroyed: boolean;
     /** Optional transferable frame captured before the probe Layer is destroyed. */
     imageBitmap?: ImageBitmap;
+    /** Full backing-store rect represented by the transferred ImageBitmap. */
+    imageBitmapRect?: {x: number; y: number; width: number; height: number};
+    /** Physical backing-store size used by the probe. */
+    canvasSize?: {width: number; height: number};
+    /** Logical CSS-pixel size used to construct the WorkerScene. */
+    logicalSize?: {width: number; height: number};
+    /** Logical size used before an optional business-style Scene resize. */
+    initialLogicalSize?: {width: number; height: number};
+    /** WorkerScene display ratio used by the probe. */
+    displayRatio?: number;
+    /** Logical CSS-pixel geometry rendered by the probe. */
+    testRect?: {x: number; y: number; width: number; height: number};
     pixelChecks?: LayerRenderingProbePixelCheck[];
+    /** Expected destination samples when capture must not read the source framebuffer. */
+    expectedPixelChecks?: Array<
+      Pick<LayerRenderingProbePixelCheck, 'x' | 'y' | 'expected' | 'inside'>
+    >;
+  };
+
+  export type LayerRenderingProbeOptions = Record<string, any> & {
+    /** Scene constructor exported by the active SpriteJS runtime. */
+    Scene?: new (options: Record<string, any>) => Scene;
+    /** Test hook for constructing the Scene container separately from the Layer canvas. */
+    createSceneContainer?: (width: number, height: number) => OffscreenCanvas;
+    contextType?: 'webgl2' | 'webgl' | '2d';
+    width?: number;
+    height?: number;
+    /** Camera-catch-up size applied after Layer creation and before rendering. */
+    finalWidth?: number;
+    finalHeight?: number;
+    displayRatio?: number;
+    bufferSize?: number;
+    cameraOpt?: {centerX: number; centerY: number; scale: number};
+    testRect?: {x: number; y: number; width: number; height: number};
   };
 
   export function probeLayerRendering(
     canvas: HTMLCanvasElement | OffscreenCanvas,
-    options?: Record<string, any> & {captureImageBitmap?: boolean},
+    options?: LayerRenderingProbeOptions & {captureImageBitmap?: boolean},
   ): LayerRenderingProbeResult;
+
+  export function probeLayerRenderingWithImageBitmap(
+    canvas: HTMLCanvasElement | OffscreenCanvas | undefined,
+    options?: LayerRenderingProbeOptions,
+  ): Promise<LayerRenderingProbeResult>;
+
+  /** Release the probe Layer after its ImageBitmap has been transferred. */
+  export function releaseLayerRenderingProbe(
+    result: LayerRenderingProbeResult,
+  ): boolean;
 
   /**
    * LayerWorker inherits from a worker object. It can render a layer in the web worker.

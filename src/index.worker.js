@@ -25,7 +25,11 @@ import Group from './node/group';
 import Layer from './node/layer';
 import SpriteSvg from './node/spritesvg';
 import ownerDocument from './document';
-import {probeLayerRendering} from './rendering-probe';
+import {
+  probeLayerRendering,
+  probeLayerRenderingWithImageBitmap,
+  releaseLayerRenderingProbe,
+} from './rendering-probe';
 
 import {parseColor, Gradient} from './utils/color';
 import {sizeToPixel, toArray, toString, toNumber} from './utils/attribute_value';
@@ -80,6 +84,8 @@ export {
   isSpriteNode,
   registerNode,
   probeLayerRendering,
+  probeLayerRenderingWithImageBitmap,
+  releaseLayerRenderingProbe,
 
   layerCreated,
 
