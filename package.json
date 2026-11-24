@@ -33,6 +33,7 @@
   "scripts": {
     "test": "jest --coverage",
     "test:mask": "node -r @babel/register test/mask.unit.js",
+    "test:opacity": "node -r @babel/register scripts/node-opacity.test.js",
     "test:rendering-probe": "node -r @babel/register scripts/rendering-probe.test.js",
     "test:build": "jest --updateSnapshot --coverage",
     "test:coveralls": "jest --coverage --coverageReporters=text-lcov | coveralls",
