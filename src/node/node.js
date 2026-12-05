@@ -74,8 +74,9 @@ export default class Node {
 
   get opacity() {
     let opacity = this.attributes.opacity;
-    if(this.parent && this.parent.opacity != null) {
-      opacity *= this.parent.opacity;
+    const parentOpacity = this.parent && this.parent.opacity;
+    if(parentOpacity != null) {
+      opacity *= parentOpacity;
     }
     return opacity;
   }

@@ -2,10 +2,11 @@
 import {parseColor} from '../utils/color';
 import ownerDocument from '../document';
 
-import CSSselect from 'css-select';
+import {compile as compileSelector, is, selectAll, selectOne} from 'css-select';
 
 function isTag(elem) {
-  return elem.nodeType === 1 || ownerDocument.isSpriteNode(elem.nodeName);
+  return elem.nodeType === 1
+    || (typeof elem.nodeName === 'string' && ownerDocument.isSpriteNode(elem.nodeName));
 }
 
 function getChildren(elem) {
@@ -153,17 +154,17 @@ function resolveQuery(query) {
 }
 
 export function querySelectorAll(query, elems) {
-  return CSSselect.selectAll(resolveQuery(query), elems, {adapter});
+  return selectAll(resolveQuery(query), elems, {adapter});
 }
 
 export function querySelector(query, elems) {
-  return CSSselect.selectOne(resolveQuery(query), elems, {adapter});
+  return selectOne(resolveQuery(query), elems, {adapter});
 }
 
 export function isMatched(elem, query) {
-  return CSSselect.is(elem, resolveQuery(query), {adapter});
+  return is(elem, resolveQuery(query), {adapter});
 }
 
 export function compile(query) {
-  return CSSselect.compile(resolveQuery(query), {adapter});
+  return compileSelector(resolveQuery(query), {adapter});
 }
