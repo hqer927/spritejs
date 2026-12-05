@@ -5,7 +5,8 @@ import ownerDocument from '../document';
 import {compile as compileSelector, is, selectAll, selectOne} from 'css-select';
 
 function isTag(elem) {
-  return elem.nodeType === 1 || ownerDocument.isSpriteNode(elem.nodeName);
+  return elem.nodeType === 1
+    || (typeof elem.nodeName === 'string' && ownerDocument.isSpriteNode(elem.nodeName));
 }
 
 function getChildren(elem) {
