@@ -8,6 +8,17 @@ const setAttribute = Symbol.for('spritejs_setAttribute');
 const getAttribute = Symbol.for('spritejs_getAttribute');
 const declareAlias = Symbol.for('spritejs_declareAlias');
 
+// WebKit may serialize a family as Noto Sans SC without quotes. Mesh measures
+// the full CSS font but parses it again for painting, stopping at the first
+// unquoted space. Keep quoted names intact and generic fallbacks unquoted.
+function meshFamilies(families) {
+  return families.replace(/"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|(?:\\.|[^,"'\\])+/g, (part) => {
+    if(/^["']/.test(part)) return part;
+    const name = part.trim();
+    return /\s/.test(name) ? `"${name.replace(/\s+/g, ' ')}"` : part;
+  });
+}
+
 export default class Label extends Block {
   constructor(subject) {
     super(subject);
@@ -136,7 +147,7 @@ export default class Label extends Block {
 
   get font() {
     const {fontStyle, fontVariant, fontWeight, fontStretch, fontSize, lineHeight, fontFamily} = this;
-    return `${fontStyle} ${fontVariant} ${fontWeight} ${fontStretch} ${fontSize}px/${lineHeight}px ${fontFamily}`;
+    return `${fontStyle} ${fontVariant} ${fontWeight} ${fontStretch} ${fontSize}px/${lineHeight}px ${meshFamilies(fontFamily)}`;
   }
 
   set font(value) {
@@ -149,7 +160,9 @@ export default class Label extends Block {
       this.lineHeight = null;
       this.fontFamily = null;
     } else {
-      const fontInfo = parseFont(value);
+      // The shorthand setter also enters mesh's parser before reaching the getter.
+      const fontInfo = parseFont(value.replace(/([\d.]+[a-z%]+(?:\/[\d.]+[a-z%]+)?\s+)(.+)$/i,
+        (_, size, families) => size + meshFamilies(families)));
       this.fontStyle = fontInfo.style;
       this.fontVariant = fontInfo.variant;
       this.fontWeight = fontInfo.weight;
